@@ -89,13 +89,16 @@ LinkCard shows a logo only when `logo:` names it. LinkCard fits the logo into a 
 
 ## Releasing the extension
 
-The Firefox extension is a listed add-on on addons.mozilla.org (AMO). Releases are done by the maintainer only: the signing script and the AMO credentials are not in the repository. To release a new version:
+The Firefox extension is signed by addons.mozilla.org (AMO) as an unlisted add-on and distributed through [GitHub releases](https://github.com/Caevus/linkcard/releases). It has no public AMO listing. Releases are done by the maintainer only: the signing script and the AMO credentials are not in the repository. To release a new version:
 
-1. Bump `version` in `extension/manifest.json`.
-2. Run `npx web-ext lint --source-dir extension` and fix any errors or warnings.
-3. Run `node scripts/sign-firefox.mjs`. This signs the extension on the listed channel.
+1. Bump `version` in `extension/manifest.json` and commit it. AMO accepts each version number only once.
+2. Run `node scripts/sign-firefox.mjs --check` and fix any problems. This runs the lint and sync checks and submits nothing.
+3. Run `node scripts/sign-firefox.mjs`. This signs the extension and downloads the `.xpi` to `web-ext-artifacts/`.
+4. Rename the file to `linkcard-<version>.xpi`.
+5. Tag the commit `v<version>` and push the tag.
+6. Create a GitHub release for the tag and attach the `.xpi`.
 
-AMO reviews the new version and publishes it. Firefox users then receive the update automatically.
+The extension does not update itself. Firefox users install each new version from the latest release.
 
 ## Python app
 
