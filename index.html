@@ -4,6 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LinkCard</title>
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="icons/linkcard.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="description" content="Some news sites block link previews. LinkCard makes one you can post yourself.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://caevus.github.io/linkcard/">
+<meta property="og:title" content="LinkCard">
+<meta property="og:description" content="Some news sites block link previews. LinkCard makes one you can post yourself.">
+<meta property="og:image" content="https://caevus.github.io/linkcard/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LinkCard: No link preview? Make your own. Beside it, a stack of sample news cards.">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   @font-face { font-family: "Fraunces"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/fraunces.woff2") format("woff2"); } /* variable: wght + opsz */
   @font-face { font-family: "Fraunces"; font-style: italic; font-weight: 100 900; font-display: swap; src: url("fonts/fraunces-italic.woff2") format("woff2"); }
@@ -23,6 +36,7 @@
   [hidden] { display: none !important; }
 
   .wordmark { margin: 0 0 10px; font: 700 30px/34px var(--serif); font-variation-settings: "opsz" 144; letter-spacing: -0.01em; color: var(--ink); }
+  .wordmark img { display: block; width: auto; height: 34px; }
   .label { margin: 0 0 2px; font: italic 500 22px/28px var(--serif); font-variation-settings: "opsz" 72; color: var(--ink); }
 
   input, textarea { font: 400 16px/22px var(--serif); color: var(--ink); background: transparent; border: 1px solid var(--box-outline); border-radius: 0; box-sizing: border-box; width: 100%; margin: 0; padding: 4px 8px; }
@@ -82,8 +96,8 @@
 </head>
 <body>
 <main>
-  <h1 class="wordmark">LinkCard</h1>
-  <p id="intro" class="intro">Turn a news article into an image and message for social media, for sites that block link previews.</p>
+  <h1 class="wordmark"><img src="icons/linkcard-logo.svg" alt="LinkCard" width="193" height="34"></h1>
+  <p id="intro" class="intro">Some news sites block link previews. LinkCard makes one you can post yourself.</p>
 
   <div id="url-field"><label for="url">Article link</label>
   <input id="url" type="url" placeholder="https://apnews.com/article/..." autofocus></div>
