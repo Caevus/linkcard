@@ -21,10 +21,11 @@ const DETAILS = {
 const ALIGNS = ["left", "center", "right"];
 const FONTS = ["news-serif", "reading-serif", "neutral-sans", "geometric-sans", "american-sans"];
 const WEIGHTS = ["regular", "bold", "black"];
+const LOGO_SIZES = ["normal", "large"];
 const NAVY = "#2e4a6b";
 
 /** The setting names an entry may hold, in the new design and in the old one. */
-const NAMES = ["domains", "layout", "detail", "align", "accent", "font", "weight", "background", "text", "logo", "site_icon"];
+const NAMES = ["domains", "layout", "detail", "align", "accent", "font", "weight", "background", "text", "logo", "logo_size", "site_icon"];
 const OLD_NAMES = ["domains", "background", "text", "accent", "font", "header", "weight", "name_color", "logo"];
 
 /**
@@ -55,6 +56,7 @@ function toSettings(name, o, listed, warn) {
     background: color("background", "#ffffff"),
     text: color("text", "#121212"),
     logo: valid("logo", (v) => typeof v === "string" && v !== "", null), // repo-relative path or image link
+    logoSize: oneOf("logo_size", LOGO_SIZES, "normal"),
     siteIcon: valid("site_icon", (v) => typeof v === "boolean", !listed),
   };
 }

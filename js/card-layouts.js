@@ -19,11 +19,14 @@ async function nameplate(ctx, article, theme, logo) {
   const mark = await outletMark(ctx, article, theme, logo,
     { color: theme.text, surface: theme.background, maxWidth: 700, maxHeight: 98, area: 34000, cap: [51.6, 34] });
   const x = leftOf(theme, mark.width);
-  mark.draw(ctx, x, Math.min(81 - mark.height / 2, 130 - mark.height - mark.drop)); // descenders clear the rule
+  const y = Math.min(81 - mark.height / 2, 130 - mark.height - mark.drop); // descenders clear the rule
+  // a large logo that would run off the top pushes the rules and the headline down
+  const down = mark.large ? Math.max(0, Math.ceil(32 - y)) : 0;
+  mark.draw(ctx, x, y + down);
 
   const rule = (color, top, height, left = MARGIN, width = WIDTH) => {
     ctx.fillStyle = color;
-    ctx.fillRect(left, top, width, height);
+    ctx.fillRect(left, top + down, width, height);
   };
   if (theme.detail === "full-rule") rule(theme.accent, 143, 8);
   else if (theme.detail === "double-rule") {
@@ -34,7 +37,7 @@ async function nameplate(ctx, article, theme, logo) {
     rule(theme.accent, 140, 9, x, mark.width);
   }
 
-  headline(ctx, article, theme, { top: 186, bottom: 508, bias: 0.42 });
+  headline(ctx, article, theme, { top: 186 + down, bottom: 508, bias: 0.42 });
 }
 
 /** Open: a small logo on a quiet page, and a line above the footer. */
@@ -42,7 +45,8 @@ async function open(ctx, article, theme, logo) {
   const mark = await outletMark(ctx, article, theme, logo,
     { color: theme.text, surface: theme.background, maxWidth: 480, maxHeight: 108, area: 14000, cap: [40, 30] });
   // level with the accent block, unless a tall logo needs more room above
-  mark.draw(ctx, leftOf(theme, mark.width), Math.max(77, 30 + mark.height / 2) - mark.height / 2);
+  const y = Math.max(77, (mark.large ? 40 : 30) + mark.height / 2) - mark.height / 2;
+  mark.draw(ctx, leftOf(theme, mark.width), y);
   if (theme.detail === "accent-block") {
     // opposite the logo; a centered one has no opposite side, so the block takes the left
     ctx.fillStyle = theme.accent;
@@ -51,32 +55,36 @@ async function open(ctx, article, theme, logo) {
   ctx.fillStyle = theme.footRule;
   ctx.fillRect(MARGIN, 518, WIDTH, 1.5); // clears the LinkCard icon by about 24px
 
-  headline(ctx, article, theme, { top: 168, bottom: 498, bias: 0.45, maxWidth: 1010 });
+  const top = mark.large ? Math.max(168, Math.ceil(y + mark.height + 40)) : 168; // clear of a large logo
+  headline(ctx, article, theme, { top, bottom: 498, bias: 0.45, maxWidth: 1010 });
 }
 
 const BAR = 164; // the height of the Bar, a dark edge included
 
 /** Bar: the logo in a solid bar of the accent color across the top. */
 async function bar(ctx, article, theme, logo) {
-  const solid = theme.detail === "dark-edge" ? BAR - 10 : BAR;
-  ctx.fillStyle = theme.accent;
-  ctx.fillRect(0, 0, W, solid);
-  if (theme.detail === "dark-edge") {
-    ctx.fillStyle = theme.darkEdge;
-    ctx.fillRect(0, solid, W, BAR - solid);
-  }
+  const edge = theme.detail === "dark-edge" ? 10 : 0;
   const mark = await outletMark(ctx, article, theme, logo, {
     color: theme.onAccent, surface: theme.accent, maxWidth: 640, maxHeight: 112, area: 38000, cap: [56, 40],
     wide: theme.align === "center" ? 1.58 : 1, // a wide logo alone in the middle has room to be larger
   });
+  // the Bar grows around a large logo that would crowd it, and pushes what is below it down
+  const down = mark.large ? Math.max(0, mark.height + 56 - (BAR - edge)) : 0;
+  const solid = BAR - edge + down;
+  ctx.fillStyle = theme.accent;
+  ctx.fillRect(0, 0, W, solid);
+  if (theme.detail === "dark-edge") {
+    ctx.fillStyle = theme.darkEdge;
+    ctx.fillRect(0, solid, W, edge);
+  }
   mark.draw(ctx, leftOf(theme, mark.width), solid / 2 + 2 - mark.height / 2);
 
   const lines = theme.detail === "fine-lines";
   if (lines) {
     ctx.fillStyle = theme.barRule;
-    for (let i = 0; i < 4; i++) ctx.fillRect(MARGIN, BAR + 12 + i * 6, WIDTH, 1.5);
+    for (let i = 0; i < 4; i++) ctx.fillRect(MARGIN, BAR + down + 12 + i * 6, WIDTH, 1.5);
   }
-  headline(ctx, article, theme, { top: lines ? 220 : 212, bottom: HEADLINE_BOTTOM, bias: 0.36 });
+  headline(ctx, article, theme, { top: (lines ? 220 : 212) + down, bottom: HEADLINE_BOTTOM, bias: 0.36 });
 }
 
 const EDGE = 24; // the width of the Frame's border
@@ -93,13 +101,15 @@ async function frame(ctx, article, theme, logo) {
     // the low maxHeight keeps a compact logo clear of the headline
     const mark = await outletMark(ctx, article, theme, logo,
       { color: theme.text, surface: theme.background, maxWidth: 640, maxHeight: 64, area: 32500, cap: [46, 34] });
-    const y = 92 - mark.height / 2;
+    const y = Math.max(mark.large ? 48 : 0, 92 - mark.height / 2); // a large logo stays off the border
     mark.draw(ctx, leftOf(theme, mark.width), y);
     if (theme.align === "center") {
       ctx.fillStyle = theme.accent;
       ctx.fillRect((W - 96) / 2, Math.max(144, Math.round(y + mark.height + mark.drop + 14)), 96, 5);
     }
-    headline(ctx, article, theme, { top: 186, bottom: 512, bias: 0.4, maxWidth: 1000 });
+    // clear of a large logo, and of the short line under a centered one
+    const top = mark.large ? Math.max(186, Math.ceil(y + mark.height) + (theme.align === "center" ? 52 : 40)) : 186;
+    headline(ctx, article, theme, { top, bottom: 512, bias: 0.4, maxWidth: 1000 });
     return;
   }
 

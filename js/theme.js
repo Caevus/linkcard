@@ -42,6 +42,7 @@ function resolveDesign(spec) {
     layout: spec.layout,
     detail: spec.detail,
     align: spec.align,
+    logoSize: spec.logoSize,
     siteIcon: spec.siteIcon,
     type,
     weight: type.weights[spec.weight],

@@ -2,6 +2,7 @@
 import { loadImage, inkBox } from "./images.js";
 
 const VECTOR_WIDTH = 1600; // a vector file has a small nominal size, so it is rastered this wide
+const LARGE = 1.5; // how much taller and wider the `large` logo size is than a Layout's usual one
 
 const trims = new Map();
 
@@ -35,12 +36,17 @@ function trimmedLogo(src) {
 /**
  * The logo at its size for a Layout, or null if there is none to show. `area` is the visual area it aims for,
  * in square pixels, and `maxWidth` and `maxHeight` are the Layout's room. `wide` multiplies the area of a logo
- * at least four times as wide as it is tall. Returns a mark, as outletMark does (outlet-mark.js).
+ * at least four times as wide as it is tall. `large` scales the area and the height limit up, but not the width
+ * limit. Returns a mark, as outletMark does (outlet-mark.js), with `large` set if it was asked for.
  */
-export async function logoMark(src, { area, maxWidth, maxHeight, wide = 1 }) {
+export async function logoMark(src, { area, maxWidth, maxHeight, wide = 1, large = false }) {
   const image = src ? await trimmedLogo(src) : null;
   if (!image) return null;
   const aspect = image.width / image.height;
+  if (large) {
+    area *= LARGE ** 2;
+    maxHeight *= LARGE;
+  }
   // Equal area at an aspect of 6. Compact logos get a little more, because the lettering inside them is small.
   const ideal = Math.sqrt((aspect >= 4 ? area * wide : area) / 6) * (6 / aspect) ** 0.58;
   const h = Math.min(ideal, maxHeight, maxWidth / aspect);
@@ -49,6 +55,7 @@ export async function logoMark(src, { area, maxWidth, maxHeight, wide = 1 }) {
     width,
     height,
     drop: 0,
+    large,
     draw(ctx, x, y) {
       ctx.save();
       ctx.imageSmoothingQuality = "high";

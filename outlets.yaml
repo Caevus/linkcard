@@ -26,6 +26,8 @@
 #                (default american-sans)
 #   weight:      regular, bold, or black (default bold)
 #   background:  default "#ffffff"              text: default "#121212"
+#   logo_size:   normal or large (default normal). large is for a logo that comes out too small: it is drawn
+#                up to 1.5 times as tall and wide, and the layout makes room for it. Not used for a name in type.
 #   site_icon:   true or false. Default: false for a listed outlet, true for an unlisted one.
 # A setting equal to its default is left out.
 
@@ -251,11 +253,13 @@ outlets:
 
   Newsweek:
     domains: [newsweek.com]
-    layout: nameplate
-    detail: full-rule
-    accent: "#d4001a"
-    font: neutral-sans
+    layout: open
+    detail: none
+    align: center
+    font: news-serif
+    background: "#fefcf6"
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Newsweek_Logo.svg/960px-Newsweek_Logo.svg.png
+    logo_size: large
 
   The Hill:
     domains: [thehill.com]
@@ -277,6 +281,7 @@ outlets:
     accent: "#00a7e3"
     font: geometric-sans
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/960px-France_24_logo_%282013%29.svg.png
+    logo_size: large
 
   The Independent:
     domains: [independent.co.uk]
@@ -298,12 +303,13 @@ outlets:
 
   ProPublica:
     domains: [propublica.org]
-    layout: nameplate
-    detail: full-rule
-    align: center
-    accent: "#121212"
+    layout: open
+    detail: none
     font: reading-serif
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/ProPublica-logo-2026.png/960px-ProPublica-logo-2026.png
+    weight: regular
+    background: "#000000"
+    text: "#dddbd4"
+    logo: logos/propublica.png
 
   Semafor:
     domains: [semafor.com]
@@ -327,6 +333,7 @@ outlets:
     domains: [slate.com]
     layout: open
     accent: "#ff0e50"
+    font: news-serif
     weight: black
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Slate_new_logo.svg/960px-Slate_new_logo.svg.png
 
@@ -390,8 +397,7 @@ outlets:
 
   Ars Technica:
     domains: [arstechnica.com]
-    layout: frame
-    detail: logo-inside
+    layout: nameplate
     accent: "#ff4e00"
     font: neutral-sans
     background: "#1c1e20"
@@ -476,7 +482,7 @@ outlets:
     domains: [abc4.com]
     layout: frame
     accent: "#3f5fda"
-    font: neutral-sans
+    font: news-serif
     background: "#1c1c1c"
     text: "#ffffff"
     logo: https://www.abc4.com/wp-content/uploads/sites/4/2020/01/cropped-ABC4Logo.png
@@ -488,6 +494,7 @@ outlets:
     accent: "#ea0008"
     font: news-serif
     logo: logos/kuer.jpg
+    logo_size: large
 
   Utah News Dispatch:
     domains: [utahnewsdispatch.com]
