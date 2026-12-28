@@ -620,7 +620,6 @@ outlets:
     background: "#000000"
     text: "#fafafa"
     logo: logos/404-media.png
-    logo_size: large
 
   National Geographic:
     domains: [nationalgeographic.com, natgeo.com, nationalgeographic.co.uk, nationalgeographic.fr, nationalgeographic.de, nationalgeographic.es, nationalgeographic.com.es]
