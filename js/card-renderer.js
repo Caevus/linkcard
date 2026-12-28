@@ -10,7 +10,7 @@ import { writingOf } from "./writing.js";
  * @param {HTMLCanvasElement} canvas
  * @param {{headline:string, outlet:string, date:string, domain:string, icon?:string|null}} article
  * @param {ReturnType<import("./theme.js").resolveTheme>} theme
- * @param {string|null} [logo] configured logo: repo-relative path or image link
+ * @param {string|null} [logo] configured logo: repo-relative path
  */
 export async function renderCard(canvas, article, theme, logo = null) {
   // composed letters, as the stored fonts hold them: an accent typed apart from its letter is joined to it

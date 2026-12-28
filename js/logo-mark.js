@@ -25,7 +25,7 @@ function trim(img, src) {
   return out;
 }
 
-/** The trimmed logo of a path or link (cached, as a promise), or null if it fails to load or to be read. */
+/** The trimmed logo of a path (cached, as a promise), or null if it fails to load or to be read. */
 function trimmedLogo(src) {
   if (!trims.has(src)) trims.set(src, loadImage(src).then((img) => img && trim(img, src)));
   return trims.get(src);

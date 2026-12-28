@@ -433,7 +433,7 @@ try {
   SAMPLES.forEach((sample, i) => {
     const domain = sample.domain ?? "sample.example";
     const write = sample.headline ?? ((n) => headline(i + 7, n));
-    addCard("samples", sample.title, registry.specFor(sample.outlet, domain), (n) => (
+    addCard("samples", sample.title, registry.specFor("", domain), (n) => (
       { outlet: sample.outlet, headline: write(n), date: sample.date ?? DATE, domain, icon: sample.icon }
     ));
   });

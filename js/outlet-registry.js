@@ -73,7 +73,7 @@ function toSpec(name, entry, listed, warn) {
     weight: oneOf("weight", WEIGHTS, "bold"),
     background: color("background", "#ffffff"),
     text: color("text", "#121212"),
-    logo: valid("logo", (v) => typeof v === "string" && v !== "", null), // repo-relative path or image link
+    logo: valid("logo", (v) => typeof v === "string" && v !== "", null), // repo-relative path
     logoSize: oneOf("logo_size", LOGO_SIZES, "normal"),
     siteIcon: valid("site_icon", (v) => typeof v === "boolean", !listed),
   };
@@ -83,8 +83,7 @@ function toSpec(name, entry, listed, warn) {
  * Registry for the outlets.yaml text.
  * Interface: outletForDomain(host), resolveOutlet(host, given), specFor(typedName, host); `outlets`, the listed
  * Outlets as { name, domains } in list order; and `warnings`, the mistyped settings and shared domains as
- * { outlet, setting, message },
- * which are also logged.
+ * { outlet, setting, message }, which are also logged.
  */
 export function createRegistry(yamlText) {
   const data = load(yamlText) || {};
