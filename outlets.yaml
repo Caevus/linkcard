@@ -67,13 +67,11 @@ outlets:
 
   Reuters:
     domains: [reuters.com]
-    background: "#ffffff"
-    text: "#262626"
+    layout: nameplate
+    detail: full-rule
     accent: "#fa6400"
-    name_color: "#262626"
-    font: sans
-    header: stripe
-    weight: bold
+    font: neutral-sans
+    text: "#262626"
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Reuters_logo_2024.svg/960px-Reuters_logo_2024.svg.png
 
   BBC News:
@@ -94,22 +92,16 @@ outlets:
 
   NPR:
     domains: [npr.org]
-    background: "#ffffff"
-    text: "#111111"
+    layout: open
+    detail: none
     accent: "#d62021"
-    font: sans
-    header: stripe
-    weight: bold
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/NPR_new_logo.svg/960px-NPR_new_logo.svg.png
 
   PBS News:
     domains: [pbs.org]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#2638c4"
-    font: sans
-    header: stripe
-    weight: bold
+    layout: bar
+    accent: "#181c36"
+    font: neutral-sans
     logo: logos/pbs.png
 
   The Guardian:
@@ -131,42 +123,31 @@ outlets:
 
   Fox News:
     domains: [foxnews.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: bar
     accent: "#003366"
-    font: sans
-    header: band
-    weight: bold
+    font: neutral-sans
+    weight: black
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png
 
   USA Today:
     domains: [usatoday.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: full-rule
     accent: "#009bfe"
-    font: sans
-    header: stripe
-    weight: bold
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/USA_Today_%282020-01-29%29.svg/960px-USA_Today_%282020-01-29%29.svg.png
 
   Politico:
     domains: [politico.com]
-    background: "#ffffff"
-    text: "#111111"
+    detail: line-below
     accent: "#d11a2a"
-    font: sans
-    header: stripe
-    weight: bold
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Politico-logo_2024_red.svg/960px-Politico-logo_2024_red.svg.png
 
   TIME:
     domains: [time.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: frame
+    align: center
     accent: "#e90606"
-    font: sans
-    header: band
-    weight: bold
+    font: news-serif
     logo: logos/time.png
 
   Al Jazeera:
@@ -199,52 +180,36 @@ outlets:
 
   CBS News:
     domains: [cbsnews.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: full-rule
     accent: "#000000"
-    font: sans
-    header: stripe
-    weight: bold
+    font: neutral-sans
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/CBS_News_logo_%282020%29.svg/960px-CBS_News_logo_%282020%29.svg.png
 
   ABC News:
     domains: [abcnews.go.com]
-    background: "#ffffff"
-    text: "#111111"
     accent: "#1a1a1a"
-    font: sans
-    header: stripe
-    weight: bold
+    font: geometric-sans
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/ABC_News_logo_2021.svg/960px-ABC_News_logo_2021.svg.png
 
   MS NOW:
     domains: [msnbc.com, ms.now]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#1e3a8a"
-    font: sans
-    header: band
-    weight: bold
+    layout: bar
+    accent: "#1010ff"
     logo: logos/msnow.png
 
   CNBC:
     domains: [cnbc.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: bar
     accent: "#005594"
-    font: sans
-    header: band
-    weight: bold
+    font: neutral-sans
     logo: logos/cnbc.png
 
   Los Angeles Times:
     domains: [latimes.com]
-    background: "#ffffff"
-    text: "#111111"
+    detail: line-below
     accent: "#111111"
-    font: serif
-    header: stripe
-    weight: bold
+    font: news-serif
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Los_Angeles_Times_logo.svg/960px-Los_Angeles_Times_logo.svg.png
 
   New York Post:
@@ -268,12 +233,12 @@ outlets:
 
   The Atlantic:
     domains: [theatlantic.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: open
+    detail: none
+    align: center
     accent: "#111111"
-    font: serif
-    header: stripe
-    weight: bold
+    font: reading-serif
+    weight: regular
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_Atlantic_Logo_11.2019.svg/960px-The_Atlantic_Logo_11.2019.svg.png
 
   The New Yorker:
@@ -286,82 +251,67 @@ outlets:
 
   Newsweek:
     domains: [newsweek.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: full-rule
     accent: "#d4001a"
-    font: sans
-    header: stripe
-    weight: bold
+    font: neutral-sans
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Newsweek_Logo.svg/960px-Newsweek_Logo.svg.png
 
   The Hill:
     domains: [thehill.com]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#1d4f91"
-    font: sans
-    header: stripe
-    weight: bold
+    layout: nameplate
+    align: center
+    accent: "#2a52c1"
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Hill_logo_%28blue_horizontal%29.svg/960px-The_Hill_logo_%28blue_horizontal%29.svg.png
 
   DW:
     domains: [dw.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: bar
     accent: "#00a5ff"
-    font: sans
-    header: band
-    weight: bold
+    font: neutral-sans
     logo: logos/dw.png
 
   France 24:
     domains: [france24.com]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#0073b7"
-    font: sans
-    header: stripe
-    weight: bold
+    layout: frame
+    accent: "#00a7e3"
+    font: geometric-sans
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/960px-France_24_logo_%282013%29.svg.png
 
   The Independent:
     domains: [independent.co.uk]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: double-rule
+    align: center
     accent: "#f20024"
-    font: sans
-    header: stripe
-    weight: bold
+    font: news-serif
     logo: https://thumb.wikimedia.org/wikipedia/en/thumb/4/40/The_Independent_news_logo.svg/960px-The_Independent_news_logo.svg.png
 
   The Telegraph:
     domains: [telegraph.co.uk]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    align: center
     accent: "#00457c"
-    font: serif
-    header: stripe
-    weight: bold
+    font: reading-serif
+    weight: regular
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/The_Telegraph.svg/960px-The_Telegraph.svg.png
 
   ProPublica:
     domains: [propublica.org]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#304154"
-    font: serif
-    header: stripe
-    weight: bold
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#121212"
+    font: reading-serif
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/ProPublica-logo-2026.png/960px-ProPublica-logo-2026.png
 
   Semafor:
     domains: [semafor.com]
-    background: "#f7f6f1"
-    text: "#111111"
+    layout: open
+    align: right
     accent: "#111111"
-    font: sans
-    header: stripe
-    weight: bold
+    font: news-serif
+    background: "#f8f5d7"
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Semafor_text_logo.svg/960px-Semafor_text_logo.svg.png
 
   Vox:
@@ -375,61 +325,50 @@ outlets:
 
   Slate:
     domains: [slate.com]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#d11f2a"
-    font: sans
-    header: stripe
-    weight: bold
+    layout: open
+    accent: "#ff0e50"
+    weight: black
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Slate_new_logo.svg/960px-Slate_new_logo.svg.png
 
   Foreign Policy:
     domains: [foreignpolicy.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: bar
+    detail: dark-edge
     accent: "#c8102e"
-    font: serif
-    header: stripe
-    weight: bold
+    font: news-serif
 
   Foreign Affairs:
     domains: [foreignaffairs.com]
-    background: "#fbf9f4"
-    text: "#1a1a1a"
+    detail: line-below
+    align: left
     accent: "#8b1d1d"
-    font: serif
-    header: stripe
-    weight: bold
+    font: reading-serif
+    weight: regular
+    background: "#fbf9f4"
 
   Forbes:
     domains: [forbes.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: bar
+    detail: fine-lines
     accent: "#111111"
-    font: serif
-    header: stripe
-    weight: bold
+    font: news-serif
     logo: logos/forbes.png
 
   HuffPost:
     domains: [huffpost.com]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#0dbe98"
-    font: sans
-    header: band
-    weight: bold
+    layout: bar
+    align: center
+    accent: "#2e7061"
+    weight: black
     logo: logos/huffpost.png
 
   Business Insider:
     domains: [businessinsider.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: full-rule
+    align: center
     accent: "#2a6df4"
-    name_color: "#111111"
-    font: sans
-    header: stripe
-    weight: bold
+    font: neutral-sans
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Business_Insider_2023_logo.svg/960px-Business_Insider_2023_logo.svg.png
 
   Axios:
@@ -442,23 +381,22 @@ outlets:
 
   Wired:
     domains: [wired.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: double-rule
     accent: "#000000"
-    font: sans
-    header: stripe
+    font: neutral-sans
     weight: black
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wired_logo.svg/960px-Wired_logo.svg.png
 
   Ars Technica:
     domains: [arstechnica.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: frame
+    detail: logo-inside
     accent: "#ff4e00"
-    font: sans
-    header: stripe
-    weight: bold
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ars_Technica_logo_%282016%29.svg/960px-Ars_Technica_logo_%282016%29.svg.png
+    font: neutral-sans
+    background: "#1c1e20"
+    text: "#ffffff"
+    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ars_Technica_logo_white.svg/960px-Ars_Technica_logo_white.svg.png
 
   The Verge:
     domains: [theverge.com]
@@ -489,85 +427,67 @@ outlets:
 
   KSL:
     domains: [ksl.com]
-    background: "#ffffff"
-    text: "#002d65"
+    layout: bar
     accent: "#002d65"
-    font: sans
-    header: band
-    weight: bold
+    font: neutral-sans
+    text: "#002d65"
     logo: https://static.ksl.com/graphics/KSL_logo.png
 
   The Salt Lake Tribune:
     domains: [sltrib.com]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#111111"
-    font: serif
-    header: stripe
-    weight: bold
+    layout: nameplate
+    accent: "#e50815"
+    font: news-serif
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/The-Salt-Lake-Tribune-Logo.svg/960px-The-Salt-Lake-Tribune-Logo.svg.png
 
   Daily Herald:
     domains: [heraldextra.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: full-rule
+    align: center
     accent: "#b02a29"
-    font: serif
-    header: stripe
-    weight: bold
+    font: news-serif
     logo: logos/dailyherald.png
 
   Standard-Examiner:
     domains: [standard.net]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#0099D3"
-    name_color: "#111111"
-    font: sans
-    header: stripe
-    weight: bold
+    layout: nameplate
+    align: center
+    accent: "#0099d3"
+    font: neutral-sans
     logo: logos/standardexaminer.png
 
   FOX 13:
     domains: [fox13now.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: double-rule
     accent: "#182269"
-    font: sans
-    header: band
-    weight: bold
+    font: neutral-sans
+    weight: black
     logo: logos/fox13ut.png
 
   KUTV:
     domains: [kutv.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: bar
     accent: "#111111"
-    font: sans
-    header: band
-    weight: bold
     logo: logos/kutv.png
 
   ABC4:
     domains: [abc4.com]
+    layout: frame
+    accent: "#3f5fda"
+    font: neutral-sans
     background: "#1c1c1c"
     text: "#ffffff"
-    accent: "#3F5FDA"
-    font: sans
-    header: band
-    weight: bold
     logo: https://www.abc4.com/wp-content/uploads/sites/4/2020/01/cropped-ABC4Logo.png
 
   KUER:
     domains: [kuer.org]
-    background: "#ffffff"
-    text: "#111111"
+    layout: open
+    detail: none
     accent: "#ea0008"
-    name_color: "#111111"
-    font: serif
-    header: stripe
-    weight: bold
-    logo: https://npr.brightspotcdn.com/dims4/default/4d71a38/2147483647/strip/true/crop/1375x350+0+0/resize/267x68!/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F37%2F23%2F9da7bb7240dda1a000ed249871cc%2Fkuer-26-logo-horizontal-color-1375-350.jpg
+    font: news-serif
+    logo: logos/kuer.jpg
 
   Utah News Dispatch:
     domains: [utahnewsdispatch.com]
