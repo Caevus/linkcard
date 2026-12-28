@@ -9,6 +9,16 @@ const WAIT = 4000;
  * numeric weights of the `weight` setting. The heaviest one also sets an Outlet name.
  */
 export const TYPEFACES = {
+  "news-serif": {
+    family: "LinkCard Source Serif", file: "source-serif.woff2", range: "400 700",
+    stack: '"LinkCard Source Serif", Georgia, "Times New Roman", serif',
+    leading: 1.1, tracking: -0.012, weights: { regular: 600, bold: 700, black: 700 },
+  },
+  "reading-serif": {
+    family: "LinkCard Newsreader", file: "newsreader.woff2", range: "600 700",
+    stack: '"LinkCard Newsreader", Georgia, "Times New Roman", serif',
+    leading: 1.1, tracking: -0.01, weights: { regular: 600, bold: 700, black: 700 },
+  },
   "neutral-sans": {
     family: "LinkCard Inter", file: "inter.woff2", range: "400 800",
     stack: '"LinkCard Inter", Arial, Helvetica, sans-serif',

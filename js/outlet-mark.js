@@ -1,14 +1,17 @@
 // The mark at the head of a Card that says which Outlet it is, sized for the room a Layout gives it.
 import { setType, widthOf, cutToWidth } from "./card-rules.js";
+import { logoMark } from "./logo-mark.js";
 
 const TRACKING = -0.04;
 
 /**
- * The Outlet name set in type, at a capital height of `cap[0]`. A long name shrinks to `cap[1]`, then wraps to
- * two lines. Returns { width, height, drop, draw(ctx, x, y) }, where (x, y) is its left edge at cap height,
+ * The logo, sized by `room` (see logoMark), or, without one that loads, the Outlet name set in type at a capital
+ * height of `cap[0]`. A long name shrinks to `cap[1]`, then wraps to two lines. Returns { width, height, drop, draw(ctx, x, y) }, where (x, y) is its left edge at cap height,
  * `height` ends at the last baseline, and descenders hang `drop` below that.
  */
-export async function outletMark(ctx, article, theme, logo, { color, maxWidth, cap: [most, least] }) {
+export async function outletMark(ctx, article, theme, logo, { color, maxWidth, cap: [most, least], ...room }) {
+  const mark = await logoMark(logo, { ...room, maxWidth });
+  if (mark) return mark;
   const name = (article.outlet || "").trim().replace(/\s+/g, " ");
   if (!name) return { width: 0, height: 0, drop: 0, draw() {} };
 

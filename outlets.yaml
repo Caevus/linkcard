@@ -16,14 +16,14 @@
 # Colors are from memory and approximate. Unlisted outlets use the default look below.
 #
 # A new design is replacing the fields above. An entry with no "header" uses it, as the default does:
-#   layout:      nameplate, open, bar, frame, or printed (default printed; only printed is drawn so far)
+#   layout:      nameplate, open, bar, frame, or printed (default printed; bar and frame are not drawn yet)
 #   detail:      a named option of the layout. nameplate: short-underline, full-rule, double-rule.
 #                open: accent-block, none. bar: plain, dark-edge, fine-lines. frame: logo-tab, logo-inside.
 #                printed: line-beside, line-below. The first one listed is the default.
 #   align:       left, center, or right. Default: center for printed, left for the others.
 #   accent:      default "#2e4a6b" (LinkCard's navy)
 #   font:        news-serif, reading-serif, neutral-sans, geometric-sans, or american-sans
-#                (default american-sans; only neutral-sans and american-sans are stored so far)
+#                (default american-sans; geometric-sans is not stored yet)
 #   weight:      regular, bold, or black (default bold)
 #   background:  default "#ffffff"              text: default "#121212"
 #   site_icon:   true or false. Default: false for a listed outlet, true for an unlisted one.
@@ -36,43 +36,34 @@ default:
 outlets:
   The New York Times:
     domains: [nytimes.com]
-    background: "#ffffff"
-    text: "#121212"
     accent: "#121212"
-    font: serif
-    header: stripe
-    weight: bold
+    font: news-serif
+    weight: regular
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/The_New_York_Times_logo.png/960px-The_New_York_Times_logo.png
 
   The Washington Post:
     domains: [washingtonpost.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: double-rule
+    align: center
     accent: "#111111"
-    font: serif
-    header: stripe
-    weight: bold
+    font: news-serif
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/The_Washington_Post_logo.svg/960px-The_Washington_Post_logo.svg.png
 
   The Wall Street Journal:
     domains: [wsj.com]
+    align: left
+    accent: "#111111"
+    font: news-serif
+    weight: regular
     background: "#fcfbf7"
-    text: "#1a1a1a"
-    accent: "#bf242a"
-    font: serif
-    header: stripe
-    weight: bold
-    name_color: "#1a1a1a"
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/WSJ_Logo.svg/960px-WSJ_Logo.svg.png
 
   AP News:
     domains: [apnews.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
     accent: "#ff322e"
-    font: sans
-    header: stripe
-    weight: bold
+    font: neutral-sans
 
   Reuters:
     domains: [reuters.com]
@@ -87,13 +78,11 @@ outlets:
 
   BBC News:
     domains: [bbc.com, bbc.co.uk]
-    background: "#ffffff"
-    text: "#141414"
-    accent: "#bb1919"
-    font: sans
-    header: stripe
-    weight: bold
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/BBC_Logo_2021.svg/960px-BBC_Logo_2021.svg.png
+    layout: nameplate
+    detail: full-rule
+    accent: "#b90005"
+    font: neutral-sans
+    logo: logos/bbc-news.png
 
   CNN:
     domains: [cnn.com]
@@ -187,34 +176,31 @@ outlets:
 
   Al Jazeera:
     domains: [aljazeera.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: nameplate
+    detail: double-rule
+    align: right
     accent: "#fa9000"
-    font: sans
-    header: stripe
-    weight: bold
+    font: neutral-sans
     logo: https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/960px-Aljazeera_eng.svg.png
 
   Financial Times:
     domains: [ft.com]
+    layout: open
+    align: right
+    accent: "#990f3d"
+    font: reading-serif
+    weight: regular
     background: "#fff1e5"
     text: "#262a33"
-    accent: "#990f3d"
-    name_color: "#262a33"
-    font: serif
-    header: stripe
-    weight: bold
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Financial_Times_masthead.svg/960px-Financial_Times_masthead.svg.png
 
   NBC News:
     domains: [nbcnews.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: open
+    detail: none
+    align: center
     accent: "#1e5bb8"
-    font: sans
-    header: stripe
-    weight: bold
-    logo: logos/nbc.png
+    logo: logos/nbc-news.png
 
   CBS News:
     domains: [cbsnews.com]
@@ -278,12 +264,11 @@ outlets:
 
   The Economist:
     domains: [economist.com]
-    background: "#ffffff"
-    text: "#0d0d0d"
+    layout: open
+    detail: none
     accent: "#e3120b"
-    font: serif
-    header: stripe
-    weight: bold
+    font: news-serif
+    weight: regular
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_Economist_Logo.svg/960px-The_Economist_Logo.svg.png
 
   The Atlantic:
@@ -298,11 +283,9 @@ outlets:
 
   The New Yorker:
     domains: [newyorker.com]
-    background: "#ffffff"
-    text: "#000000"
+    detail: line-below
     accent: "#000000"
-    font: serif
-    header: stripe
+    font: news-serif
     weight: regular
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_New_Yorker_Logo.svg/960px-The_New_Yorker_Logo.svg.png
 
@@ -388,12 +371,11 @@ outlets:
 
   Vox:
     domains: [vox.com]
-    background: "#ffffff"
-    text: "#131313"
-    accent: "#fff200"
-    font: sans
-    header: band
-    weight: bold
+    layout: open
+    detail: none
+    accent: "#131313"
+    weight: black
+    background: "#fff200"
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vox_logo.svg/960px-Vox_logo.svg.png
 
   Slate:

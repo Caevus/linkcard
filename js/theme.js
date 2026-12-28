@@ -36,6 +36,8 @@ function resolveDesign(spec) {
     text: css(fg),
     accent: css(accent),
     rule: css(mix(bg, accent, 0.48)), // the fine line of Printed
+    paleRule: css(mix(bg, fg, 0.12)), // the full-width line under Nameplate's short underline
+    footRule: css(mix(bg, fg, 0.22)), // the line above the footer of Open
     footer: {
       ink: css(mix(bg, fg, 0.7)),
       background: css(bg),
