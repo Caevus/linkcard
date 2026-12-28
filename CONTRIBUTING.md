@@ -99,7 +99,7 @@ Write only what differs from the default.
 | `weight` | `regular`, `bold`, `black` | `bold` | Headline weight. |
 | `background` | A color | `"#ffffff"` | Card color. |
 | `text` | A color | `"#121212"` | Headline color. |
-| `logo` | A file in `logos/`, or an image link | None: the Outlet name is set in type | See Logos below. |
+| `logo` | A file in `logos/` | None: the Outlet name is set in type | See Logos below. |
 | `logo_size` | `normal`, `large` | `normal` | `large` is for a logo that comes out too small. |
 | `site_icon` | `true`, `false` | `false` for a listed Outlet, `true` for an unlisted one | Shows the site's icon beside the name, when there is no logo. |
 
@@ -117,12 +117,13 @@ Any Outlet that is not listed uses the `default` entry. After a change, check th
 
 ### Logos
 
-1. Put a freely licensed image (PNG, JPG, or WebP) in `logos/`.
+Every logo is stored in `logos/`; none is linked.
+
+1. Put a PNG with a transparent background in `logos/`. Prefer a file that Wikimedia Commons labels public domain. If there is none, use the Outlet's own logo.
 2. Name it in `outlets.yaml`, for example `logo: logos/nyt.png`.
+3. Add a line to [logos/SOURCES.md](logos/SOURCES.md): the file, its source link, its license or "no free license found", and whether it was turned white.
 
-If the logo is not freely licensed, don't store it: give `logo:` a link to the image instead.
-
-LinkCard shows a logo only when `logo:` names it, and sizes it automatically. It never recolors a logo, so choose one that suits the color behind it. See [logos/README.md](logos/README.md).
+LinkCard shows a logo only when `logo:` names it, and sizes it automatically. It never recolors a logo, so the file must suit the color behind it. A single-color wordmark may be turned white before it is stored; a multicolor logo is never recolored. See [logos/README.md](logos/README.md).
 
 ## Fonts and alphabets
 

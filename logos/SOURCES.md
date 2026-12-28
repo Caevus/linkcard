@@ -1,0 +1,55 @@
+# Logo sources
+
+Where each logo came from. The notice about ownership and removal is in [README.md](README.md). "Public domain" is the label on the file's Wikimedia Commons page; the trademark still belongs to its owner. Older files are listed only if their source was recorded, or if no free license was found for them.
+
+| File | Source | License | Turned white |
+| --- | --- | --- | --- |
+| `abc-news.png` | <https://commons.wikimedia.org/wiki/File:ABC_News_logo_2021.svg> | public domain | no |
+| `abc4.png` | <https://www.abc4.com/wp-content/uploads/sites/4/2020/01/cropped-ABC4Logo.png> | no free license found | no |
+| `al-jazeera.png` | <https://commons.wikimedia.org/wiki/File:Aljazeera_eng.svg> | public domain | no |
+| `ars-technica.png` | <https://commons.wikimedia.org/wiki/File:Ars_Technica_logo_white.svg> | public domain | no |
+| `axios.png` | <https://commons.wikimedia.org/wiki/File:Axios_logo_(2020).svg> | public domain | no |
+| `bbc-news.png` | <https://commons.wikimedia.org/wiki/File:BBC_Logo_2021.svg> | public domain | no |
+| `bloomberg.png` | not recorded | no free license found | not recorded |
+| `business-insider.png` | <https://commons.wikimedia.org/wiki/File:Business_Insider_2023_logo.svg> | public domain | no |
+| `cbs-news.png` | <https://commons.wikimedia.org/wiki/File:CBS_News_logo_(2020).svg> | public domain | no |
+| `cnbc.png` | not recorded | no free license found | not recorded |
+| `cnn.png` | <https://commons.wikimedia.org/wiki/File:CNN_(White).svg> | public domain | no |
+| `dailyherald.png` | not recorded | no free license found | not recorded |
+| `deseret-news.png` | <https://www.deseret.com/pf/resources/deseretnews/assets/images/pb/primaryLogo.svg?d=415> (drawn as PNG) | no free license found | no |
+| `financial-times.png` | <https://commons.wikimedia.org/wiki/File:Financial_Times_masthead.svg> | public domain | no |
+| `foreign-affairs.png` | <https://www.foreignaffairs.com/> (inline SVG) | no free license found | yes |
+| `foreign-policy.png` | <https://foreignpolicy.com/> (inline SVG) | no free license found | yes |
+| `fox-news.png` | <https://commons.wikimedia.org/wiki/File:Fox_News_Media_Logo.svg> (lettering cut out) | public domain | yes |
+| `fox13ut.png` | <https://ewscripps-brightspot.s3.amazonaws.com/24/a4/8e8db4e3481aa736296f1eda4ee7/main-logo.png> | no free license found | no |
+| `france-24.png` | <https://commons.wikimedia.org/wiki/File:France_24_logo_(2013).svg> | public domain | no |
+| `ksl.png` | <https://static.ksl.com/beta/node_modules/ksl-responsive-header/dist/51d664bc63e53f2a4398cf2601a38704.svg> (drawn as PNG) | no free license found | no |
+| `kuer.jpg` | <https://npr-brightspot.s3.amazonaws.com/37/23/9da7bb7240dda1a000ed249871cc/kuer-26-logo-horizontal-color-1375-350.jpg> | no free license found | no |
+| `kutv.png` | not recorded | no free license found | not recorded |
+| `los-angeles-times.png` | <https://commons.wikimedia.org/wiki/File:Los_Angeles_Times_logo.svg> | public domain | no |
+| `new-york-post.png` | <https://commons.wikimedia.org/wiki/File:New_York_Post_logo.png> | public domain | no |
+| `newsweek.png` | <https://commons.wikimedia.org/wiki/File:Newsweek_Logo.svg> | public domain | no |
+| `npr.png` | <https://commons.wikimedia.org/wiki/File:NPR_new_logo.svg> | public domain | no |
+| `pbs.png` | not recorded | no free license found | not recorded |
+| `politico.png` | <https://commons.wikimedia.org/wiki/File:Politico-logo_2024_red.svg> | public domain | no |
+| `propublica.png` | <https://www.propublica.org/> (inline SVG) | no free license found | no |
+| `reuters.png` | <https://commons.wikimedia.org/wiki/File:Reuters_logo_2024.svg> | public domain | no |
+| `semafor.png` | <https://commons.wikimedia.org/wiki/File:Semafor_text_logo.svg> | public domain | no |
+| `slate.png` | <https://commons.wikimedia.org/wiki/File:Slate_new_logo.svg> | public domain | no |
+| `standardexaminer.png` | not recorded | no free license found | not recorded |
+| `tc.png` | not recorded | no free license found | not recorded |
+| `the-atlantic.png` | <https://commons.wikimedia.org/wiki/File:The_Atlantic_Logo_11.2019.svg> | public domain | no |
+| `the-economist.png` | <https://commons.wikimedia.org/wiki/File:The_Economist_Logo.svg> | public domain | no |
+| `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
+| `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
+| `the-new-york-times.png` | <https://commons.wikimedia.org/wiki/File:The_New_York_Times_logo.png> | public domain | no |
+| `the-new-yorker.png` | <https://commons.wikimedia.org/wiki/File:The_New_Yorker_Logo.svg> | public domain | no |
+| `the-salt-lake-tribune.png` | <https://commons.wikimedia.org/wiki/File:The-Salt-Lake-Tribune-Logo.svg> | public domain | no |
+| `the-telegraph.png` | <https://commons.wikimedia.org/wiki/File:The_Telegraph.svg> | public domain | no |
+| `the-verge.png` | <https://commons.wikimedia.org/wiki/File:The_Verge_wordmark_2022.svg> | public domain | no |
+| `the-wall-street-journal.png` | <https://commons.wikimedia.org/wiki/File:WSJ_Logo.svg> | public domain | no |
+| `the-washington-post.png` | <https://commons.wikimedia.org/wiki/File:The_Washington_Post_logo.svg> | public domain | no |
+| `usa-today.png` | <https://commons.wikimedia.org/wiki/File:USA_Today_(2020-01-29).svg> | public domain | no |
+| `utah-news-dispatch.png` | <https://utahnewsdispatch.com/wp-content/uploads/2023/12/UT-News-Dispatch-logo.png> | no free license found | no |
+| `vox.png` | <https://www.vox.com/> (inline SVG) | no free license found | no |
+| `wired.png` | <https://commons.wikimedia.org/wiki/File:Wired_logo.svg> | public domain | no |

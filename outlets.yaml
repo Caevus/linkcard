@@ -19,8 +19,9 @@
 #   weight         Of the headline: regular, bold, or black. Default: bold.
 #   background     Card color. Default: "#ffffff".
 #   text           Headline color. Default: "#121212".
-#   logo           A file (logos/nyt.png) or a link to an image (https://...). Default: none, and the Outlet
-#                  name is set in type. See logos/README.md.
+#   logo           A file in logos/, such as logos/nyt.png. Default: none, and the Outlet name is set in
+#                  type. Every logo is stored here, none is linked. Prefer a public domain file. A single-color
+#                  wordmark may be turned white; a multicolor logo is never recolored. See logos/README.md.
 #   logo_size      normal or large (for a logo that comes out too small). Default: normal.
 #   site_icon      true or false: the article site's icon beside the name, when there is no logo.
 #                  Default: false for a listed Outlet, true for an unlisted one.
@@ -163,7 +164,7 @@ outlets:
     align: right
     accent: "#fa9000"
     font: neutral-sans
-    logo: https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/960px-Aljazeera_eng.svg.png
+    logo: logos/al-jazeera.png
 
   Financial Times:
     domains: [ft.com]
@@ -298,7 +299,7 @@ outlets:
     align: center
     accent: "#f20024"
     font: news-serif
-    logo: https://thumb.wikimedia.org/wikipedia/en/thumb/4/40/The_Independent_news_logo.svg/960px-The_Independent_news_logo.svg.png
+    logo: logos/the-independent.png
 
   The Telegraph:
     domains: [telegraph.co.uk]
@@ -442,7 +443,7 @@ outlets:
     accent: "#ffd217"
     font: news-serif
     background: "#faf9f7"
-    logo: https://www.deseret.com/pf/resources/deseretnews/assets/images/pb/primaryLogo.svg?d=415
+    logo: logos/deseret-news.png
 
   KSL:
     domains: [ksl.com]
@@ -450,7 +451,7 @@ outlets:
     accent: "#002d65"
     font: neutral-sans
     text: "#002d65"
-    logo: https://static.ksl.com/graphics/KSL_logo.png
+    logo: logos/ksl.png
 
   The Salt Lake Tribune:
     domains: [sltrib.com]
@@ -498,7 +499,7 @@ outlets:
     font: news-serif
     background: "#1c1c1c"
     text: "#ffffff"
-    logo: https://www.abc4.com/wp-content/uploads/sites/4/2020/01/cropped-ABC4Logo.png
+    logo: logos/abc4.png
 
   KUER:
     domains: [kuer.org]

@@ -4,18 +4,20 @@ Logos belong to their owners. LinkCard uses them only to identify the source of 
 
 ## Adding a logo
 
-Prefer a file stored here: a stored logo asks no other site for anything, so no other site can tell which Outlet a Card is for. Store only a freely licensed file, such as one that Wikimedia Commons labels public domain. If a logo is not freely licensed, link to it instead.
+Every logo is stored here, and none is linked: a stored logo asks no other site for anything, so no other site can tell which Outlet a Card is for, and a Card can't lose its logo because another site moved a file.
 
-Ten older files are exceptions, kept although no free license was found for them: `bloomberg.png`, `cnbc.png`, `dailyherald.png`, `foreign-affairs.png`, `kuer.jpg`, `kutv.png`, `pbs.png`, `standardexaminer.png`, `tc.png`, and `utah-news-dispatch.png`.
+Prefer a file that Wikimedia Commons labels public domain, after checking that it is the Outlet's current logo. If there is none, store the Outlet's own logo and record that no free license was found. Store a PNG with a transparent background, large enough to stay sharp on a 1200x630 Card (960 pixels wide is plenty) and small in bytes.
 
-To store a logo, put the image (PNG, JPG, or WebP) here and name it in `outlets.yaml`:
+Give each new file a line in [SOURCES.md](SOURCES.md): its source link, its license or "no free license found", and whether it was turned white.
+
+To store a logo, put the image here and name it in `outlets.yaml`:
 
 ```yaml
 The New York Times:
   logo: logos/nyt.png
 ```
 
-The path is relative to the page. A logo is never found by filename; it only shows if `logo:` names it. A link to an image works only if its host allows other sites to use its images (Wikimedia does). A logo that does not load is replaced by the Outlet name set in type.
+The path is relative to the page. A logo is never found by filename; it only shows if `logo:` names it. A logo that does not load is replaced by the Outlet name set in type.
 
 ## Sizing
 
@@ -23,11 +25,11 @@ There is nothing to adjust. LinkCard ignores transparent margins and sizes each 
 
 ## Background
 
-A logo is drawn directly on the Card, with no white box behind it, and is never recolored. Pick one that reads on the color behind it, preferably with a transparent background:
+A logo is drawn directly on the Card, with no white box behind it, and LinkCard never recolors it. The stored file must read on the color behind it:
 
 | Layout | The logo sits on |
 | --- | --- |
 | `nameplate`, `open`, `printed`, and `frame` with `logo-inside` | `background` |
 | `bar`, and `frame` with `logo-tab` | `accent` |
 
-On a dark color, use a white or light logo. Check the result on the dev page, `dev/outlets.html` (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
+On a dark color, use a white or light logo. A single-color wordmark may be turned white for this before it is stored. A multicolor logo is never recolored: choose a Layout and a background that suit it. Check the result on the dev page, `dev/outlets.html` (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
