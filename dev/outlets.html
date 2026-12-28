@@ -120,13 +120,51 @@ function cut(sentences, length, joiner) {
   return text.slice(0, space > length * 0.7 ? space : length);
 }
 
-const ACCENTED = [
-  "Señor Müller’s Crème Brûlée Façade Wins the Ångström Pickle Prize",
-  "Zażółć gęślą jaźń: Příliš žluťoučký kůň Naïvely Ørders Jalapeños",
-];
-const NON_LATIN = [
-  "架空の見出し：ティーポットが月に静かにしてほしいと丁寧にお願いしました。",
-  "Выдуманный чайник просит луну говорить потише.",
+/**
+ * A made-up sample for each alphabet, then mixed directions: the title, the Outlet name, the sentences of the
+ * headline, what joins them (a space unless given), and whether there is a site icon.
+ */
+const ALPHABETS = [
+  ["Polish", "Dziennik Zmyślonych Żółwi", [
+    "Czajnik prosi księżyc, żeby mówił trochę ciszej.", "Żółw w okularach ogłasza, że czwartek jest nieobowiązkowy.",
+    "Łyżka wygrywa konkurs gapienia się na szafę."]],
+  ["Czech and Croatian", "Šumská Čajovna", [
+    "Žluťoučký kůň žádá měsíc, aby mluvil tišeji.", "Čajnik đipa preko šešira i traži još kolača.",
+    "Řeřicha vyhrává soutěž v civění na skříň."]],
+  ["Turkish", "Uydurma Çaydanlık Gazetesi", [
+    "Çaydanlık aydan biraz daha sessiz konuşmasını istedi.", "Şapkalı bir kaplumbağa perşembeyi isteğe bağlı ilan etti.",
+    "Kaşık, dolapla bakışma yarışmasını kazandı."], " ", true],
+  ["Vietnamese", "Nhật Báo Ấm Trà Tưởng Tượng", [
+    "Ấm trà lễ phép đề nghị Mặt Trăng nói khẽ hơn một chút.", "Con rùa đội mũ tuyên bố thứ Năm là không bắt buộc.",
+    "Chiếc thìa thắng cuộc thi nhìn chằm chằm vào tủ quần áo."]],
+  ["Cyrillic", "Вестник Выдуманных Чайников", [
+    "Чайник вежливо просит луну говорить потише.", "Черепаха в шляпе объявила четверг необязательным.",
+    "Ложка победила шкаф в соревновании по пристальному взгляду."]],
+  ["Greek", "Η Φανταστική Τσαγιέρα", [
+    "Μια τσαγιέρα ζητά ευγενικά από το φεγγάρι να μιλά πιο σιγά.", "Χελώνα με καπέλο κηρύσσει την Πέμπτη προαιρετική.",
+    "Ένα κουτάλι κερδίζει μια ντουλάπα στον διαγωνισμό βλέμματος."], " ", true],
+  ["Chinese", "虚构茶壶日报", [
+    "一只茶壶礼貌地请月亮说话小声一点。", "戴帽子的乌龟宣布星期四可以自由参加。",
+    "勺子在“盯着衣柜看”比赛中获胜，衣柜表示不服。"], ""],
+  ["Japanese", "架空ティーポット新聞", [
+    "ティーポットが月に「もう少し静かにして」と丁寧にお願いしました。", "帽子をかぶった亀が、木曜日は自由参加だと発表。",
+    "スプーン、タンスとのにらめっこ大会で優勝する。"], "", true],
+  ["Korean", "상상 주전자 일보", [
+    "주전자가 달에게 조금만 조용히 말해 달라고 정중히 부탁했다.", "모자를 쓴 거북이가 목요일은 선택 사항이라고 발표했다.",
+    "숟가락이 옷장과의 눈싸움 대회에서 우승했다."]],
+  ["Hebrew", "עיתון הקומקום הדמיוני", [
+    "קומקום מבקש מהירח בנימוס לדבר קצת יותר בשקט.", "צב עם כובע הכריז שיום חמישי הוא רשות בלבד.",
+    "כפית ניצחה ארון בתחרות בהייה."]],
+  ["Arabic", "جريدة إبريق الشاي الخيالية", [
+    "إبريق شاي يطلب من القمر بأدب أن يتكلم بصوت أخفض.", "سلحفاة ترتدي قبعة تعلن أن يوم الخميس اختياري.",
+    "ملعقة تفوز على خزانة في مسابقة التحديق."], " ", true],
+  ["English in Hebrew", "חדשות Teapot Times", [
+    "הפרופסור “Professor Noodle” דורש 47 עוגיות מהירח, ומקבל רק 3!", "הקומקום של Lady Marmalade לומד לשיר ב־2026."]],
+  ["English in Arabic", "صحيفة Spoon 24", [
+    "الأستاذ Professor Noodle يطلب 47 قطعة بسكويت من القمر، ولا يحصل إلا على 3!",
+    "إبريق Lady Marmalade يتعلم الغناء في عام 2026؟"], " ", true],
+  ["Hebrew and Arabic in English", "The Bilingual Teapot", [
+    "Teapot Learns to Say שלום עולם to a Very Small Dragon", "Penguin Choir Sings مرحبا بالعالم 12 Times, Demands Cake"]],
 ];
 
 /** A square site icon drawn here, so that no file or site is needed. */
@@ -150,8 +188,9 @@ const SAMPLES = [
   { title: "No date", outlet: "Nowhere Times", date: "" },
   { title: "No Outlet name", outlet: "" },
   { title: "Very long domain", outlet: "Longshore Ledger", domain: "news.the-extraordinarily-long-and-entirely-made-up-domain-name-of-the-longshore-ledger.example" },
-  { title: "Accented letters", outlet: "Café Révue Ålesund", headline: (n) => cut(ACCENTED, n, " ") },
-  { title: "Non-Latin headline", outlet: "架空新聞", headline: (n) => cut(NON_LATIN, n, "") },
+  ...ALPHABETS.map(([title, outlet, sentences, joiner = " ", icon]) => (
+    { title, outlet, icon: icon ? siteIcon(96) : undefined, headline: (n) => cut(sentences, n, joiner) }
+  )),
   { title: "Tiny site icon", outlet: "Thimble Courier", icon: siteIcon(16) },
 ];
 

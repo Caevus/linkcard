@@ -1,22 +1,38 @@
 // Line breaking for headlines: the largest size that fits, lines of even length, and a clean cut when even the
 // smallest size is too large. Text is measured only through the `measure` function it is given.
 
-// Chinese and Japanese are written without spaces: a line may break between any two of these characters,
-// though not before closing punctuation.
+// Chinese and Japanese are written without spaces: a line may break between any two of their characters or
+// punctuation marks, though not after an opening mark, nor before a closing one or a small kana.
 const CJK = "\\p{Script=Han}\\p{Script=Hiragana}\\p{Script=Katakana}ー";
-const CLOSING = "、。，．：；！？）」』】〉》";
-const UNITS = new RegExp(`[${CJK}][${CLOSING}]*|(?:(?![${CJK}])\\S)+`, "gu");
+const OPENING = "「『（【〈《〔［｛";
+const CLOSING = "、。，．：；！？）」』】〉》〕］｝・…‥々ゝゞーぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮ";
+const PIECES = new RegExp(`[${CJK}${OPENING}${CLOSING.replace("…‥", "")}]|(?:(?![${CJK}${OPENING}、。，．：；！？）」』】〉》〕］｝・])\\S)+`, "gu");
+const ENDS_OPEN = new RegExp(`[${OPENING}“‘(\\[]$`, "u");
+const STARTS_CLOSED = new RegExp(`^[${CLOSING}”’,.!?:;)\\]]`, "u");
+
+/** A word as the parts a line may break between. */
+function partsOf(word) {
+  const parts = [];
+  for (const piece of word.match(PIECES)) {
+    if (parts.length && (ENDS_OPEN.test(parts.at(-1)) || STARTS_CLOSED.test(piece))) parts[parts.length - 1] += piece;
+    else parts.push(piece);
+  }
+  return parts;
+}
+
+/** What is dropped before the "…" of a cut headline. */
+const TRAILING = /[\s,;:.!?—–、。，．：；！？・「『（【〈《〔［｛،؛؟۔־׃-]+$/;
 
 /** Words that look left behind at the end of a line. */
 const WEAK = /^(a|an|the|to|of|in|on|at|and|or|for|with|by|from|as|its|his|her|their|is|are|be|that|who)$/i;
 
 /** The text as the pieces a line may break between: { text, space: whether a space comes before it }. */
-function unitsOf(text) {
+export function unitsOf(text) {
   return text.split(/\s+/).filter(Boolean).flatMap((word) =>
-    word.match(UNITS).map((part, i) => ({ text: part, space: i === 0 })));
+    partsOf(word).map((part, i) => ({ text: part, space: i === 0 })));
 }
 
-const join = (units) => units.map((u, i) => (i && u.space ? ` ${u.text}` : u.text)).join("");
+export const join = (units) => units.map((u, i) => (i && u.space ? ` ${u.text}` : u.text)).join("");
 
 /**
  * Fill each line as far as it goes. A unit wider than a whole line is broken by characters, and `broken`
@@ -149,7 +165,7 @@ export function breakLines(text, { measure, maxWidth, maxHeight, maxSize, minSiz
     const last = [...kept[count - 1]];
     const ending = () => {
       const tail = last.at(-1);
-      return [...last.slice(0, -1), { ...tail, text: `${tail.text.replace(/[\s,;:.!?—–、。-]+$/, "")}…` }];
+      return [...last.slice(0, -1), { ...tail, text: `${tail.text.replace(TRAILING, "")}…` }];
     };
     while (last.length > 1 && (m.width(join(ending())) > maxWidth || WEAK.test(last.at(-1).text))) last.pop();
     // a single word as wide as the line gives up characters to make room

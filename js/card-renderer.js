@@ -2,6 +2,7 @@
 import { W, H, drawFooter } from "./card-rules.js";
 import { LAYOUTS } from "./card-layouts.js";
 import { FOOTER_FACE, loadFaces } from "./fonts.js";
+import { writingOf } from "./writing.js";
 import { drawOldCard } from "./old-card.js";
 
 export { W, H };
@@ -15,9 +16,19 @@ export { W, H };
  */
 export async function renderCard(canvas, article, theme, logo = null) {
   if (!theme.layout) return drawOldCard(canvas, article, theme, logo);
-  await loadFaces([theme.type, FOOTER_FACE]);
+  // composed letters, as the stored fonts hold them: an accent typed apart from its letter is joined to it
+  const [headline, outlet, date] = [article.headline, article.outlet, article.date].map((s) => (s ?? "").normalize());
+  article = { ...article, headline, outlet, date };
+  await loadFaces([
+    [theme.type, headline],
+    ...(logo ? [] : [[theme.type, outlet]]), // a logo that fails to load has its name loaded when that shows
+    [FOOTER_FACE, `${date}${article.domain ?? ""}`],
+  ]);
   canvas.width = W;
   canvas.height = H;
+  // picks the letterforms of the device's fonts, where the context has no `lang` of its own
+  const { lang } = writingOf(headline);
+  if (lang) canvas.lang = lang;
   const ctx = canvas.getContext("2d");
   ctx.fillStyle = theme.background;
   ctx.fillRect(0, 0, W, H);

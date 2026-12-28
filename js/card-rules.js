@@ -1,6 +1,7 @@
 // The rules every Card follows, whatever its Layout: size, margins, headline, and footer.
 import { breakLines } from "./line-breaker.js";
-import { FOOTER_FACE } from "./fonts.js";
+import { FOOTER_FACE, faceFor } from "./fonts.js";
+import { writingOf } from "./writing.js";
 
 export const W = 1200, H = 630;
 export const MARGIN = 64;
@@ -12,9 +13,21 @@ const FOOT_BASE = H - 50;
 const ICON = 48; // the LinkCard icon
 const ICON_LEFT = W - MARGIN - ICON;
 
-/** Set up canvas type. Letter spacing is in em; a browser that lacks it on a canvas goes without. */
-export function setType(ctx, type, weight, size, tracking = 0) {
-  ctx.font = `${weight} ${size}px ${type.stack}`;
+/**
+ * Set up canvas type. Letter spacing is in em; a browser that lacks it on a canvas goes without. `writing` is
+ * that of the whole text being set (writing.js): it sets the direction, and adds the device fonts, which are
+ * used bold and unspaced, since spacing would pull Arabic letters apart.
+ */
+export function setType(ctx, type, weight, size, tracking = 0, writing) {
+  let { stack } = type;
+  if (writing?.fonts) {
+    stack = stack.replace(",", `, ${writing.fonts},`); // after the stored face, which still sets what it has
+    weight = 700; // not heavier: Windows has no heavier Hebrew or Arabic, and swaps in a serif
+    tracking = 0;
+  }
+  ctx.font = `${weight} ${size}px ${stack}`;
+  if ("lang" in ctx) ctx.lang = writing?.lang || "inherit";
+  ctx.direction = writing?.rtl ? "rtl" : "ltr";
   if ("letterSpacing" in ctx) ctx.letterSpacing = `${tracking * size}px`;
   ctx.textAlign = "left";
   ctx.textBaseline = "alphabetic";
@@ -35,24 +48,41 @@ export function cutToWidth(ctx, text, maxWidth) {
 const display = (size) => Math.min(1, Math.max(0, (size - 40) / 32));
 
 /** Type settings of a headline at one size. */
-function setHeadlineType(ctx, theme, size) {
-  const { tracking } = theme.type;
-  setType(ctx, theme.type, theme.weight, size, tracking < 0 ? tracking * (0.35 + 0.65 * display(size)) : tracking);
+function setHeadlineType(ctx, theme, type, writing, size) {
+  const { tracking } = type;
+  const spacing = tracking < 0 ? tracking * (0.35 + 0.65 * display(size)) : tracking;
+  setType(ctx, type, theme.weight, size, spacing, writing);
 }
+
+// Chinese, Japanese, and Korean fill their square, so their lines need more air
+const SQUARE_LEADING = 1.25;
 
 /**
  * Size and break the headline to fit maxWidth x maxHeight. The Layout places it with drawHeadline.
  * With `fewerLines`, fewer and wider lines are preferred to larger type.
  */
 export function fitHeadline(ctx, theme, text, { maxWidth = WIDTH, maxHeight, fewerLines = false }) {
-  const leading = theme.type.leading + (theme.headlineAlign === "center" ? 0.04 : 0);
+  const type = faceFor(theme.type, text);
+  const writing = writingOf(text);
+  let leading = type.leading + (theme.headlineAlign === "center" ? 0.04 : 0);
+  if (/^(ja|ko|zh)/.test(writing.lang)) leading = Math.max(leading, SQUARE_LEADING);
   const measure = (size) => {
-    setHeadlineType(ctx, theme, size);
+    setHeadlineType(ctx, theme, type, writing, size);
     const widths = new Map();
+    let cap = ctx.measureText("H").actualBoundingBoxAscent;
+    let descent = ctx.measureText("gpy").actualBoundingBoxDescent;
+    let lineHeight = Math.round(size * (leading + 0.1 * (1 - display(size))));
+    if (writing.tall) {
+      // make room for the text's own tallest and deepest letters, between lines and above and below the block
+      const ink = ctx.measureText(text);
+      cap = Math.max(cap, ink.actualBoundingBoxAscent);
+      descent = Math.max(descent, ink.actualBoundingBoxDescent);
+      lineHeight = Math.max(lineHeight, Math.ceil(ink.actualBoundingBoxAscent + ink.actualBoundingBoxDescent + size * 0.04));
+    }
     return {
-      cap: ctx.measureText("H").actualBoundingBoxAscent,
-      descent: ctx.measureText("gpy").actualBoundingBoxDescent,
-      lineHeight: Math.round(size * (leading + 0.1 * (1 - display(size)))),
+      cap,
+      descent,
+      lineHeight,
       width: (s) => {
         if (!widths.has(s)) widths.set(s, widthOf(ctx, s));
         return widths.get(s);
@@ -66,23 +96,26 @@ export function fitHeadline(ctx, theme, text, { maxWidth = WIDTH, maxHeight, few
     centered: theme.headlineAlign === "center",
   });
   ctx.restore();
-  return fit;
+  return { ...fit, type, writing };
 }
 
 /**
  * Draw a fitted headline with `top` at the first line's cap height, centered or left-aligned by the Theme's
- * `headlineAlign`. Left-aligned, an opening quotation mark hangs in the margin.
+ * `headlineAlign`. A headline that reads right to left is right-aligned instead of left-aligned. At the side it
+ * starts from, an opening quotation mark hangs in the margin.
  */
 export function drawHeadline(ctx, theme, fit, top) {
   const centered = theme.headlineAlign === "center";
   ctx.save();
-  setHeadlineType(ctx, theme, fit.size);
+  setHeadlineType(ctx, theme, fit.type, fit.writing, fit.size);
   ctx.fillStyle = theme.text;
+  const { rtl } = fit.writing;
   let y = top + fit.cap;
   for (const line of fit.lines) {
-    let x = MARGIN;
+    const hang = /^[“‘„”«"']/.test(line) ? ctx.measureText(line[0]).width * 0.85 : 0;
+    let x = MARGIN - hang;
     if (centered) x = (W - widthOf(ctx, line)) / 2;
-    else if (/^[“‘„«"']/.test(line)) x -= ctx.measureText(line[0]).width * 0.85;
+    else if (rtl) x = W - MARGIN - widthOf(ctx, line) + hang;
     ctx.fillText(line, x, y);
     y += fit.lineHeight;
   }
@@ -132,7 +165,7 @@ export function drawFooter(ctx, { date, domain }, { footer }) {
   ctx.save();
   ctx.fillStyle = footer.ink;
   if (date) {
-    setType(ctx, FOOTER_FACE, 700, 27);
+    setType(ctx, FOOTER_FACE, 700, 27, 0, writingOf(date));
     const shown = cutToWidth(ctx, date, end - x);
     ctx.fillText(shown, x, FOOT_BASE);
     x += widthOf(ctx, shown) + 22;

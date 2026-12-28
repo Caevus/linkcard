@@ -105,6 +105,10 @@ Any outlet that is not listed uses the `default` theme.
 
 LinkCard shows a logo only when `logo:` names it. LinkCard fits the logo into a 460x52 box with no white background. Because of that, choose a logo that suits the theme. See `logos/README.md`.
 
+## Fonts and alphabets
+
+The fonts in `fonts/` are Google Fonts families, split into a Latin file and one file for each further alphabet. A Card loads only the files that its letters need. A typeface that lacks an alphabet borrows one that has it, for the whole headline or Outlet name. Chinese, Japanese, Korean, Hebrew, and Arabic use the device's fonts. `js/fonts.js` lists what each typeface holds, and `dev/outlets.html` has a sample of each alphabet.
+
 ## Releasing the extension
 
 The Firefox extension is signed by addons.mozilla.org (AMO) as an unlisted add-on and distributed through [GitHub releases](https://github.com/Caevus/linkcard/releases). It has no public AMO listing. Releases are done by the maintainer only: the release scripts and the AMO credentials are not in the repository. The release script also needs the [GitHub CLI](https://cli.github.com/), signed in with `gh auth login`.
