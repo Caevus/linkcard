@@ -67,9 +67,9 @@ export const FORMATS = [
     id: "whatsapp", name: "WhatsApp", hint: "For WhatsApp.", escape: asWritten, gap: "\n",
     headline: (s) => `*${s}*`, meta: asWritten, link: asWritten,
   },
-  { id: "social", name: "Social", hint: "For X, Bluesky, Threads, Facebook, LinkedIn, Signal, and Telegram.", limits: LIMITS, ...PLAIN },
+  { id: "social", name: "Social", hint: "For X, Bluesky, Threads, Facebook, LinkedIn, and Signal.", limits: LIMITS, ...PLAIN },
   {
-    id: "email", name: "Email & docs", hint: "For Substack, Beehiiv, email, and documents.", preview: true, ...PLAIN,
+    id: "email", name: "Email & docs", hint: "For Telegram, Substack, Beehiiv, email, and documents.", preview: true, ...PLAIN,
     html: {
       headline: (s) => `<strong>${s}</strong>`, meta: asWritten,
       join: (parts) => `<p>${parts.join("<br>")}</p>`,

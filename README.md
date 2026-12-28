@@ -1,14 +1,31 @@
 # LinkCard
 
-Some news sites stop Discord from showing a link preview when you share their articles. LinkCard turns an article into a preview image styled to match the publication, plus a ready-to-paste message with the headline, publication, date, and link. Post both, and your link looks the way it should.
+Some news sites stop link previews from showing when you share their articles. LinkCard turns an article into a preview image styled to match the publication, plus a ready-to-paste message with the headline, publication, date, and link. Post both wherever you're sharing, and your link looks the way it should.
 
 ## Quick start
 
 1. Open https://caevus.github.io/linkcard/.
 2. Paste an article link, or use one of the methods below.
 3. Click **Copy image** or **Download PNG**.
-4. Click **Copy message**.
-5. Paste both into Discord.
+4. Choose the Format for where you're posting (see [Formats](#formats)).
+5. Click **Copy message**.
+6. Paste both where you're posting.
+
+## Formats
+
+The Message comes in seven Formats. Each one is written for the places listed next to it.
+
+| Format | Use it for |
+| --- | --- |
+| Discord | Discord |
+| Reddit | Reddit, in either its default editor or its Markdown editor |
+| WhatsApp | WhatsApp |
+| Social | X, Bluesky, Threads, Facebook, LinkedIn, and Signal |
+| Email & docs | Telegram, Substack, Beehiiv, email, and documents |
+| Forums | Discourse, phpBB, MyBB, vBulletin, and XenForo |
+| Markdown | GitHub, Lemmy, Ghost, and anywhere else that reads Markdown |
+
+A hint under the Message names the places each Format suits. LinkCard remembers the Format you picked last and opens on it next time.
 
 ## Getting the article
 
@@ -55,7 +72,9 @@ If you paste only a link, the page fills in what it can from the address: usuall
 
 Under **Edit details**, you can change the **Headline**, **Outlet** (the publication name), and **Date**. The image and message update together. Dates can be typed in any form, such as "November 9, 2026".
 
-By default, the message wraps the link in `<>` so Discord doesn't add its own preview underneath. To post the bare link instead, clear the **Wrap link in <> so Discord doesn't add its own preview** checkbox.
+The Social Format warns you when the Message is too long for X, Bluesky, or Threads. The warning names only the sites it's too long for. LinkCard never cuts the Message down for you, so trim it yourself before posting.
+
+The Discord Format has a checkbox labeled **Wrap link in <> (stops Discord adding its own preview)**. It is on by default, so the link is wrapped in `<>` and Discord doesn't add its own preview underneath. To post the bare link instead, clear the checkbox. It applies to Discord only, so it is hidden in the other Formats.
 
 ## Contributing
 
