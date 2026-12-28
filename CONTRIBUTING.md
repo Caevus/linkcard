@@ -89,14 +89,16 @@ LinkCard shows a logo only when `logo:` names it. LinkCard fits the logo into a 
 
 ## Releasing the extension
 
-The Firefox extension is signed by addons.mozilla.org (AMO) as an unlisted add-on and distributed through [GitHub releases](https://github.com/Caevus/linkcard/releases). It has no public AMO listing. Releases are done by the maintainer only: the signing script and the AMO credentials are not in the repository. To release a new version:
+The Firefox extension is signed by addons.mozilla.org (AMO) as an unlisted add-on and distributed through [GitHub releases](https://github.com/Caevus/linkcard/releases). It has no public AMO listing. Releases are done by the maintainer only: the release scripts and the AMO credentials are not in the repository. The release script also needs the [GitHub CLI](https://cli.github.com/), signed in with `gh auth login`.
 
-1. Bump `version` in `extension/manifest.json` and commit it. AMO accepts each version number only once.
-2. Run `node scripts/sign-firefox.mjs --check` and fix any problems. This runs the lint and sync checks and submits nothing.
-3. Run `node scripts/sign-firefox.mjs`. This signs the extension and downloads the `.xpi` to `web-ext-artifacts/`.
-4. Rename the file to `linkcard-<version>.xpi`.
-5. Tag the commit `v<version>` and push the tag.
-6. Create a GitHub release for the tag and attach the `.xpi`.
+To release a new version:
+
+1. Bump `version` in `extension/manifest.json`, commit it, and push `main`. AMO accepts each version number only once.
+2. Run `node scripts/sign-firefox.mjs`. This runs the lint and sync checks, signs the extension, and downloads the `.xpi` to `web-ext-artifacts/`.
+3. Write the release notes in `web-ext-artifacts/notes.md`.
+4. Run `node scripts/release.mjs`. This tags the commit and publishes a GitHub release with the `.xpi` attached.
+
+Add `--check` to either script to run its checks without submitting or publishing anything.
 
 The extension does not update itself. Firefox users install each new version from the latest release.
 
