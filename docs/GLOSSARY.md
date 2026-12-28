@@ -27,14 +27,11 @@ The publication an article comes from, identified by its domains and shown by na
 _Avoid_: Source, site, publisher
 
 **Theme**:
-An Outlet's visual style on the Card: colors, typeface, header style, headline weight, and logo.
+An Outlet's visual style on the Card: its Layout and options, colors, typeface, headline weight, and logo.
 _Avoid_: Style, skin, template
 
-**Band**:
-A Theme header style: a solid accent-colored bar across the top of the Card.
-
-**Stripe**:
-A Theme header style: a thin accent-colored bar down the left edge of the Card.
+**Layout**:
+The arrangement of logo, rules, color, and headline that a Theme selects: Nameplate, Open, Bar, Frame, or Printed.
 
 ## Capture
 

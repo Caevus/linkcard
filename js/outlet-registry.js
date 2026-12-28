@@ -25,15 +25,17 @@ const WEIGHTS = ["regular", "bold", "black"];
 const LOGO_SIZES = ["normal", "large"];
 const NAVY = "#2e4a6b";
 
-/** The setting names an entry may hold, in the new design and in the old one. */
+/** The setting names an entry may hold. */
 const NAMES = ["domains", "layout", "detail", "align", "headline_align", "accent", "font", "weight", "background", "text", "logo", "logo_size", "site_icon"];
-const OLD_NAMES = ["domains", "background", "text", "accent", "font", "header", "weight", "name_color", "logo"];
 
 /**
- * Settings of an entry in the new design, with defaults applied. An unknown value falls back to the default
- * and is reported.
+ * Settings of an entry, with defaults applied. An unknown setting is ignored, an unknown value falls back to the
+ * default, and both are reported.
  */
-function toSettings(name, o, listed, warn) {
+function toSpec(name, o, listed, warn) {
+  for (const setting of Object.keys(o)) {
+    if (!NAMES.includes(setting)) warn(name, setting, `unknown setting "${setting}", ignored`);
+  }
   const valid = (setting, ok, fallback) => {
     const value = o[setting];
     if (value === undefined) return fallback;
@@ -61,26 +63,6 @@ function toSettings(name, o, listed, warn) {
     logo: valid("logo", (v) => typeof v === "string" && v !== "", null), // repo-relative path or image link
     logoSize: oneOf("logo_size", LOGO_SIZES, "normal"),
     siteIcon: valid("site_icon", (v) => typeof v === "boolean", !listed),
-  };
-}
-
-/** A `header` setting marks an entry of the old design. Every other entry uses the new settings. */
-function toSpec(name, o, listed, warn) {
-  const old = "header" in o;
-  for (const setting of Object.keys(o)) {
-    if (!(old ? OLD_NAMES : NAMES).includes(setting)) warn(name, setting, `unknown setting "${setting}", ignored`);
-  }
-  if (!old) return toSettings(name, o, listed, warn);
-  return {
-    listed,
-    background: String(o.background),
-    text: String(o.text),
-    accent: String(o.accent),
-    serif: String(o.font ?? "serif").toLowerCase() !== "sans",
-    band: String(o.header).toLowerCase() === "band",
-    weight: o.weight ?? "bold",
-    nameColor: o.name_color ? String(o.name_color) : null,
-    logo: o.logo ? String(o.logo) : null, // repo-relative path or image link
   };
 }
 

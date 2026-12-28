@@ -3,7 +3,6 @@ import { W, H, drawFooter } from "./card-rules.js";
 import { LAYOUTS } from "./card-layouts.js";
 import { FOOTER_FACE, loadFaces } from "./fonts.js";
 import { writingOf } from "./writing.js";
-import { drawOldCard } from "./old-card.js";
 
 export { W, H };
 
@@ -15,7 +14,6 @@ export { W, H };
  * @param {string|null} [logo] configured logo: repo-relative path or image link
  */
 export async function renderCard(canvas, article, theme, logo = null) {
-  if (!theme.layout) return drawOldCard(canvas, article, theme, logo);
   // composed letters, as the stored fonts hold them: an accent typed apart from its letter is joined to it
   const [headline, outlet, date] = [article.headline, article.outlet, article.date].map((s) => (s ?? "").normalize());
   article = { ...article, headline, outlet, date };

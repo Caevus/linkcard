@@ -17,7 +17,7 @@ export const contrast = (a, b) => {
   const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x);
   return (hi + 0.05) / (lo + 0.05);
 };
-export const css = (c) => `rgb(${c[0]},${c[1]},${c[2]})`;
+const css = (c) => `rgb(${c[0]},${c[1]},${c[2]})`;
 export const channels = (color) => color.match(/\d+/g).map(Number); // of a color written by css()
 
 const DARK_ICON = "#2b2b2b", LIGHT_ICON = "#ffffff";
@@ -32,8 +32,8 @@ function onAccent(accent, background) {
   return css(light ?? rgb(DARK_TYPE));
 }
 
-/** Colors, type, and Layout options of the new design. Colors are ready for the canvas. */
-function resolveDesign(spec) {
+/** Resolve a Theme spec (see outlet-registry.js) to colors, type, and Layout options, with colors ready for the canvas. */
+export function resolveTheme(spec) {
   const bg = rgb(spec.background), fg = rgb(spec.text), accent = rgb(spec.accent);
   const face = TYPEFACES[spec.font] ?? TYPEFACES["american-sans"];
   // a face may set its black headlines tighter
@@ -62,35 +62,5 @@ function resolveDesign(spec) {
       background: css(bg),
       icon: contrast(rgb(LIGHT_ICON), bg) > contrast(rgb(DARK_ICON), bg) ? LIGHT_ICON : DARK_ICON,
     },
-  };
-}
-
-/**
- * Resolve a Theme spec (see outlet-registry.js) to colors and style flags. A spec of the new design has a
- * `layout`, and so does its Theme.
- */
-export function resolveTheme(spec) {
-  if (spec.layout) return resolveDesign(spec);
-  let weight = spec.weight;
-  weight = weight === true ? "bold" : weight === false ? "regular" : String(weight).toLowerCase();
-  if (!["regular", "bold", "black"].includes(weight)) weight = "bold";
-
-  const bg = rgb(spec.background), fg = rgb(spec.text), accent = rgb(spec.accent);
-  let label;
-  if (spec.nameColor) {
-    label = rgb(spec.nameColor); // explicit choice: used exactly as given
-  } else {
-    label = accent; // darken until it reads against the background
-    for (let i = 0; i < 10 && contrast(label, bg) < 3; i++) label = mix(label, [0, 0, 0], 0.15);
-  }
-  const white = [255, 255, 255], black = [0, 0, 0];
-  return {
-    bg, fg, accent, label, weight,
-    serif: spec.serif,
-    band: spec.band,
-    dark: lum(bg) < 0.2,
-    onBand: contrast(white, accent) >= contrast(black, accent) ? white : black,
-    muted: mix(fg, bg, 0.4),
-    rule: mix(bg, fg, 0.15),
   };
 }

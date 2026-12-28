@@ -104,7 +104,7 @@ async function frame(ctx, article, theme, logo) {
       { color: theme.text, surface: theme.background, maxWidth: 640, maxHeight: 64, area: 32500, cap: [46, 34] });
     const y = Math.max(mark.large ? 48 : 0, 92 - mark.height / 2); // a large logo stays off the border
     mark.draw(ctx, leftOf(theme, mark.width), y);
-    if (theme.align === "center") {
+    if (theme.align === "center" && mark.width) { // with no mark there is nothing to underline
       ctx.fillStyle = theme.accent;
       ctx.fillRect((W - 96) / 2, Math.max(144, Math.round(y + mark.height + mark.drop + 14)), 96, 5);
     }
