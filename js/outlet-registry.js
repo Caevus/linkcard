@@ -23,16 +23,22 @@ const FONTS = ["news-serif", "reading-serif", "neutral-sans", "geometric-sans", 
 const WEIGHTS = ["regular", "bold", "black"];
 const NAVY = "#2e4a6b";
 
+/** The setting names an entry may hold, in the new design and in the old one. */
+const NAMES = ["domains", "layout", "detail", "align", "accent", "font", "weight", "background", "text", "logo", "site_icon"];
+const OLD_NAMES = ["domains", "background", "text", "accent", "font", "header", "weight", "name_color", "logo"];
+
 /**
  * Settings of an entry in the new design, with defaults applied. An unknown value falls back to the default
- * and is logged.
+ * and is reported.
  */
-function toSettings(name, o, listed) {
+function toSettings(name, o, listed, warn) {
   const valid = (setting, ok, fallback) => {
     const value = o[setting];
-    if (value === undefined || value === null) return fallback;
-    if (ok(value)) return value;
-    console.warn(`outlets.yaml: ${name}: unknown ${setting} "${value}", using "${fallback}"`);
+    if (value === undefined) return fallback;
+    if (value !== null && ok(value)) return value;
+    // null is a setting written without a value, such as a color without quotes: "#" starts a comment
+    const problem = value === null ? `no value for ${setting}` : `unknown ${setting} "${value}"`;
+    warn(name, setting, `${problem}, using ${fallback === null ? "none" : `"${fallback}"`}`);
     return fallback;
   };
   const oneOf = (setting, values, fallback) => valid(setting, (v) => values.includes(v), fallback);
@@ -48,14 +54,18 @@ function toSettings(name, o, listed) {
     weight: oneOf("weight", WEIGHTS, "bold"),
     background: color("background", "#ffffff"),
     text: color("text", "#121212"),
-    logo: o.logo ? String(o.logo) : null, // repo-relative path or image link
+    logo: valid("logo", (v) => typeof v === "string" && v !== "", null), // repo-relative path or image link
     siteIcon: valid("site_icon", (v) => typeof v === "boolean", !listed),
   };
 }
 
 /** A `header` setting marks an entry of the old design. Every other entry uses the new settings. */
-function toSpec(name, o, listed) {
-  if (!("header" in o)) return toSettings(name, o, listed);
+function toSpec(name, o, listed, warn) {
+  const old = "header" in o;
+  for (const setting of Object.keys(o)) {
+    if (!(old ? OLD_NAMES : NAMES).includes(setting)) warn(name, setting, `unknown setting "${setting}", ignored`);
+  }
+  if (!old) return toSettings(name, o, listed, warn);
   return {
     listed,
     background: String(o.background),
@@ -71,17 +81,26 @@ function toSpec(name, o, listed) {
 
 /**
  * Registry for the outlets.yaml text.
- * Interface: outletForDomain(host), resolveOutlet(host, given), specFor(outletName, host).
+ * Interface: outletForDomain(host), resolveOutlet(host, given), specFor(outletName, host); `outlets`, the listed
+ * Outlets as { name, domains } in list order; and `warnings`, the mistyped settings as { outlet, setting, message },
+ * which are also logged.
  */
 export function createRegistry(yamlText) {
   const data = load(yamlText) || {};
   const byDomain = new Map();
   const specs = new Map();
+  const outlets = [];
+  const warnings = [];
+  const warn = (outlet, setting, message) => {
+    warnings.push({ outlet, setting, message });
+    console.warn(`outlets.yaml: ${outlet}: ${message}`);
+  };
   for (const [name, o] of Object.entries(data.outlets || {})) {
-    specs.set(String(name), toSpec(String(name), o, true));
+    specs.set(String(name), toSpec(String(name), o, true, warn));
+    outlets.push({ name: String(name), domains: (o.domains || []).map(String) });
     for (const dom of o.domains || []) byDomain.set(String(dom).toLowerCase(), String(name));
   }
-  const defaultSpec = toSpec("default", data.default || {}, false);
+  const defaultSpec = toSpec("default", data.default || {}, false, warn);
 
   /** Curated Outlet name for a hostname (subdomains match), or null. */
   function outletForDomain(host) {
@@ -111,7 +130,7 @@ export function createRegistry(yamlText) {
     return specs.get(outletName) || specs.get(outletForDomain(host) || "") || defaultSpec;
   }
 
-  return { outletForDomain, resolveOutlet, specFor };
+  return { outletForDomain, resolveOutlet, specFor, outlets, warnings };
 }
 
 export async function loadRegistry(url = "outlets.yaml") {

@@ -18,7 +18,8 @@ LinkCard is a set of static files.
 
 2. Open http://localhost:8000/.
 3. To see the page in each state, open http://localhost:8000/dev/states.html. It links every test fixture as a read-from-tab result, gives each article link to paste for the guessed state, and shows the page in an 800x600 frame like the extension popup.
-4. After editing, hard reload (Ctrl+Shift+R). This server sends no cache headers, so browsers keep serving old copies of the scripts.
+4. To check Cards by eye, open http://localhost:8000/dev/outlets.html. It draws every Outlet in `outlets.yaml` and some unlisted samples at a chosen headline length, opens a Card at full size on a click, and lists unknown settings and logos that did not load.
+5. After editing, hard reload (Ctrl+Shift+R). This server sends no cache headers, so browsers keep serving old copies of the scripts.
 
 ### Check the page at popup size
 
