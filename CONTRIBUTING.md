@@ -117,8 +117,10 @@ Any Outlet that is not listed uses the `default` entry. After a change, check th
 
 ### Logos
 
-1. Put the image (PNG, JPG, or WebP) in `logos/`.
+1. Put a freely licensed image (PNG, JPG, or WebP) in `logos/`.
 2. Name it in `outlets.yaml`, for example `logo: logos/nyt.png`.
+
+If the logo is not freely licensed, don't store it: give `logo:` a link to the image instead.
 
 LinkCard shows a logo only when `logo:` names it, and sizes it automatically. It never recolors a logo, so choose one that suits the color behind it. See [logos/README.md](logos/README.md).
 

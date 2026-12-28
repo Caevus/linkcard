@@ -1,13 +1,19 @@
 # Logos
 
-Put an Outlet's logo image here (PNG, JPG, or WebP) and name it in `outlets.yaml`:
+Logos belong to their owners. LinkCard uses them only to identify the source of an article. They are not covered by the [MIT license](../LICENSE), and their use implies no affiliation with any publication or endorsement by it. A logo is removed on request: [open an issue](https://github.com/Caevus/linkcard/issues).
+
+## Adding a logo
+
+Prefer a file stored here: a stored logo asks no other site for anything, so no other site can tell which Outlet a Card is for. Store only a freely licensed file, such as one that Wikimedia Commons labels public domain. If a logo is not freely licensed, link to it instead.
+
+To store a logo, put the image (PNG, JPG, or WebP) here and name it in `outlets.yaml`:
 
 ```yaml
 The New York Times:
   logo: logos/nyt.png
 ```
 
-The path is relative to the page. A logo is never found by filename; it only shows if `logo:` names it. It can also be a link to an image, from a host that allows other sites to use its images (Wikimedia does). If the host does not, save a copy here. A logo that does not load is replaced by the Outlet name set in type.
+The path is relative to the page. A logo is never found by filename; it only shows if `logo:` names it. A link to an image works only if its host allows other sites to use its images (Wikimedia does). A logo that does not load is replaced by the Outlet name set in type.
 
 ## Sizing
 

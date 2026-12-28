@@ -45,7 +45,7 @@ outlets:
     accent: "#121212"
     font: news-serif
     weight: regular
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/The_New_York_Times_logo.png/960px-The_New_York_Times_logo.png
+    logo: logos/the-new-york-times.webp
 
   The Washington Post:
     domains: [washingtonpost.com]
@@ -54,7 +54,7 @@ outlets:
     align: center
     accent: "#111111"
     font: news-serif
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/The_Washington_Post_logo.svg/960px-The_Washington_Post_logo.svg.png
+    logo: logos/the-washington-post.webp
 
   The Wall Street Journal:
     domains: [wsj.com]
@@ -63,7 +63,7 @@ outlets:
     font: news-serif
     weight: regular
     background: "#fcfbf7"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/WSJ_Logo.svg/960px-WSJ_Logo.svg.png
+    logo: logos/the-wall-street-journal.webp
 
   AP News:
     domains: [apnews.com]
@@ -78,7 +78,7 @@ outlets:
     accent: "#fa6400"
     font: neutral-sans
     text: "#262626"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Reuters_logo_2024.svg/960px-Reuters_logo_2024.svg.png
+    logo: logos/reuters.webp
 
   BBC News:
     domains: [bbc.com, bbc.co.uk]
@@ -94,14 +94,14 @@ outlets:
     accent: "#cc0000"
     font: neutral-sans
     weight: black
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/CNN_(White).svg/960px-CNN_(White).svg.png
+    logo: logos/cnn.webp
 
   NPR:
     domains: [npr.org]
     layout: open
     detail: none
     accent: "#d62021"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/NPR_new_logo.svg/960px-NPR_new_logo.svg.png
+    logo: logos/npr.webp
 
   PBS News:
     domains: [pbs.org]
@@ -133,20 +133,20 @@ outlets:
     accent: "#003366"
     font: neutral-sans
     weight: black
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png
+    logo: logos/fox-news.webp
 
   USA Today:
     domains: [usatoday.com]
     layout: nameplate
     detail: full-rule
     accent: "#009bfe"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/USA_Today_%282020-01-29%29.svg/960px-USA_Today_%282020-01-29%29.svg.png
+    logo: logos/usa-today.webp
 
   Politico:
     domains: [politico.com]
     detail: line-below
     accent: "#d11a2a"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Politico-logo_2024_red.svg/960px-Politico-logo_2024_red.svg.png
+    logo: logos/politico.webp
 
   TIME:
     domains: [time.com]
@@ -174,7 +174,7 @@ outlets:
     weight: regular
     background: "#fff1e5"
     text: "#262a33"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Financial_Times_masthead.svg/960px-Financial_Times_masthead.svg.png
+    logo: logos/financial-times.webp
 
   NBC News:
     domains: [nbcnews.com]
@@ -190,13 +190,13 @@ outlets:
     detail: full-rule
     accent: "#000000"
     font: neutral-sans
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/CBS_News_logo_%282020%29.svg/960px-CBS_News_logo_%282020%29.svg.png
+    logo: logos/cbs-news.webp
 
   ABC News:
     domains: [abcnews.go.com]
     accent: "#1a1a1a"
     font: geometric-sans
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/ABC_News_logo_2021.svg/960px-ABC_News_logo_2021.svg.png
+    logo: logos/abc-news.webp
 
   MS NOW:
     domains: [msnbc.com, ms.now]
@@ -220,7 +220,7 @@ outlets:
     detail: line-below
     accent: "#111111"
     font: news-serif
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Los_Angeles_Times_logo.svg/960px-Los_Angeles_Times_logo.svg.png
+    logo: logos/los-angeles-times.webp
 
   New York Post:
     domains: [nypost.com]
@@ -230,7 +230,7 @@ outlets:
     accent: "#d50000"
     font: neutral-sans
     weight: black
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/New_York_Post_logo.png/960px-New_York_Post_logo.png
+    logo: logos/new-york-post.webp
 
   The Economist:
     domains: [economist.com]
@@ -239,7 +239,7 @@ outlets:
     accent: "#e3120b"
     font: news-serif
     weight: regular
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_Economist_Logo.svg/960px-The_Economist_Logo.svg.png
+    logo: logos/the-economist.webp
 
   The Atlantic:
     domains: [theatlantic.com]
@@ -249,7 +249,7 @@ outlets:
     accent: "#111111"
     font: reading-serif
     weight: regular
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_Atlantic_Logo_11.2019.svg/960px-The_Atlantic_Logo_11.2019.svg.png
+    logo: logos/the-atlantic.webp
 
   The New Yorker:
     domains: [newyorker.com]
@@ -257,7 +257,7 @@ outlets:
     accent: "#000000"
     font: news-serif
     weight: regular
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_New_Yorker_Logo.svg/960px-The_New_Yorker_Logo.svg.png
+    logo: logos/the-new-yorker.webp
 
   Newsweek:
     domains: [newsweek.com]
@@ -266,7 +266,7 @@ outlets:
     align: center
     font: news-serif
     background: "#fefcf6"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Newsweek_Logo.svg/960px-Newsweek_Logo.svg.png
+    logo: logos/newsweek.webp
     logo_size: large
 
   The Hill:
@@ -274,7 +274,7 @@ outlets:
     layout: nameplate
     align: center
     accent: "#2a52c1"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Hill_logo_%28blue_horizontal%29.svg/960px-The_Hill_logo_%28blue_horizontal%29.svg.png
+    logo: logos/the-hill.webp
 
   DW:
     domains: [dw.com]
@@ -288,7 +288,7 @@ outlets:
     layout: frame
     accent: "#00a7e3"
     font: geometric-sans
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/960px-France_24_logo_%282013%29.svg.png
+    logo: logos/france-24.webp
     logo_size: large
 
   The Independent:
@@ -307,7 +307,7 @@ outlets:
     accent: "#072a3a"
     font: reading-serif
     weight: regular
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/The_Telegraph.svg/960px-The_Telegraph.svg.png
+    logo: logos/the-telegraph.webp
 
   ProPublica:
     domains: [propublica.org]
@@ -326,7 +326,7 @@ outlets:
     accent: "#111111"
     font: news-serif
     background: "#f8f5d7"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Semafor_text_logo.svg/960px-Semafor_text_logo.svg.png
+    logo: logos/semafor.webp
 
   Vox:
     domains: [vox.com]
@@ -343,7 +343,7 @@ outlets:
     accent: "#ff0e50"
     font: news-serif
     weight: black
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Slate_new_logo.svg/960px-Slate_new_logo.svg.png
+    logo: logos/slate.webp
 
   Foreign Policy:
     domains: [foreignpolicy.com]
@@ -389,7 +389,7 @@ outlets:
     align: center
     accent: "#2a6df4"
     font: neutral-sans
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Business_Insider_2023_logo.svg/960px-Business_Insider_2023_logo.svg.png
+    logo: logos/business-insider.webp
 
   Axios:
     domains: [axios.com]
@@ -397,7 +397,7 @@ outlets:
     detail: logo-inside
     accent: "#1f6fff"
     font: geometric-sans
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Axios_logo_%282020%29.svg/960px-Axios_logo_%282020%29.svg.png
+    logo: logos/axios.webp
 
   Wired:
     domains: [wired.com]
@@ -406,7 +406,7 @@ outlets:
     accent: "#000000"
     font: neutral-sans
     weight: black
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wired_logo.svg/960px-Wired_logo.svg.png
+    logo: logos/wired.webp
 
   Ars Technica:
     domains: [arstechnica.com]
@@ -415,7 +415,7 @@ outlets:
     font: neutral-sans
     background: "#1c1e20"
     text: "#ffffff"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ars_Technica_logo_white.svg/960px-Ars_Technica_logo_white.svg.png
+    logo: logos/ars-technica.webp
 
   The Verge:
     domains: [theverge.com]
@@ -426,7 +426,7 @@ outlets:
     weight: black
     background: "#131313"
     text: "#ffffff"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_Verge_wordmark_2022.svg/960px-The_Verge_wordmark_2022.svg.png
+    logo: logos/the-verge.webp
 
   TechCrunch:
     domains: [techcrunch.com]
@@ -457,7 +457,7 @@ outlets:
     layout: nameplate
     accent: "#e50815"
     font: news-serif
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/The-Salt-Lake-Tribune-Logo.svg/960px-The-Salt-Lake-Tribune-Logo.svg.png
+    logo: logos/the-salt-lake-tribune.webp
 
   Daily Herald:
     domains: [heraldextra.com]
