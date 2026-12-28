@@ -1,6 +1,7 @@
 .scratch/
 __pycache__/
 .claude/
+.vscode/
 .env
 extension/web-ext-artifacts/
 web-ext-artifacts/
