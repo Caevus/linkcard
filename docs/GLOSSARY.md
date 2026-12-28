@@ -26,6 +26,10 @@ _Avoid_: Using it to mean the Card
 The publication an article comes from, identified by its domains and shown by name on the Card.
 _Avoid_: Source, site, publisher
 
+**Listed Outlet**:
+An Outlet with its own Theme in LinkCard. Every other Outlet is unlisted and shares the default Theme.
+_Avoid_: Customized outlet, supported outlet, curated outlet
+
 **Theme**:
 An Outlet's visual style on the Card: its Layout and options, colors, typeface, headline weight, and logo.
 _Avoid_: Style, skin, template
