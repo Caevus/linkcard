@@ -18,9 +18,10 @@
 # A new design is replacing the fields above. An entry with no "header" uses it, as the default does:
 #   layout:      nameplate, open, bar, frame, or printed (default printed)
 #   detail:      a named option of the layout. nameplate: short-underline, full-rule, double-rule.
-#                open: accent-block, none. bar: plain, dark-edge, fine-lines. frame: logo-tab, logo-inside.
+#                open: accent-block, none. bar: plain, dark-edge, light-edge, fine-lines. frame: logo-tab, logo-inside.
 #                printed: line-beside, line-below. The first one listed is the default.
 #   align:       left, center, or right. Default: center for printed, left for the others.
+#   headline_align: left or center. Default: center when align is center, left otherwise.
 #   accent:      default "#2e4a6b" (LinkCard's navy)
 #   font:        news-serif, reading-serif, neutral-sans, geometric-sans, or american-sans
 #                (default american-sans)
@@ -196,14 +197,18 @@ outlets:
 
   MS NOW:
     domains: [msnbc.com, ms.now]
-    layout: bar
-    accent: "#1010ff"
+    layout: open
+    detail: none
+    font: news-serif
+    background: "#1010ff"
+    text: "#ffffff"
     logo: logos/msnow.png
+    logo_size: large
 
   CNBC:
     domains: [cnbc.com]
     layout: bar
-    accent: "#005594"
+    accent: "#001e5a"
     font: neutral-sans
     logo: logos/cnbc.png
 
@@ -296,7 +301,7 @@ outlets:
     domains: [telegraph.co.uk]
     layout: nameplate
     align: center
-    accent: "#00457c"
+    accent: "#072a3a"
     font: reading-serif
     weight: regular
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/The_Telegraph.svg/960px-The_Telegraph.svg.png
@@ -327,7 +332,7 @@ outlets:
     accent: "#131313"
     weight: black
     background: "#fff200"
-    logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vox_logo.svg/960px-Vox_logo.svg.png
+    logo: logos/vox.png
 
   Slate:
     domains: [slate.com]
@@ -340,18 +345,22 @@ outlets:
   Foreign Policy:
     domains: [foreignpolicy.com]
     layout: bar
-    detail: dark-edge
+    detail: light-edge
     accent: "#c8102e"
     font: news-serif
+    background: "#eeebeb"
 
   Foreign Affairs:
     domains: [foreignaffairs.com]
-    detail: line-below
-    align: left
-    accent: "#8b1d1d"
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#333333"
     font: reading-serif
     weight: regular
-    background: "#fbf9f4"
+    background: "#202020"
+    text: "#ffffff"
+    logo: logos/foreign-affairs.png
 
   Forbes:
     domains: [forbes.com]

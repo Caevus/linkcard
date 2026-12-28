@@ -14,18 +14,19 @@ export function hostOf(url) {
 const DETAILS = {
   nameplate: ["short-underline", "full-rule", "double-rule"],
   open: ["accent-block", "none"],
-  bar: ["plain", "dark-edge", "fine-lines"],
+  bar: ["plain", "dark-edge", "light-edge", "fine-lines"],
   frame: ["logo-tab", "logo-inside"],
   printed: ["line-beside", "line-below"],
 };
 const ALIGNS = ["left", "center", "right"];
+const HEADLINE_ALIGNS = ["left", "center"];
 const FONTS = ["news-serif", "reading-serif", "neutral-sans", "geometric-sans", "american-sans"];
 const WEIGHTS = ["regular", "bold", "black"];
 const LOGO_SIZES = ["normal", "large"];
 const NAVY = "#2e4a6b";
 
 /** The setting names an entry may hold, in the new design and in the old one. */
-const NAMES = ["domains", "layout", "detail", "align", "accent", "font", "weight", "background", "text", "logo", "logo_size", "site_icon"];
+const NAMES = ["domains", "layout", "detail", "align", "headline_align", "accent", "font", "weight", "background", "text", "logo", "logo_size", "site_icon"];
 const OLD_NAMES = ["domains", "background", "text", "accent", "font", "header", "weight", "name_color", "logo"];
 
 /**
@@ -45,11 +46,13 @@ function toSettings(name, o, listed, warn) {
   const oneOf = (setting, values, fallback) => valid(setting, (v) => values.includes(v), fallback);
   const color = (setting, fallback) => valid(setting, (v) => /^#[0-9a-f]{6}$/i.test(v), fallback);
   const layout = oneOf("layout", Object.keys(DETAILS), "printed");
+  const align = oneOf("align", ALIGNS, layout === "printed" ? "center" : "left");
   return {
     listed,
     layout,
     detail: oneOf("detail", DETAILS[layout], DETAILS[layout][0]),
-    align: oneOf("align", ALIGNS, layout === "printed" ? "center" : "left"),
+    align,
+    headlineAlign: oneOf("headline_align", HEADLINE_ALIGNS, align === "center" ? "center" : "left"),
     accent: color("accent", NAVY),
     font: oneOf("font", FONTS, "american-sans"),
     weight: oneOf("weight", WEIGHTS, "bold"),

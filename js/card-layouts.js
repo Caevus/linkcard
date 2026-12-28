@@ -63,7 +63,8 @@ const BAR = 164; // the height of the Bar, a dark edge included
 
 /** Bar: the logo in a solid bar of the accent color across the top. */
 async function bar(ctx, article, theme, logo) {
-  const edge = theme.detail === "dark-edge" ? 10 : 0;
+  const edgeColor = { "dark-edge": theme.darkEdge, "light-edge": theme.lightEdge }[theme.detail];
+  const edge = edgeColor ? 10 : 0;
   const mark = await outletMark(ctx, article, theme, logo, {
     color: theme.onAccent, surface: theme.accent, maxWidth: 640, maxHeight: 112, area: 38000, cap: [56, 40],
     wide: theme.align === "center" ? 1.58 : 1, // a wide logo alone in the middle has room to be larger
@@ -73,8 +74,8 @@ async function bar(ctx, article, theme, logo) {
   const solid = BAR - edge + down;
   ctx.fillStyle = theme.accent;
   ctx.fillRect(0, 0, W, solid);
-  if (theme.detail === "dark-edge") {
-    ctx.fillStyle = theme.darkEdge;
+  if (edge) {
+    ctx.fillStyle = edgeColor;
     ctx.fillRect(0, solid, W, edge);
   }
   mark.draw(ctx, leftOf(theme, mark.width), solid / 2 + 2 - mark.height / 2);

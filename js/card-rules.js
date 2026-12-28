@@ -45,7 +45,7 @@ function setHeadlineType(ctx, theme, size) {
  * With `fewerLines`, fewer and wider lines are preferred to larger type.
  */
 export function fitHeadline(ctx, theme, text, { maxWidth = WIDTH, maxHeight, fewerLines = false }) {
-  const leading = theme.type.leading + (theme.align === "center" ? 0.04 : 0);
+  const leading = theme.type.leading + (theme.headlineAlign === "center" ? 0.04 : 0);
   const measure = (size) => {
     setHeadlineType(ctx, theme, size);
     const widths = new Map();
@@ -63,18 +63,18 @@ export function fitHeadline(ctx, theme, text, { maxWidth = WIDTH, maxHeight, few
   const fit = breakLines(text, {
     measure, maxWidth, maxHeight, fewerLines,
     maxSize: HEAD_MAX, minSize: HEAD_MIN,
-    centered: theme.align === "center",
+    centered: theme.headlineAlign === "center",
   });
   ctx.restore();
   return fit;
 }
 
 /**
- * Draw a fitted headline with `top` at the first line's cap height. It is centered when the logo is, and
- * left-aligned otherwise, with an opening quotation mark hung in the margin.
+ * Draw a fitted headline with `top` at the first line's cap height, centered or left-aligned by the Theme's
+ * `headlineAlign`. Left-aligned, an opening quotation mark hangs in the margin.
  */
 export function drawHeadline(ctx, theme, fit, top) {
-  const centered = theme.align === "center";
+  const centered = theme.headlineAlign === "center";
   ctx.save();
   setHeadlineType(ctx, theme, fit.size);
   ctx.fillStyle = theme.text;

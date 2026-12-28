@@ -41,7 +41,8 @@ function resolveDesign(spec) {
   return {
     layout: spec.layout,
     detail: spec.detail,
-    align: spec.align,
+    align: spec.align, // of the logo, the rules, and the Outlet name
+    headlineAlign: spec.headlineAlign,
     logoSize: spec.logoSize,
     siteIcon: spec.siteIcon,
     type,
@@ -51,6 +52,7 @@ function resolveDesign(spec) {
     accent: css(accent),
     onAccent: onAccent(accent, bg),
     darkEdge: css(rgb(DARK_TYPE)), // under a Bar
+    lightEdge: css(rgb(LIGHT_ICON)), // the same, white, for a Card that is not
     barRule: css(mix(bg, fg, 0.43)), // the fine lines under a Bar
     rule: css(mix(bg, accent, 0.48)), // the fine line of Printed
     paleRule: css(mix(bg, fg, 0.12)), // the full-width line under Nameplate's short underline

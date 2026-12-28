@@ -175,7 +175,7 @@ function el(tag, text = "", className = "") {
 /** The settings as the registry resolved them: words, then colors, then the logo. */
 function settingsLine(spec) {
   const words = spec.layout
-    ? [`${spec.layout}/${spec.detail}`, spec.align, spec.font, spec.weight, spec.logoSize === "large" ? "large logo" : "", spec.siteIcon ? "site icon" : ""]
+    ? [`${spec.layout}/${spec.detail}`, spec.align, spec.headlineAlign === spec.align ? "" : `headline ${spec.headlineAlign}`, spec.font, spec.weight, spec.logoSize === "large" ? "large logo" : "", spec.siteIcon ? "site icon" : ""]
     : ["old design", spec.band ? "band" : "stripe", spec.serif ? "serif" : "sans", String(spec.weight)];
   const line = el("div", words.filter(Boolean).join(" · "));
   for (const [setting, value] of [["background", spec.background], ["text", spec.text], ["accent", spec.accent], ["name", spec.nameColor]]) {
