@@ -1,4 +1,4 @@
-// Image loading for the Card: logos and site icons.
+// Image loading and margins for the Card: logos and site icons.
 const imageCache = new Map();
 
 /** Load an image (cached per src, failures included); resolves null on any failure. Cross-origin requests are anonymous so the canvas stays exportable. */
@@ -17,4 +17,21 @@ function fetchImage(src) {
     img.onerror = () => done(null);
     try { img.src = new URL(src, document.baseURI).href; } catch { done(null); }
   });
+}
+
+const INK = 24; // a pixel no more opaque than this (of 255) is margin
+
+/** The part of the image inside its transparent margins, or null if nothing is inside them. */
+export function inkBox(data, width, height) {
+  let left = width, top = height, right = 0, bottom = 0;
+  for (let y = 0; y < height; y++) {
+    for (let x = 0; x < width; x++) {
+      if (data[(y * width + x) * 4 + 3] <= INK) continue;
+      left = Math.min(left, x);
+      right = Math.max(right, x + 1);
+      top = Math.min(top, y);
+      bottom = Math.max(bottom, y + 1);
+    }
+  }
+  return right ? { x: left, y: top, width: right - left, height: bottom - top } : null;
 }

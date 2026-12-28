@@ -1,8 +1,7 @@
 // A logo at the head of a Card, sized so that wide, tall, and square ones look equally large.
-import { loadImage } from "./images.js";
+import { loadImage, inkBox } from "./images.js";
 
 const VECTOR_WIDTH = 1600; // a vector file has a small nominal size, so it is rastered this wide
-const INK = 24; // a pixel no more opaque than this (of 255) is margin
 
 const trims = new Map();
 
@@ -17,22 +16,13 @@ function trim(img, src) {
   let data;
   try { data = ctx.getImageData(0, 0, whole.width, whole.height).data; } catch { return null; }
 
-  let left = whole.width, top = whole.height, right = 0, bottom = 0;
-  for (let y = 0; y < whole.height; y++) {
-    for (let x = 0; x < whole.width; x++) {
-      if (data[(y * whole.width + x) * 4 + 3] <= INK) continue;
-      left = Math.min(left, x);
-      right = Math.max(right, x + 1);
-      top = Math.min(top, y);
-      bottom = y + 1;
-    }
-  }
-  if (!bottom) return null;
+  const box = inkBox(data, whole.width, whole.height);
+  if (!box) return null; // fully transparent
 
   const out = document.createElement("canvas");
-  out.width = right - left;
-  out.height = bottom - top;
-  out.getContext("2d").drawImage(whole, -left, -top);
+  out.width = box.width;
+  out.height = box.height;
+  out.getContext("2d").drawImage(whole, -box.x, -box.y);
   return out;
 }
 

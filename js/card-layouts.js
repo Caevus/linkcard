@@ -17,7 +17,7 @@ function headline(ctx, article, theme, { top, bottom, bias, maxWidth }) {
 /** Nameplate: a large logo over a rule. */
 async function nameplate(ctx, article, theme, logo) {
   const mark = await outletMark(ctx, article, theme, logo,
-    { color: theme.text, maxWidth: 700, maxHeight: 98, area: 34000, cap: [51.6, 34] });
+    { color: theme.text, surface: theme.background, maxWidth: 700, maxHeight: 98, area: 34000, cap: [51.6, 34] });
   const x = leftOf(theme, mark.width);
   mark.draw(ctx, x, Math.min(81 - mark.height / 2, 130 - mark.height - mark.drop)); // descenders clear the rule
 
@@ -40,7 +40,7 @@ async function nameplate(ctx, article, theme, logo) {
 /** Open: a small logo on a quiet page, and a line above the footer. */
 async function open(ctx, article, theme, logo) {
   const mark = await outletMark(ctx, article, theme, logo,
-    { color: theme.text, maxWidth: 480, maxHeight: 108, area: 14000, cap: [40, 30] });
+    { color: theme.text, surface: theme.background, maxWidth: 480, maxHeight: 108, area: 14000, cap: [40, 30] });
   // level with the accent block, unless a tall logo needs more room above
   mark.draw(ctx, leftOf(theme, mark.width), Math.max(77, 30 + mark.height / 2) - mark.height / 2);
   if (theme.detail === "accent-block") {
@@ -56,8 +56,8 @@ async function open(ctx, article, theme, logo) {
 
 /** Printed: a small logo with a fine rule, set with its headline as one group in white space. */
 async function printed(ctx, article, theme, logo) {
-  const mark = await outletMark(ctx, article, theme, logo, 
-    { color: theme.text, maxWidth: 560, maxHeight: 100, area: 22900, cap: [46, 34] });
+  const mark = await outletMark(ctx, article, theme, logo,
+    { color: theme.text, surface: theme.background, maxWidth: 560, maxHeight: 100, area: 22900, cap: [46, 34] });
   const top = 56, gap = 56;
   const header = mark.height + mark.drop + gap;
   const fit = fitHeadline(ctx, theme, article.headline, { maxHeight: HEADLINE_BOTTOM - top - header, fewerLines: true });

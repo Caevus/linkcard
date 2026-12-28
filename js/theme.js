@@ -13,11 +13,12 @@ const lum = (c) => {
   });
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;
 };
-const contrast = (a, b) => {
+export const contrast = (a, b) => {
   const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x);
   return (hi + 0.05) / (lo + 0.05);
 };
 export const css = (c) => `rgb(${c[0]},${c[1]},${c[2]})`;
+export const channels = (color) => color.match(/\d+/g).map(Number); // of a color written by css()
 
 const DARK_ICON = "#2b2b2b", LIGHT_ICON = "#ffffff";
 
