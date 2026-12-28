@@ -20,6 +20,23 @@ LinkCard is a set of static files.
 3. To see the page in each state, open http://localhost:8000/dev/states.html. It links every test fixture as a read-from-tab result, gives each article link to paste for the guessed state, and shows the page in an 800x600 frame like the extension popup.
 4. After editing, hard reload (Ctrl+Shift+R). This server sends no cache headers, so browsers keep serving old copies of the scripts.
 
+### Check the page at popup size
+
+```sh
+node dev/check-popup.mjs
+```
+
+This loads a test fixture in an 800x600 frame in a headless Edge or Chrome, with its own server, so you do not need one running. For each Format it reports whether the page scrolls, the Format menu or the row under the Message wraps, a button falls outside the frame, or the page logs an error, and shows what **Copy message** copies (your clipboard is not changed). It saves a screenshot of each Format to a new folder in the system temp directory. The exit code is 1 if it finds a problem.
+
+| Option | Effect |
+| --- | --- |
+| `--fixture nyt` | Use `test/fixtures/nyt.snapshot.json`. The default is `ap-news`. |
+| `--headline "..."` | Type this headline into Edit details first. |
+| `--format social` | Check one Format only. |
+| `--out <folder>` | Save the screenshots here. |
+
+If it cannot find your browser, set `LINKCARD_BROWSER` to the browser's program file. It does not cover Firefox, so check Firefox by hand.
+
 ### Point the extension at your local server
 
 1. Set `SITE_URL` in `extension/config.js` to your local server, for example `http://localhost:8000/`.
