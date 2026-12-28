@@ -16,6 +16,7 @@ let snapshot = null; // the Snapshot behind the current Card, if any
 let article = null; // { headline, outlet, date, link, domain }
 let lastSource = null; // read source of the last show(); Edit details opens only when it changes
 let format = formatFor(recallFormat());
+let message = null; // the Message in the box, as built by the last update()
 
 function showError(text) {
   $("error").textContent = text || "";
@@ -53,8 +54,10 @@ function shownDate(typed) {
   return /^\d/.test(typed.trim()) ? prettyDate(typed) || typed : typed;
 }
 
-/** The row under the Message: the wrap checkbox, or the Format's hint. */
-function showFormatRow() {
+/** What depends on the Format: which box shows the Message, and the row under it (wrap checkbox or hint). */
+function showFormatLayout() {
+  $("message").hidden = !!format.preview;
+  $("preview").hidden = !format.preview;
   $("wrapOption").hidden = !format.wrapOption;
   $("hint").hidden = !!format.wrapOption;
   $("hint").textContent = format.hint || "";
@@ -63,7 +66,7 @@ function showFormatRow() {
 function pickFormat(id) {
   format = formatFor(id);
   rememberFormat(format.id);
-  showFormatRow();
+  showFormatLayout();
   update();
 }
 
@@ -82,12 +85,12 @@ for (const { id, name } of FORMATS) {
   item.append(radio, text);
   $("formats").append(item);
 }
-showFormatRow();
+showFormatLayout();
 
 /** Standalone only: the Message box grows to fit all of its text, in every browser. Framed, the fixed 86px from the CSS applies. */
 function fitMessage() {
-  if (framed) return;
   const box = $("message");
+  if (framed || box.hidden) return; // the formatted view sizes itself
   const y = window.scrollY; // the collapse below can shorten the page and clamp the scroll position
   box.style.height = "0px"; // collapse first so scrollHeight measures the text, not the old height
   const cs = getComputedStyle(box);
@@ -96,6 +99,17 @@ function fitMessage() {
   window.scrollTo(window.scrollX, y);
 }
 window.addEventListener("resize", fitMessage); // wrapping changes with width
+
+function showMessage(shown) {
+  message = buildMessage(shown, format.id, $("suppress").checked);
+  $("message").value = message.text;
+  $("preview").innerHTML = format.preview ? message.html : ""; // buildMessage escapes everything from the article
+  for (const a of $("preview").querySelectorAll("a")) {
+    a.target = "_blank"; // never navigate the popup's frame away from LinkCard
+    a.rel = "noopener noreferrer";
+  }
+  fitMessage();
+}
 
 let renderId = 0;
 /** Renders offscreen and blits only if still the latest call (last call wins). Resolves to the canvas it drew, or null with no article. */
@@ -107,8 +121,7 @@ async function update() {
   article.date = $("date").value;
   refreshOpenInTab();
   const shown = { ...article, date: shownDate(article.date) };
-  $("message").value = buildMessage(shown, format.id, $("suppress").checked).text;
-  fitMessage();
+  showMessage(shown);
   const spec = registry.specFor(article.outlet, article.domain);
   const id = ++renderId;
   const off = document.createElement("canvas");
@@ -245,13 +258,28 @@ $("copyImage").addEventListener("click", async () => {
   }
 });
 
+/** Selects the whole Message box, so it can be copied by hand. */
+function selectMessage() {
+  if (!format.preview) { $("message").select(); return; }
+  $("preview").focus();
+  getSelection().selectAllChildren($("preview"));
+}
+
+const blobAs = (type, data) => new Blob([data], { type });
+
 $("copyMessage").addEventListener("click", async () => {
   clearFailures();
+  if (!article) return;
+  update(); // the Message is built before update() first awaits, so it is current even mid-typing
+  const { text, html } = message;
   try {
-    await navigator.clipboard.writeText($("message").value);
+    // the write must start inside the click (user activation): nothing is awaited before it
+    await (html
+      ? navigator.clipboard.write([new ClipboardItem({ "text/plain": blobAs("text/plain", text), "text/html": blobAs("text/html", html) })])
+      : navigator.clipboard.writeText(text));
     flashCopied($("copyMessage"));
   } catch {
-    $("message").select();
+    selectMessage();
     flashFailure($("copyMessage"), "Select and copy");
   }
 });
