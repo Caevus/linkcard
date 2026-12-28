@@ -2,7 +2,8 @@
 import { loadRegistry } from "./outlet-registry.js";
 import { resolveTheme } from "./theme.js";
 import { renderCard } from "./card-renderer.js";
-import { buildMessage } from "./message.js";
+import { buildMessage, formatFor, FORMATS } from "./message.js";
+import { recallFormat, rememberFormat } from "./format-memory.js";
 import { parseArticle, upgradeSnapshot, prettyDate } from "./parser.js";
 import { snapshotFromHash, editsFromHash, encodeSnapshot, encodeEdits, FRAGMENT_KEY, EDITS_KEY } from "./fragment.js";
 import { buildBookmarklet } from "./bookmarklet.js";
@@ -14,6 +15,7 @@ let registry = null;
 let snapshot = null; // the Snapshot behind the current Card, if any
 let article = null; // { headline, outlet, date, link, domain }
 let lastSource = null; // read source of the last show(); Edit details opens only when it changes
+let format = formatFor(recallFormat());
 
 function showError(text) {
   $("error").textContent = text || "";
@@ -51,6 +53,37 @@ function shownDate(typed) {
   return /^\d/.test(typed.trim()) ? prettyDate(typed) || typed : typed;
 }
 
+/** The row under the Message: the wrap checkbox, or the Format's hint. */
+function showFormatRow() {
+  $("wrapOption").hidden = !format.wrapOption;
+  $("hint").hidden = !!format.wrapOption;
+  $("hint").textContent = format.hint || "";
+}
+
+function pickFormat(id) {
+  format = formatFor(id);
+  rememberFormat(format.id);
+  showFormatRow();
+  update();
+}
+
+// The Format menu is a radio group, so arrow keys and screen reader announcements come with it.
+for (const { id, name } of FORMATS) {
+  const radio = document.createElement("input");
+  radio.type = "radio";
+  radio.name = "format";
+  radio.value = id;
+  radio.checked = id === format.id;
+  radio.addEventListener("change", () => pickFormat(id));
+  const text = document.createElement("span");
+  text.textContent = name;
+  const item = document.createElement("label");
+  item.className = "format-item";
+  item.append(radio, text);
+  $("formats").append(item);
+}
+showFormatRow();
+
 /** Standalone only: the Message box grows to fit all of its text, in every browser. Framed, the fixed 86px from the CSS applies. */
 function fitMessage() {
   if (framed) return;
@@ -74,7 +107,7 @@ async function update() {
   article.date = $("date").value;
   refreshOpenInTab();
   const shown = { ...article, date: shownDate(article.date) };
-  $("message").value = buildMessage(shown, $("suppress").checked);
+  $("message").value = buildMessage(shown, format.id, $("suppress").checked).text;
   fitMessage();
   const spec = registry.specFor(article.outlet, article.domain);
   const id = ++renderId;
