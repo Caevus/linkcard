@@ -54,13 +54,25 @@ function shownDate(typed) {
   return /^\d/.test(typed.trim()) ? prettyDate(typed) || typed : typed;
 }
 
+const andList = new Intl.ListFormat("en");
+
+/** The row under the Message for a hint Format: the hint, or a warning naming the sites the Message is too long for. */
+function showLengthWarning(tooLong = []) {
+  const warning = tooLong.length
+    ? `Too long for ${andList.format(tooLong.map((s) => `${s.name} (${s.limit})`))}. You may need to trim it.`
+    : "";
+  // unchanged text is left alone, so a screen reader doesn't announce it again on every edit
+  if ($("warning").textContent !== warning) $("warning").textContent = warning;
+  $("hint").hidden = !!format.wrapOption || !!warning;
+}
+
 /** What depends on the Format: which box shows the Message, and the row under it (wrap checkbox or hint). */
 function showFormatLayout() {
   $("message").hidden = !!format.preview;
   $("preview").hidden = !format.preview;
   $("wrapOption").hidden = !format.wrapOption;
-  $("hint").hidden = !!format.wrapOption;
   $("hint").textContent = format.hint || "";
+  showLengthWarning(); // update() brings it back if the Message is too long
 }
 
 function pickFormat(id) {
@@ -103,6 +115,7 @@ window.addEventListener("resize", fitMessage); // wrapping changes with width
 function showMessage(shown) {
   message = buildMessage(shown, format.id, $("suppress").checked);
   $("message").value = message.text;
+  showLengthWarning(message.tooLong);
   $("preview").innerHTML = format.preview ? message.html : ""; // buildMessage escapes everything from the article
   for (const a of $("preview").querySelectorAll("a")) {
     a.target = "_blank"; // never navigate the popup's frame away from LinkCard

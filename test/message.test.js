@@ -71,3 +71,28 @@ test("Message: HTML in a headline stays text in the HTML versions", () => {
     assert.ok(!html.includes("<img"), format);
   }
 });
+
+test("Message: length limits for X, Bluesky, and Threads", () => {
+  const short = "https://example.com/a"; // X counts 23, Bluesky shows "example.com/a" (13), Threads counts 21
+  const tooLong = (headline, link = short) =>
+    buildMessage({ headline, outlet: "", date: "", link }, "social").tooLong.map((s) => `${s.name} ${s.limit}`);
+  const a = (n) => "a".repeat(n);
+
+  // Each headline is followed by one new line and the link.
+  assert.deepEqual(tooLong(a(256)), []); // X: 256 + 1 + 23 = 280
+  assert.deepEqual(tooLong(a(257)), ["X 280"]);
+  assert.deepEqual(tooLong(a(286)), ["X 280"]); // Bluesky: 286 + 1 + 13 = 300
+  assert.deepEqual(tooLong(a(287)), ["X 280", "Bluesky 300"]);
+  assert.deepEqual(tooLong(a(478)), ["X 280", "Bluesky 300"]); // Threads: 478 + 1 + 21 = 500
+  assert.deepEqual(tooLong(a(479)), ["X 280", "Bluesky 300", "Threads 500"]);
+
+  // A long link counts in full on Threads only.
+  assert.deepEqual(tooLong("Headline", `https://example.com/news/${a(600)}?utm=${a(50)}`), ["Threads 500"]);
+
+  // X counts wide characters and emoji as 2, whatever an emoji is made of; accents and curly quotes count as 1.
+  for (const two of ["中", "👨‍👩‍👧‍👦", "👍🏽", "🇺🇸", "1️⃣", "❤️"]) {
+    assert.deepEqual(tooLong(two.repeat(128)).filter((s) => s.startsWith("X")), [], two);
+    assert.deepEqual(tooLong(two.repeat(128) + "a").filter((s) => s.startsWith("X")), ["X 280"], two);
+  }
+  assert.deepEqual(tooLong("é’".normalize("NFD").repeat(128)), []);
+});

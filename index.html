@@ -84,6 +84,8 @@
   .copy { margin-top: 8px; }
   label.wrap { display: flex; align-items: center; gap: 8px; margin: 6px 0 0; font: 400 16px/22px var(--serif); color: var(--ink); cursor: pointer; }
   .hint { margin: 6px 0 0; color: var(--ink-mid); }
+  .warning { margin: 6px 0 0; color: var(--accent); font-weight: 600; }
+  .warning:empty { margin: 0; } /* never display:none: a screen reader must know the region before its text changes */
   #edit { margin-top: 8px; }
   .fields { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 8px 12px; margin: 8px 0; }
   .fields label { margin: 0; }
@@ -94,7 +96,7 @@
   body.framed { padding: 8px; }
   /* Popup fit. --budget is everything on the framed page except the Card's canvas, with Edit details closed (all px line heights):
      body padding 8+8 = 16; wordmark 34 + 10 margin = 44; Card border 1+1 = 2; actions 8 margin + 34 buttons = 42;
-     Message block 16 margin + 28 label + 2 margin + 24 format row + 6 margin + 86 box + 8 + 34 Copy message + 6 + 22 wrap checkbox or hint = 232;
+     Message block 16 margin + 28 label + 2 margin + 24 format row + 6 margin + 86 box + 8 + 34 Copy message + 6 + 22 wrap checkbox, hint, or length warning = 232;
      Edit details 8 margin + 24 summary = 32. Slack 4 (sub-pixel rounding differs by browser).  16+44+2+42+232+32+4 = 372. Card width = (100vh - budget) x 1200/630. */
   .framed { --budget: 372px; }
   .framed .card { width: min(100%, calc((100vh - var(--budget)) * 1200 / 630)); }
@@ -125,6 +127,7 @@
       <div class="copy"><button id="copyMessage" type="button" class="btn">Copy message</button></div>
       <label id="wrapOption" class="wrap"><input id="suppress" type="checkbox" checked> Wrap link in &lt;&gt; (stops Discord adding its own preview)</label>
       <p id="hint" class="hint" hidden></p>
+      <p id="warning" class="warning" role="status"></p>
     </div>
 
     <details id="edit" open>
