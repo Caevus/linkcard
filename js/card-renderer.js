@@ -2,6 +2,7 @@
 import { W, H, drawFooter } from "./card-rules.js";
 import { LAYOUTS } from "./card-layouts.js";
 import { FOOTER_FACE, loadFaces } from "./fonts.js";
+import { loadLogo } from "./logo-mark.js";
 import { writingOf } from "./writing.js";
 
 /**
@@ -15,10 +16,12 @@ export async function renderCard(canvas, article, theme, logo = null) {
   // composed letters, as the stored fonts hold them: an accent typed apart from its letter is joined to it
   const [headline, outlet, date] = [article.headline, article.outlet, article.date].map((s) => (s ?? "").normalize());
   article = { ...article, headline, outlet, date };
-  await loadFaces([
-    [theme.type, headline],
-    ...(logo ? [] : [[theme.type, outlet]]), // a logo that fails to load has its name loaded when that shows
-    [FOOTER_FACE, `${date}${article.domain ?? ""}`],
+  // Everything is asked for at once, so that the waits run together. The name's font is waited for only if there
+  // is no logo to show in its place.
+  const name = loadFaces([[theme.type, outlet]]);
+  await Promise.all([
+    loadFaces([[theme.type, headline], [FOOTER_FACE, `${date}${article.domain ?? ""}`]]),
+    loadLogo(logo).then((image) => image || name),
   ]);
   canvas.width = W;
   canvas.height = H;

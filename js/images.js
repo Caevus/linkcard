@@ -8,9 +8,37 @@ export function loadImage(src) {
   return imageCache.get(src);
 }
 
-function fetchImage(src) {
+const SVG = /^data:image\/svg\+xml|^(?!data:).*\.svg([?#]|$)/i;
+const ABSOLUTE = /^\s*(\d*\.?\d+)\s*(px|pt|pc|in|cm|mm)?\s*$/; // a percentage gives an image no size of its own
+
+async function fetchImage(src) {
+  const sized = SVG.test(src) ? await sizedSvg(src).catch(() => null) : null;
+  return (sized && await decode(sized)) || decode(src);
+}
+
+/**
+ * The SVG file as a data: URL with a width and height, taken from its viewBox, or null if it has both or no
+ * viewBox. Firefox's drawImage stretches a file without them out of shape. The size is the one browsers report for
+ * such a file: the viewBox's shape, fitted into 300 x 150 unless one side is given. The file is untrusted: the
+ * markup is only parsed, and used as an image.
+ */
+async function sizedSvg(src) {
+  const response = await fetch(new URL(src, document.baseURI));
+  if (!response.ok) return null;
+  const root = new DOMParser().parseFromString(await response.text(), "image/svg+xml").documentElement;
+  if (root.localName !== "svg") return null;
+  const [width, height] = ["width", "height"].map((name) => Number(ABSOLUTE.exec(root.getAttribute(name) ?? "")?.[1]));
+  if (width > 0 && height > 0) return null;
+  const [, , across, down] = (root.getAttribute("viewBox") ?? "").trim().split(/[\s,]+/).map(Number);
+  if (!(across > 0 && down > 0)) return null;
+  const scale = width > 0 ? width / across : height > 0 ? height / down : Math.min(300 / across, 150 / down);
+  root.setAttribute("width", across * scale);
+  root.setAttribute("height", down * scale);
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(new XMLSerializer().serializeToString(root))}`;
+}
+
+function decode(src) {
   return new Promise((done) => {
-    if (!src) return done(null);
     const img = new Image();
     if (!src.startsWith("data:")) img.crossOrigin = "anonymous";
     img.onload = () => done(img.naturalWidth ? img : null);

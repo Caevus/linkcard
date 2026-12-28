@@ -31,6 +31,11 @@ function trimmedLogo(src) {
   return trims.get(src);
 }
 
+/** The trimmed logo, or null if there is none to show, or none yet (see late.js). */
+export function loadLogo(src) {
+  return src ? inTime(trimmedLogo(src)) : Promise.resolve(null);
+}
+
 /**
  * The logo at its size for a Layout, or null if there is none to show, or none yet (see late.js). `area` is the
  * visual area it aims for, in square pixels, and `maxWidth` and `maxHeight` are the Layout's room. `wide`
@@ -39,7 +44,7 @@ function trimmedLogo(src) {
  * `large` was asked for.
  */
 export async function logoMark(src, { area, maxWidth, maxHeight, wide = 1, large = false }) {
-  const image = src ? await inTime(trimmedLogo(src)) : null;
+  const image = await loadLogo(src);
   if (!image) return null;
   const aspect = image.width / image.height;
   if (large) {

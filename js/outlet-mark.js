@@ -30,7 +30,7 @@ export async function outletMark(ctx, article, theme, logo, { color, surface, ma
     return { sized, lead: sized ? sized.width + Math.round(cap * ICON_GAP) : 0 }; // lead: the room it takes
   };
 
-  await loadFaces([[theme.type, name]]); // at once, unless a configured logo failed to load
+  await loadFaces([[theme.type, name]]); // at once: the renderer has waited for it
   const type = faceFor(theme.type, name);
   const writing = writingOf(name);
   const set = (size) => setType(ctx, type, type.weights.black, size, TRACKING, writing);
