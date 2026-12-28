@@ -1,5 +1,5 @@
 // The rules every Card follows, whatever its Layout: size, margins, headline, and footer.
-import { breakLines } from "./line-breaker.js";
+import { breakLines, graphemesOf, mostThatFit } from "./line-breaker.js";
 import { FOOTER_FACE, faceFor } from "./fonts.js";
 import { writingOf } from "./writing.js";
 
@@ -39,9 +39,9 @@ export const widthOf = (ctx, text) => ctx.measureText(text).width - (parseFloat(
 /** The text, cut by characters and ended with "…" if it is wider than maxWidth. */
 export function cutToWidth(ctx, text, maxWidth) {
   if (widthOf(ctx, text) <= maxWidth) return text;
-  const chars = [...text];
-  while (chars.length && widthOf(ctx, `${chars.join("").trimEnd()}…`) > maxWidth) chars.pop();
-  return `${chars.join("").trimEnd()}…`;
+  const chars = graphemesOf(text);
+  const cutAt = (n) => `${chars.slice(0, n).join("").trimEnd()}…`;
+  return cutAt(mostThatFit(chars.length, (n) => widthOf(ctx, cutAt(n)) <= maxWidth));
 }
 
 // Large type needs less leading and takes tighter spacing: 0 at 40px, 1 from 72px up.

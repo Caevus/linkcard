@@ -19,6 +19,20 @@ function fetchImage(src) {
   });
 }
 
+/**
+ * The image drawn at width x height on a canvas of its own, and the pixels read back from it: { canvas, data }.
+ * `quality` is the smoothing of the resize. Throws if the pixels can't be read.
+ */
+export function readPixels(img, width, height, quality = "low") {
+  const canvas = document.createElement("canvas");
+  canvas.width = width;
+  canvas.height = height;
+  const ctx = canvas.getContext("2d", { willReadFrequently: true });
+  ctx.imageSmoothingQuality = quality;
+  ctx.drawImage(img, 0, 0, width, height);
+  return { canvas, data: ctx.getImageData(0, 0, width, height).data };
+}
+
 const INK = 24; // a pixel no more opaque than this (of 255) is margin
 
 /** The part of the image inside its transparent margins, or null if nothing is inside them. */

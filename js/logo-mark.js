@@ -1,5 +1,6 @@
 // A logo at the head of a Card, sized so that wide, tall, and square ones look equally large.
-import { loadImage, inkBox } from "./images.js";
+import { loadImage, readPixels, inkBox } from "./images.js";
+import { inTime } from "./late.js";
 
 const VECTOR_WIDTH = 1600; // a vector file has a small nominal size, so it is rastered this wide
 const LARGE = 1.5; // how much taller and wider the `large` logo size is than a Layout's usual one
@@ -9,13 +10,10 @@ const trims = new Map();
 /** The image with its transparent margins cut off, on a canvas, or null if nothing of it can be read. */
 function trim(img, src) {
   const up = /\.svg(\?|$)/i.test(src) ? VECTOR_WIDTH / img.naturalWidth : 1;
-  const whole = document.createElement("canvas");
-  whole.width = Math.round(img.naturalWidth * up);
-  whole.height = Math.round(img.naturalHeight * up);
-  const ctx = whole.getContext("2d", { willReadFrequently: true });
-  ctx.drawImage(img, 0, 0, whole.width, whole.height);
-  let data;
-  try { data = ctx.getImageData(0, 0, whole.width, whole.height).data; } catch { return null; }
+  let whole, data;
+  try {
+    ({ canvas: whole, data } = readPixels(img, Math.round(img.naturalWidth * up), Math.round(img.naturalHeight * up)));
+  } catch { return null; }
 
   const box = inkBox(data, whole.width, whole.height);
   if (!box) return null; // fully transparent
@@ -27,20 +25,21 @@ function trim(img, src) {
   return out;
 }
 
-/** The trimmed logo of a path or link (cached), or null if it fails to load or to be read. */
+/** The trimmed logo of a path or link (cached, as a promise), or null if it fails to load or to be read. */
 function trimmedLogo(src) {
   if (!trims.has(src)) trims.set(src, loadImage(src).then((img) => img && trim(img, src)));
   return trims.get(src);
 }
 
 /**
- * The logo at its size for a Layout, or null if there is none to show. `area` is the visual area it aims for,
- * in square pixels, and `maxWidth` and `maxHeight` are the Layout's room. `wide` multiplies the area of a logo
- * at least four times as wide as it is tall. `large` scales the area and the height limit up, but not the width
- * limit. Returns a mark, as outletMark does (outlet-mark.js), with `large` set if it was asked for.
+ * The logo at its size for a Layout, or null if there is none to show, or none yet (see late.js). `area` is the
+ * visual area it aims for, in square pixels, and `maxWidth` and `maxHeight` are the Layout's room. `wide`
+ * multiplies the area of a logo at least four times as wide as it is tall. `large` scales the area and the height
+ * limit up, but not the width limit. Returns a mark, as outletMark does (outlet-mark.js), with `needsRoom` set if
+ * `large` was asked for.
  */
 export async function logoMark(src, { area, maxWidth, maxHeight, wide = 1, large = false }) {
-  const image = src ? await trimmedLogo(src) : null;
+  const image = src ? await inTime(trimmedLogo(src)) : null;
   if (!image) return null;
   const aspect = image.width / image.height;
   if (large) {
@@ -55,7 +54,7 @@ export async function logoMark(src, { area, maxWidth, maxHeight, wide = 1, large
     width,
     height,
     drop: 0,
-    large,
+    needsRoom: large,
     draw(ctx, x, y) {
       ctx.save();
       ctx.imageSmoothingQuality = "high";

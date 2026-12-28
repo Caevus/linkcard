@@ -1,7 +1,5 @@
 // The Card's typefaces: woff2 files stored in fonts/, each loaded when a Card first needs its letters.
-
-/** How long a Card waits for a font before it is drawn in a system font. */
-const WAIT = 4000;
+import { inTime } from "./late.js";
 
 /**
  * The parts of a typeface beyond its Latin file, each a file of its own, by the characters it holds (Google
@@ -105,7 +103,7 @@ export function faceFor(face, text) {
 
 const loads = new Map();
 
-/** Loads one file of a face: the Latin one, or the named subset. */
+/** Loads one file of a face: the Latin one, or the named subset. Resolves to whether it can be used. */
 function loadFile({ family, file, range }, subset) {
   const name = subset ? file.replace(".woff2", `-${subset}.woff2`) : file;
   if (!loads.has(name)) {
@@ -113,8 +111,8 @@ function loadFile({ family, file, range }, subset) {
     const descriptors = { weight: range, ...(subset && { unicodeRange: SUBSETS[subset] }) };
     const face = new FontFace(family, `url("${url}")`, descriptors);
     loads.set(name, face.load().then(
-      () => { document.fonts.add(face); },
-      () => { loads.delete(name); }, // so that a later Card tries again
+      () => { document.fonts.add(face); return true; },
+      () => { loads.delete(name); return false; }, // so that a later Card tries again
     ));
   }
   return loads.get(name);
@@ -128,18 +126,10 @@ function loadText([face, text]) {
   return [loadFile(chosen), ...[...subsets].map((subset) => loadFile(chosen, subset))];
 }
 
-let redraw = () => {};
-
-/** Sets what to call when a font arrives after a Card stopped waiting for it, so that the Card can be redrawn. */
-export function onLateFont(fn) { redraw = fn; }
-
 /**
  * Loads what each [typeface, text] pair needs. Resolves when every file is usable, has failed, or has taken too
  * long. It never rejects.
  */
 export function loadFaces(texts) {
-  const all = Promise.all(texts.flatMap(loadText));
-  let timer;
-  const late = new Promise((done) => { timer = setTimeout(() => { all.then(() => redraw()); done(); }, WAIT); });
-  return Promise.race([all, late]).then(() => clearTimeout(timer));
+  return Promise.all(texts.flatMap(loadText).map(inTime));
 }

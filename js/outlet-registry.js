@@ -1,5 +1,6 @@
 // Outlet registry: loads outlets.yaml and resolves domains to Outlets and Outlets to Theme specs.
 import { load } from "../vendor/js-yaml.mjs";
+import { TYPEFACES } from "./fonts.js";
 
 /** Bare lowercase hostname without "www.". */
 export function hostOf(url) {
@@ -20,19 +21,31 @@ const DETAILS = {
 };
 const ALIGNS = ["left", "center", "right"];
 const HEADLINE_ALIGNS = ["left", "center"];
-const FONTS = ["news-serif", "reading-serif", "neutral-sans", "geometric-sans", "american-sans"];
-const WEIGHTS = ["regular", "bold", "black"];
+const FONTS = Object.keys(TYPEFACES);
+const WEIGHTS = Object.keys(TYPEFACES["american-sans"].weights); // every typeface has the same ones
 const LOGO_SIZES = ["normal", "large"];
 const NAVY = "#2e4a6b";
 
 /** The setting names an entry may hold. */
 const NAMES = ["domains", "layout", "detail", "align", "headline_align", "accent", "font", "weight", "background", "text", "logo", "logo_size", "site_icon"];
 
+/** An entry's domains: a list of them, or one without brackets. Whatever is not text is reported and left out. */
+function domainsOf(name, value, warn) {
+  if (value === undefined) return [];
+  const given = Array.isArray(value) ? value : [value];
+  const domains = given.filter((d) => typeof d === "string" && d !== "");
+  if (domains.length < given.length) warn(name, "domains", "domains must be names, such as [example.com], ignoring the rest");
+  return domains;
+}
+
 /**
  * Settings of an entry, with defaults applied. An unknown setting is ignored, an unknown value falls back to the
- * default, and both are reported.
+ * default, and so does an entry that holds no settings. Each is reported.
  */
-function toSpec(name, o, listed, warn) {
+function toSpec(name, entry, listed, warn) {
+  const holds = typeof entry === "object" && entry !== null && !Array.isArray(entry);
+  if (!holds) warn(name, null, "no settings in this entry, using the defaults");
+  const o = holds ? entry : {};
   for (const setting of Object.keys(o)) {
     if (!NAMES.includes(setting)) warn(name, setting, `unknown setting "${setting}", ignored`);
   }
@@ -84,10 +97,11 @@ export function createRegistry(yamlText) {
   };
   for (const [name, o] of Object.entries(data.outlets || {})) {
     specs.set(String(name), toSpec(String(name), o, true, warn));
-    outlets.push({ name: String(name), domains: (o.domains || []).map(String) });
-    for (const dom of o.domains || []) byDomain.set(String(dom).toLowerCase(), String(name));
+    const domains = domainsOf(String(name), o?.domains, warn);
+    outlets.push({ name: String(name), domains });
+    for (const dom of domains) byDomain.set(dom.toLowerCase(), String(name));
   }
-  const defaultSpec = toSpec("default", data.default || {}, false, warn);
+  const defaultSpec = toSpec("default", data.default === undefined ? {} : data.default, false, warn);
 
   /** Curated Outlet name for a hostname (subdomains match), or null. */
   function outletForDomain(host) {

@@ -33,7 +33,7 @@
 </style>
 </head>
 <body>
-<p class="dev"><strong>Dev page only.</strong> Not part of the shipped LinkCard. Serve the repo root with <code>python -m http.server</code> and open <code>/dev/outlets.html</code>.</p>
+<p class="dev"><strong>Dev page only.</strong> Not part of the shipped LinkCard. Serve the repo root with <code>python -m http.server 8000 --bind 127.0.0.1</code> and open <code>http://localhost:8000/dev/outlets.html</code>.</p>
 
 <h1>LinkCard Outlets</h1>
 <div class="bar">
@@ -55,7 +55,7 @@ import { loadRegistry } from "./js/outlet-registry.js";
 import { resolveTheme } from "./js/theme.js";
 import { renderCard } from "./js/card-renderer.js";
 import { loadImage } from "./js/images.js";
-import { onLateFont } from "./js/fonts.js";
+import { onLate } from "./js/late.js";
 
 const LENGTHS = [30, 80, 160, 500];
 const STORED = "linkcard-dev-headline-length";
@@ -353,7 +353,7 @@ try {
     const domain = domains[0] ?? "";
     addCard("listed", name, registry.specFor(name, domain), (n) => ({ outlet: name, headline: headline(i, n), date: DATE, domain }));
   });
-  onLateFont(drawAll);
+  onLate(drawAll);
   drawAll();
 } catch (e) {
   $("progress").textContent = `Could not load outlets.yaml (${e.message}). Serve the repo root over http, not file://.`;

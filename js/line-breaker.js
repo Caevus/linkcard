@@ -6,9 +6,30 @@
 const CJK = "\\p{Script=Han}\\p{Script=Hiragana}\\p{Script=Katakana}ー";
 const OPENING = "「『（【〈《〔［｛";
 const CLOSING = "、。，．：；！？）」』】〉》〕］｝・…‥々ゝゞーぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮ";
-const PIECES = new RegExp(`[${CJK}${OPENING}${CLOSING.replace("…‥", "")}]|(?:(?![${CJK}${OPENING}、。，．：；！？）」』】〉》〕］｝・])\\S)+`, "gu");
+const PIECES = new RegExp(`[${CJK}${OPENING}${CLOSING.replace("…‥", "")}]\\p{M}*|(?:(?![${CJK}${OPENING}、。，．：；！？）」』】〉》〕］｝・])\\S)+`, "gu");
 const ENDS_OPEN = new RegExp(`[${OPENING}“‘(\\[]$`, "u");
 const STARTS_CLOSED = new RegExp(`^[${CLOSING}”’,.!?:;)\\]]`, "u");
+
+const segmenter = new Intl.Segmenter();
+
+/** The text as the characters a reader sees, each one whole: an emoji, a flag, a letter with its accents. */
+export const graphemesOf = (text) => Array.from(segmenter.segment(text), (s) => s.segment);
+
+/**
+ * The largest count up to `length` that `fits`, given that every smaller one does; 0 if none. Small counts are
+ * tried first, so that a very long text is never measured again and again.
+ */
+export function mostThatFit(length, fits) {
+  let low = 0, high = 1;
+  while (high <= length && fits(high)) [low, high] = [high, high * 2];
+  high = Math.min(high, length + 1);
+  while (high - low > 1) {
+    const mid = (low + high) >> 1;
+    if (fits(mid)) low = mid;
+    else high = mid;
+  }
+  return low;
+}
 
 /** A word as the parts a line may break between. */
 function partsOf(word) {
@@ -44,16 +65,14 @@ function fill(m, units, maxWidth) {
   for (let unit of units) {
     if (m.width(join([...line, unit])) <= maxWidth) { line.push(unit); continue; }
     if (line.length) lines.push(line);
-    let chars = [...unit.text];
-    while (chars.length > 1 && m.width(chars.join("")) > maxWidth) {
-      let n = chars.length - 1;
-      while (n > 1 && m.width(chars.slice(0, n).join("")) > maxWidth) n--;
-      lines.push([{ text: chars.slice(0, n).join(""), space: unit.space }]);
+    let chars = graphemesOf(unit.text), space = unit.space;
+    const fitting = () => mostThatFit(chars.length, (n) => m.width(chars.slice(0, n).join("")) <= maxWidth);
+    for (let n; (n = Math.max(1, fitting())) < chars.length; space = false) {
+      lines.push([{ text: chars.slice(0, n).join(""), space }]);
       chars = chars.slice(n);
-      unit = { text: chars.join(""), space: false };
       broken = true;
     }
-    line = [unit];
+    line = [{ text: chars.join(""), space }];
   }
   if (line.length) lines.push(line);
   return { lines, broken };
@@ -115,13 +134,13 @@ function badness(m, lines, maxWidth, centered) {
  * @param {number} options.minSize the size below which the text is cut instead
  * @param {boolean} options.centered uneven lines show more when centered
  * @param {boolean} options.fewerLines prefer fewer, wider lines to larger type
- * @returns {{size:number, lines:string[], cap:number, lineHeight:number, height:number, truncated:boolean}}
+ * @returns {{size:number, lines:string[], cap:number, lineHeight:number, height:number}}
  */
 export function breakLines(text, { measure, maxWidth, maxHeight, maxSize, minSize, centered, fewerLines }) {
   const units = unitsOf(text);
   const heightOf = (m, count) => (count ? m.cap + (count - 1) * m.lineHeight + m.descent : 0);
-  const result = (m, size, lines, truncated = false) =>
-    ({ size, lines, cap: m.cap, lineHeight: m.lineHeight, height: heightOf(m, lines.length), truncated });
+  const result = (m, size, lines) =>
+    ({ size, lines, cap: m.cap, lineHeight: m.lineHeight, height: heightOf(m, lines.length) });
 
   // the largest size at which the text fits, with no word broken
   let size = maxSize, m, filled;
@@ -169,8 +188,10 @@ export function breakLines(text, { measure, maxWidth, maxHeight, maxSize, minSiz
     };
     while (last.length > 1 && (m.width(join(ending())) > maxWidth || WEAK.test(last.at(-1).text))) last.pop();
     // a single word as wide as the line gives up characters to make room
-    while ([...last[0].text].length > 1 && m.width(join(ending())) > maxWidth) {
-      last[0] = { ...last[0], text: [...last[0].text].slice(0, -1).join("") };
+    const chars = graphemesOf(last[0].text);
+    while (chars.length > 1 && m.width(join(ending())) > maxWidth) {
+      chars.pop();
+      last[0] = { ...last[0], text: chars.join("") };
     }
     kept[count - 1] = ending();
     let out = kept.map(join);
@@ -180,6 +201,6 @@ export function breakLines(text, { measure, maxWidth, maxHeight, maxSize, minSiz
         if (badness(m, set, maxWidth, centered) < badness(m, out, maxWidth, centered)) out = set;
       }
     }
-    return result(m, size, out, true);
+    return result(m, size, out);
   }
 }

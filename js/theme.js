@@ -20,16 +20,17 @@ export const contrast = (a, b) => {
 const css = (c) => `rgb(${c[0]},${c[1]},${c[2]})`;
 export const channels = (color) => color.match(/\d+/g).map(Number); // of a color written by css()
 
-const DARK_ICON = "#2b2b2b", LIGHT_ICON = "#ffffff";
-const DARK_TYPE = "#111111"; // a name set in type on a light accent, and the dark edge of Bar
+const WHITE = "#ffffff";
+const NEAR_BLACK = "#111111"; // a name set in type on a light accent, and the dark edge of Bar
+const DARK_ICON = "#2b2b2b"; // the LinkCard icon on a light Card; on a dark one it is white
 
 /**
  * The color of type on a block of the accent color: the Card's own color or white, whichever reads there as large
  * type, else near-black.
  */
 function onAccent(accent, background) {
-  const light = [background, [255, 255, 255]].find((c) => lum(c) > 0.5 && contrast(c, accent) >= 3);
-  return css(light ?? rgb(DARK_TYPE));
+  const light = [background, rgb(WHITE)].find((c) => lum(c) > 0.5 && contrast(c, accent) >= 3);
+  return css(light ?? rgb(NEAR_BLACK));
 }
 
 /** Resolve a Theme spec (see outlet-registry.js) to colors, type, and Layout options, with colors ready for the canvas. */
@@ -51,8 +52,8 @@ export function resolveTheme(spec) {
     text: css(fg),
     accent: css(accent),
     onAccent: onAccent(accent, bg),
-    darkEdge: css(rgb(DARK_TYPE)), // under a Bar
-    lightEdge: css(rgb(LIGHT_ICON)), // the same, white, for a Card that is not
+    darkEdge: css(rgb(NEAR_BLACK)), // under a Bar
+    lightEdge: css(rgb(WHITE)), // the same, white, for a Card that is not
     barRule: css(mix(bg, fg, 0.43)), // the fine lines under a Bar
     rule: css(mix(bg, accent, 0.48)), // the fine line of Printed
     paleRule: css(mix(bg, fg, 0.12)), // the full-width line under Nameplate's short underline
@@ -60,7 +61,7 @@ export function resolveTheme(spec) {
     footer: {
       ink: css(mix(bg, fg, 0.7)),
       background: css(bg),
-      icon: contrast(rgb(LIGHT_ICON), bg) > contrast(rgb(DARK_ICON), bg) ? LIGHT_ICON : DARK_ICON,
+      icon: contrast(rgb(WHITE), bg) > contrast(rgb(DARK_ICON), bg) ? WHITE : DARK_ICON,
     },
   };
 }

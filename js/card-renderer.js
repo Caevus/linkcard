@@ -4,8 +4,6 @@ import { LAYOUTS } from "./card-layouts.js";
 import { FOOTER_FACE, loadFaces } from "./fonts.js";
 import { writingOf } from "./writing.js";
 
-export { W, H };
-
 /**
  * Draws the Card. Async because fonts and images load first.
  * @param {HTMLCanvasElement} canvas
@@ -30,7 +28,6 @@ export async function renderCard(canvas, article, theme, logo = null) {
   const ctx = canvas.getContext("2d");
   ctx.fillStyle = theme.background;
   ctx.fillRect(0, 0, W, H);
-  const draw = LAYOUTS[theme.layout] ?? LAYOUTS.printed;
-  await draw(ctx, article, theme, logo);
+  await LAYOUTS[theme.layout](ctx, article, theme, logo);
   drawFooter(ctx, article, theme);
 }

@@ -1,6 +1,6 @@
 // The site's own icon, set beside the Outlet name. It comes from the article page, so it is untrusted: anything
 // that can't be used safely is left out.
-import { loadImage, inkBox } from "./images.js";
+import { loadImage, readPixels, inkBox } from "./images.js";
 import { contrast, channels } from "./theme.js";
 
 const SMALLEST = 32; // a smaller icon is left out
@@ -33,13 +33,8 @@ export async function loadSiteIcon(src, surface) {
 
 function prepare(image, surface) {
   const shrink = Math.min(1, WORK / Math.max(image.naturalWidth, image.naturalHeight));
-  const copy = document.createElement("canvas");
-  copy.width = Math.max(1, Math.round(image.naturalWidth * shrink));
-  copy.height = Math.max(1, Math.round(image.naturalHeight * shrink));
-  const work = copy.getContext("2d", { willReadFrequently: true });
-  work.imageSmoothingQuality = "high";
-  work.drawImage(image, 0, 0, copy.width, copy.height);
-  const { data } = work.getImageData(0, 0, copy.width, copy.height);
+  const { canvas: copy, data } = readPixels(image,
+    Math.max(1, Math.round(image.naturalWidth * shrink)), Math.max(1, Math.round(image.naturalHeight * shrink)), "high");
 
   const box = inkBox(data, copy.width, copy.height);
   if (!box) return null; // fully transparent

@@ -2,7 +2,7 @@
 import { loadRegistry } from "./outlet-registry.js";
 import { resolveTheme } from "./theme.js";
 import { renderCard } from "./card-renderer.js";
-import { onLateFont } from "./fonts.js";
+import { onLate } from "./late.js";
 import { buildMessage, formatFor, FORMATS } from "./message.js";
 import { recallFormat, rememberFormat } from "./format-memory.js";
 import { parseArticle, upgradeSnapshot, prettyDate } from "./parser.js";
@@ -18,6 +18,7 @@ let article = null; // { headline, outlet, date, link, domain }
 let lastSource = null; // read source of the last show(); Edit details opens only when it changes
 let format = formatFor(recallFormat());
 let message = null; // the Message in the box, as built by the last update()
+let formattedHtml = ""; // what the formatted view holds
 
 function showError(text) {
   $("error").textContent = text || "";
@@ -117,10 +118,14 @@ function showMessage(shown) {
   message = buildMessage(shown, format.id, $("suppress").checked);
   $("message").value = message.text;
   showLengthWarning(message.tooLong);
-  $("formatted").innerHTML = format.formatted ? message.html : ""; // buildMessage escapes everything from the article
-  for (const a of $("formatted").querySelectorAll("a")) {
-    a.target = "_blank"; // never navigate the popup's frame away from LinkCard
-    a.rel = "noopener noreferrer";
+  const html = format.formatted ? message.html : "";
+  if (html !== formattedHtml) { // left alone when unchanged, so that a redraw doesn't drop a selection in it
+    formattedHtml = html;
+    $("formatted").innerHTML = html; // buildMessage escapes everything from the article
+    for (const a of $("formatted").querySelectorAll("a")) {
+      a.target = "_blank"; // never navigate the popup's frame away from LinkCard
+      a.rel = "noopener noreferrer";
+    }
   }
   fitMessage();
 }
@@ -149,7 +154,7 @@ async function update() {
   return off;
 }
 
-onLateFont(update); // the preview must show what Copy image and Download would now draw
+onLate(update); // the preview must show what Copy image and Download would now draw
 
 /** Hide the result so an old Card and Message can't be copied after an error. */
 function clearResult() {
