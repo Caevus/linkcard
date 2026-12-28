@@ -349,6 +349,7 @@ outlets:
     accent: "#c8102e"
     font: news-serif
     background: "#eeebeb"
+    logo: logos/foreign-policy.png
 
   Foreign Affairs:
     domains: [foreignaffairs.com]
