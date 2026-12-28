@@ -18,6 +18,7 @@
   #problems { margin: 8px 0; padding: 8px 12px; background: #fff; border-left: 6px solid #b00020; overflow-wrap: anywhere; }
   #problems.none { border-color: #2e7d32; }
   #problems ul { margin: 4px 0 0; padding-left: 20px; }
+  #compared { margin: 8px 0; font-weight: 600; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 500px), 500px)); gap: 12px 16px; }
   figure { margin: 0; min-width: 0; }
   .open { display: block; width: 100%; aspect-ratio: 1200 / 630; padding: 0; border: 0; background: #eee; cursor: zoom-in; }
@@ -37,15 +38,21 @@
 
 <h1>LinkCard Outlets</h1>
 <div class="bar">
+  <fieldset id="shown"><legend>Outlets</legend></fieldset>
   <fieldset id="lengths"><legend>Headline length</legend></fieldset>
   <span id="progress" role="status">Loading&hellip;</span>
 </div>
 <div id="problems" hidden></div>
+<p id="compared" role="status" hidden></p>
 
-<h2>Unlisted samples</h2>
-<div class="grid" id="samples"></div>
-<h2>Listed Outlets</h2>
-<div class="grid" id="listed"></div>
+<section>
+  <h2>Unlisted samples</h2>
+  <div class="grid" id="samples"></div>
+</section>
+<section>
+  <h2>Listed Outlets</h2>
+  <div class="grid" id="listed"></div>
+</section>
 
 <dialog id="full" aria-label="Card at full size"><canvas width="1200" height="630"></canvas><p></p></dialog>
 
@@ -56,9 +63,12 @@ import { resolveTheme } from "./js/theme.js";
 import { renderCard } from "./js/card-renderer.js";
 import { loadImage } from "./js/images.js";
 import { onLate } from "./js/late.js";
+import { load } from "./vendor/js-yaml.mjs";
 
 const LENGTHS = [30, 80, 160, 500];
 const STORED = "linkcard-dev-headline-length";
+const STORED_SHOWN = "linkcard-dev-outlets-shown";
+const LIVE = "https://caevus.github.io/linkcard/outlets.yaml";
 const DATE = "November 9, 2026";
 const $ = (id) => document.getElementById(id);
 
@@ -200,7 +210,9 @@ let length = Number(localStorage.getItem(STORED));
 if (!LENGTHS.includes(length)) length = 80;
 
 let registry = null;
-const cards = []; // { title, spec, article(length), button, note }
+const cards = []; // { title, spec, article(length), figure, button, note, changed }
+let onlyChanged = localStorage.getItem(STORED_SHOWN) === "changed";
+let liveFailure = ""; // why the live file could not be compared with
 const failedLogos = new Map(); // card title -> logo
 const failedCards = new Map(); // card title -> error message
 
@@ -234,9 +246,83 @@ function addCard(grid, title, spec, article) {
   caption.append(el("strong", title), settingsLine(spec), note);
   figure.append(button, caption);
   $(grid).append(figure);
-  const card = { title, spec, article, button, note };
+  const card = { title, spec, article, figure, button, note, changed: false };
   button.addEventListener("click", () => openFull(card));
   cards.push(card);
+  return card;
+}
+
+/* ---------- new and changed ---------- */
+
+/** The entries of an outlets.yaml as written: `outlets` by name, and `default`. */
+async function readEntries(url, options) {
+  const res = await fetch(url, options);
+  if (!res.ok) throw new Error(`status ${res.status}`);
+  const data = load(await res.text());
+  if (typeof data?.outlets !== "object" || data.outlets === null) throw new Error("no outlets in it");
+  return data;
+}
+
+/** An entry as text that does not depend on the order its settings are written in. */
+const asText = (entry) => JSON.stringify(entry, (key, value) => (
+  value && typeof value === "object" && !Array.isArray(value) ? Object.fromEntries(Object.entries(value).sort()) : value
+));
+
+/** Marks the Cards whose entry is not in the live file as it is here. A changed `default` marks the samples. */
+function markChanged(local, live) {
+  const sameDefault = asText(local.default) === asText(live.default);
+  for (const card of cards) {
+    const name = card.title;
+    card.changed = card.spec.listed
+      ? !Object.hasOwn(live.outlets, name) || asText(local.outlets[name]) !== asText(live.outlets[name])
+      : !sameDefault;
+  }
+}
+
+/** The Cards on the page now, in page order. */
+const shownCards = () => cards.filter((card) => !card.figure.hidden);
+
+/** Hides what the switch leaves out, says so when that is every Listed Outlet, and draws the rest. */
+function showCards() {
+  for (const card of cards) card.figure.hidden = onlyChanged && !card.changed;
+  for (const section of document.querySelectorAll("section")) section.hidden = !section.querySelector("figure:not([hidden])");
+  const none = onlyChanged && !cards.some((card) => card.spec.listed && card.changed);
+  const samples = shownCards().length ? " The default entry did change, so the samples are shown." : "";
+  const message = liveFailure
+    ? `Showing all Outlets: the live file could not be loaded from ${LIVE} (${liveFailure}).`
+    : none ? `No Listed Outlet is new or changed since the live outlets.yaml.${samples}` : "";
+  $("compared").hidden = !message;
+  $("compared").textContent = message;
+  drawAll();
+}
+
+/** Compares with the live file and offers the switch; without that file, all Outlets stay, and the page says why. */
+async function offerSwitch() {
+  try {
+    const [local, live] = await Promise.all([
+      readEntries("outlets.yaml"),
+      readEntries(LIVE, { cache: "no-cache", signal: AbortSignal.timeout(10000) }),
+    ]);
+    markChanged(local, live);
+  } catch (e) {
+    liveFailure = e.message;
+    onlyChanged = false;
+  }
+  for (const [value, text] of [[false, "All"], [true, "New and changed"]]) {
+    const radio = document.createElement("input");
+    radio.type = "radio";
+    radio.name = "shown";
+    radio.checked = value === onlyChanged;
+    radio.disabled = value && liveFailure !== "";
+    radio.addEventListener("change", () => {
+      onlyChanged = value;
+      localStorage.setItem(STORED_SHOWN, value ? "changed" : "all");
+      showCards();
+    });
+    const label = el("label");
+    label.append(radio, ` ${text}`);
+    $("shown").append(label);
+  }
 }
 
 /* ---------- problems ---------- */
@@ -270,11 +356,12 @@ let run = 0;
 /** Draws every Card, a few at a time, so that the page stays usable. A newer call takes over (last call wins). */
 async function drawAll() {
   const id = ++run;
-  const queue = [...cards];
+  const queue = shownCards();
+  const total = queue.length;
   let done = 0;
-  const progress = () => { $("progress").textContent = `${done} of ${cards.length} Cards drawn`; };
+  const progress = () => { $("progress").textContent = `${done} of ${total} Cards drawn`; };
   progress();
-  showProblems(false);
+  showProblems(total === 0);
   const work = async () => {
     for (let card; id === run && (card = queue.shift()); ) {
       const { spec, title } = card;
@@ -294,7 +381,7 @@ async function drawAll() {
       done++;
       progress();
       showNote(card);
-      showProblems(done === cards.length);
+      showProblems(done === total);
       await new Promise((r) => setTimeout(r)); // let the page scroll and repaint between Cards
     }
   };
@@ -320,7 +407,8 @@ full.addEventListener("keydown", (e) => {
   const step = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
   if (!step) return;
   e.preventDefault();
-  openFull(cards[(cards.indexOf(opened) + step + cards.length) % cards.length]);
+  const shown = shownCards();
+  openFull(shown[(shown.indexOf(opened) + step + shown.length) % shown.length]);
 });
 
 /* ---------- start ---------- */
@@ -353,8 +441,9 @@ try {
     const domain = domains[0] ?? "";
     addCard("listed", name, registry.specFor(name, domain), (n) => ({ outlet: name, headline: headline(i, n), date: DATE, domain }));
   });
+  await offerSwitch();
   onLate(drawAll);
-  drawAll();
+  showCards();
 } catch (e) {
   $("progress").textContent = `Could not load outlets.yaml (${e.message}). Serve the repo root over http, not file://.`;
 }
