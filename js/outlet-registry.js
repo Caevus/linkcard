@@ -81,7 +81,7 @@ function toSpec(name, entry, listed, warn) {
 
 /**
  * Registry for the outlets.yaml text.
- * Interface: outletForDomain(host), resolveOutlet(host, given), specFor(outletName, host); `outlets`, the listed
+ * Interface: outletForDomain(host), resolveOutlet(host, given), specFor(typedName, host); `outlets`, the listed
  * Outlets as { name, domains } in list order; and `warnings`, the mistyped settings as { outlet, setting, message },
  * which are also logged.
  */
@@ -124,11 +124,12 @@ export function createRegistry(yamlText) {
   }
 
   /**
-   * Theme spec: by Outlet name, then by the article's domain, then the default.
-   * Its `listed` says whether the Outlet has its own entry.
+   * Theme spec: by the Listed Outlet's name the user typed, then by the article's domain, then the default.
+   * Pass no name for one the page gave: that never selects a Theme. Its `listed` says whether the Outlet has its
+   * own entry.
    */
-  function specFor(outletName, host) {
-    return specs.get(outletName) || specs.get(outletForDomain(host) || "") || defaultSpec;
+  function specFor(typedName, host) {
+    return specs.get(typedName) || specs.get(outletForDomain(host) || "") || defaultSpec;
   }
 
   return { outletForDomain, resolveOutlet, specFor, outlets, warnings };

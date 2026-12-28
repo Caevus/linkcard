@@ -15,6 +15,7 @@ const $ = (id) => document.getElementById(id);
 let registry = null;
 let snapshot = null; // the Snapshot behind the current Card, if any
 let article = null; // { headline, outlet, date, link, domain }
+let readOutlet = ""; // the Outlet name read from the article, as the field would hold it
 let lastSource = null; // read source of the last show(); Edit details opens only when it changes
 let format = formatFor(recallFormat());
 let message = null; // the Message in the box, as built by the last update()
@@ -141,7 +142,8 @@ async function update() {
   refreshOpenInTab();
   const shown = { ...article, date: shownDate(article.date) };
   showMessage(shown);
-  const spec = registry.specFor(article.outlet, article.domain);
+  const typed = article.outlet === readOutlet ? "" : article.outlet; // only a typed name selects a Theme
+  const spec = registry.specFor(typed, article.domain);
   const id = ++renderId;
   const off = document.createElement("canvas");
   await renderCard(off, shown, resolveTheme(spec), spec.logo);
@@ -191,6 +193,7 @@ const STATUS = {
 
 function show(a, source, snap = null) {
   article = a;
+  readOutlet = a.outlet.replace(/[\r\n]/g, ""); // a text field drops line breaks, which is not typing
   snapshot = snap;
   const showSnapshot = debug && snap;
   $("saveSnapshot").hidden = !showSnapshot;
