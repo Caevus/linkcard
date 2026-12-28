@@ -7,7 +7,6 @@ const TRACKING = -0.04;
 const ICON_GAP = 0.32; // between the site icon and the name, per px of cap height
 
 /**
-/**
  * The logo, sized by `room` (see logoMark), or, without one that loads, the Outlet name set in type at a capital
  * height of `cap[0]`. A long name shrinks to `cap[1]`, then wraps to two lines. Returns
  * { width, height, drop, draw(ctx, x, y) }, where (x, y) is its left edge at cap height, `height` ends at the

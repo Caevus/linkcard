@@ -6,7 +6,8 @@ const WAIT = 4000;
 /**
  * The typefaces by `font` setting. `stack` is the CSS font list, with the system fonts that stand in for a face
  * that fails to load or lacks a character. `leading` and `tracking` (em) set the headline; `weights` are the
- * numeric weights of the `weight` setting. The heaviest one also sets an Outlet name.
+ * numeric weights of the `weight` setting. The heaviest one also sets an Outlet name. `black`, where a face has
+ * it, replaces the headline settings at that weight.
  */
 export const TYPEFACES = {
   "news-serif": {
@@ -23,6 +24,12 @@ export const TYPEFACES = {
     family: "LinkCard Inter", file: "inter.woff2", range: "400 800",
     stack: '"LinkCard Inter", Arial, Helvetica, sans-serif',
     leading: 1.08, tracking: -0.033, weights: { regular: 600, bold: 700, black: 800 },
+  },
+  "geometric-sans": {
+    family: "LinkCard Jost", file: "jost.woff2", range: "500 800",
+    stack: '"LinkCard Jost", Futura, "Century Gothic", Arial, sans-serif',
+    leading: 1.08, tracking: -0.018, weights: { regular: 600, bold: 700, black: 800 },
+    black: { leading: 1.05, tracking: -0.025 },
   },
   "american-sans": {
     family: "LinkCard Libre Franklin", file: "libre-franklin.woff2", range: "700 800",

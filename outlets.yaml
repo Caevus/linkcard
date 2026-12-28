@@ -16,14 +16,14 @@
 # Colors are from memory and approximate. Unlisted outlets use the default look below.
 #
 # A new design is replacing the fields above. An entry with no "header" uses it, as the default does:
-#   layout:      nameplate, open, bar, frame, or printed (default printed; bar and frame are not drawn yet)
+#   layout:      nameplate, open, bar, frame, or printed (default printed)
 #   detail:      a named option of the layout. nameplate: short-underline, full-rule, double-rule.
 #                open: accent-block, none. bar: plain, dark-edge, fine-lines. frame: logo-tab, logo-inside.
 #                printed: line-beside, line-below. The first one listed is the default.
 #   align:       left, center, or right. Default: center for printed, left for the others.
 #   accent:      default "#2e4a6b" (LinkCard's navy)
 #   font:        news-serif, reading-serif, neutral-sans, geometric-sans, or american-sans
-#                (default american-sans; geometric-sans is not stored yet)
+#                (default american-sans)
 #   weight:      regular, bold, or black (default bold)
 #   background:  default "#ffffff"              text: default "#121212"
 #   site_icon:   true or false. Default: false for a listed outlet, true for an unlisted one.
@@ -86,12 +86,10 @@ outlets:
 
   CNN:
     domains: [cnn.com]
-    background: "#ffffff"
-    text: "#0c0c0c"
+    layout: bar
     accent: "#cc0000"
-    font: sans
-    header: band
-    weight: bold
+    font: neutral-sans
+    weight: black
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/CNN_(White).svg/960px-CNN_(White).svg.png
 
   NPR:
@@ -116,22 +114,19 @@ outlets:
 
   The Guardian:
     domains: [theguardian.com]
-    background: "#ffffff"
-    text: "#121212"
+    layout: bar
+    detail: fine-lines
+    align: right
     accent: "#052962"
-    font: serif
-    header: band
-    weight: bold
+    font: news-serif
     logo: logos/theguardian.png
 
   Bloomberg:
     domains: [bloomberg.com]
-    background: "#ffffff"
+    layout: bar
+    accent: "#000000"
+    font: neutral-sans
     text: "#000000"
-    accent: "#1c1c1c"
-    font: sans
-    header: band
-    weight: bold
     logo: logos/bloomberg.png
 
   Fox News:
@@ -254,11 +249,11 @@ outlets:
 
   New York Post:
     domains: [nypost.com]
-    background: "#ffffff"
-    text: "#111111"
-    accent: "#dc0000"
-    font: sans
-    header: band
+    layout: bar
+    detail: dark-edge
+    align: center
+    accent: "#d50000"
+    font: neutral-sans
     weight: black
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/New_York_Post_logo.png/960px-New_York_Post_logo.png
 
@@ -439,13 +434,10 @@ outlets:
 
   Axios:
     domains: [axios.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: frame
+    detail: logo-inside
     accent: "#1f6fff"
-    name_color: "#111111"
-    font: sans
-    header: stripe
-    weight: bold
+    font: geometric-sans
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Axios_logo_%282020%29.svg/960px-Axios_logo_%282020%29.svg.png
 
   Wired:
@@ -470,33 +462,29 @@ outlets:
 
   The Verge:
     domains: [theverge.com]
+    layout: frame
+    align: right
+    accent: "#3cffd0"
+    font: geometric-sans
+    weight: black
     background: "#131313"
     text: "#ffffff"
-    accent: "#3cffd0"
-    name_color: "#ffffff"
-    font: sans
-    header: stripe
-    weight: black
     logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_Verge_wordmark_2022.svg/960px-The_Verge_wordmark_2022.svg.png
 
   TechCrunch:
     domains: [techcrunch.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: frame
     accent: "#00a562"
-    font: sans
-    header: band
-    weight: bold
+    font: neutral-sans
     logo: logos/tc.png
 
   Deseret News:
     domains: [deseret.com]
-    background: "#FAF9F7"
-    text: "#111111"
+    layout: bar
+    align: center
     accent: "#ffd217"
-    font: serif
-    header: band
-    weight: bold
+    font: news-serif
+    background: "#faf9f7"
     logo: https://www.deseret.com/pf/resources/deseretnews/assets/images/pb/primaryLogo.svg?d=415
 
   KSL:
@@ -583,11 +571,9 @@ outlets:
 
   Utah News Dispatch:
     domains: [utahnewsdispatch.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: frame
+    detail: logo-inside
+    align: center
     accent: "#efa704"
-    name_color: "#872828"
-    font: sans
-    header: stripe
-    weight: black
-    logo: https://utahnewsdispatch.com/wp-content/uploads/2023/12/UT-News-Dispatch-logo.png
+    font: geometric-sans
+    logo: logos/utah-news-dispatch.png

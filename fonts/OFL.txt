@@ -18,6 +18,9 @@ Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 Libre Franklin (libre-franklin.woff2)
 Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)
 
+Jost (jost.woff2)
+Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
+
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 -----------------------------------------------------------

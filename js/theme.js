@@ -21,11 +21,23 @@ export const css = (c) => `rgb(${c[0]},${c[1]},${c[2]})`;
 export const channels = (color) => color.match(/\d+/g).map(Number); // of a color written by css()
 
 const DARK_ICON = "#2b2b2b", LIGHT_ICON = "#ffffff";
+const DARK_TYPE = "#111111"; // a name set in type on a light accent, and the dark edge of Bar
+
+/**
+ * The color of type on a block of the accent color: the Card's own color or white, whichever reads there as large
+ * type, else near-black.
+ */
+function onAccent(accent, background) {
+  const light = [background, [255, 255, 255]].find((c) => lum(c) > 0.5 && contrast(c, accent) >= 3);
+  return css(light ?? rgb(DARK_TYPE));
+}
 
 /** Colors, type, and Layout options of the new design. Colors are ready for the canvas. */
 function resolveDesign(spec) {
   const bg = rgb(spec.background), fg = rgb(spec.text), accent = rgb(spec.accent);
-  const type = TYPEFACES[spec.font] ?? TYPEFACES["american-sans"];
+  const face = TYPEFACES[spec.font] ?? TYPEFACES["american-sans"];
+  // a face may set its black headlines tighter
+  const type = spec.weight === "black" && face.black ? { ...face, ...face.black } : face;
   return {
     layout: spec.layout,
     detail: spec.detail,
@@ -36,6 +48,9 @@ function resolveDesign(spec) {
     background: css(bg),
     text: css(fg),
     accent: css(accent),
+    onAccent: onAccent(accent, bg),
+    darkEdge: css(rgb(DARK_TYPE)), // under a Bar
+    barRule: css(mix(bg, fg, 0.43)), // the fine lines under a Bar
     rule: css(mix(bg, accent, 0.48)), // the fine line of Printed
     paleRule: css(mix(bg, fg, 0.12)), // the full-width line under Nameplate's short underline
     footRule: css(mix(bg, fg, 0.22)), // the line above the footer of Open
