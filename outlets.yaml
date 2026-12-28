@@ -45,7 +45,7 @@ outlets:
     accent: "#121212"
     font: news-serif
     weight: regular
-    logo: logos/the-new-york-times.webp
+    logo: logos/the-new-york-times.png
 
   The Washington Post:
     domains: [washingtonpost.com]
@@ -54,7 +54,7 @@ outlets:
     align: center
     accent: "#111111"
     font: news-serif
-    logo: logos/the-washington-post.webp
+    logo: logos/the-washington-post.png
 
   The Wall Street Journal:
     domains: [wsj.com]
@@ -63,7 +63,7 @@ outlets:
     font: news-serif
     weight: regular
     background: "#fcfbf7"
-    logo: logos/the-wall-street-journal.webp
+    logo: logos/the-wall-street-journal.png
 
   AP News:
     domains: [apnews.com]
@@ -78,7 +78,7 @@ outlets:
     accent: "#fa6400"
     font: neutral-sans
     text: "#262626"
-    logo: logos/reuters.webp
+    logo: logos/reuters.png
 
   BBC News:
     domains: [bbc.com, bbc.co.uk]
@@ -94,14 +94,14 @@ outlets:
     accent: "#cc0000"
     font: neutral-sans
     weight: black
-    logo: logos/cnn.webp
+    logo: logos/cnn.png
 
   NPR:
     domains: [npr.org]
     layout: open
     detail: none
     accent: "#d62021"
-    logo: logos/npr.webp
+    logo: logos/npr.png
 
   PBS News:
     domains: [pbs.org]
@@ -133,20 +133,20 @@ outlets:
     accent: "#003366"
     font: neutral-sans
     weight: black
-    logo: logos/fox-news.webp
+    logo: logos/fox-news.png
 
   USA Today:
     domains: [usatoday.com]
     layout: nameplate
     detail: full-rule
     accent: "#009bfe"
-    logo: logos/usa-today.webp
+    logo: logos/usa-today.png
 
   Politico:
     domains: [politico.com]
     detail: line-below
     accent: "#d11a2a"
-    logo: logos/politico.webp
+    logo: logos/politico.png
 
   TIME:
     domains: [time.com]
@@ -174,7 +174,7 @@ outlets:
     weight: regular
     background: "#fff1e5"
     text: "#262a33"
-    logo: logos/financial-times.webp
+    logo: logos/financial-times.png
 
   NBC News:
     domains: [nbcnews.com]
@@ -190,13 +190,13 @@ outlets:
     detail: full-rule
     accent: "#000000"
     font: neutral-sans
-    logo: logos/cbs-news.webp
+    logo: logos/cbs-news.png
 
   ABC News:
     domains: [abcnews.go.com]
     accent: "#1a1a1a"
     font: geometric-sans
-    logo: logos/abc-news.webp
+    logo: logos/abc-news.png
 
   MS NOW:
     domains: [msnbc.com, ms.now]
@@ -220,7 +220,7 @@ outlets:
     detail: line-below
     accent: "#111111"
     font: news-serif
-    logo: logos/los-angeles-times.webp
+    logo: logos/los-angeles-times.png
 
   New York Post:
     domains: [nypost.com]
@@ -230,7 +230,7 @@ outlets:
     accent: "#d50000"
     font: neutral-sans
     weight: black
-    logo: logos/new-york-post.webp
+    logo: logos/new-york-post.png
 
   The Economist:
     domains: [economist.com]
@@ -239,7 +239,7 @@ outlets:
     accent: "#e3120b"
     font: news-serif
     weight: regular
-    logo: logos/the-economist.webp
+    logo: logos/the-economist.png
 
   The Atlantic:
     domains: [theatlantic.com]
@@ -249,7 +249,7 @@ outlets:
     accent: "#111111"
     font: reading-serif
     weight: regular
-    logo: logos/the-atlantic.webp
+    logo: logos/the-atlantic.png
 
   The New Yorker:
     domains: [newyorker.com]
@@ -257,7 +257,7 @@ outlets:
     accent: "#000000"
     font: news-serif
     weight: regular
-    logo: logos/the-new-yorker.webp
+    logo: logos/the-new-yorker.png
 
   Newsweek:
     domains: [newsweek.com]
@@ -266,7 +266,7 @@ outlets:
     align: center
     font: news-serif
     background: "#fefcf6"
-    logo: logos/newsweek.webp
+    logo: logos/newsweek.png
     logo_size: large
 
   The Hill:
@@ -274,7 +274,7 @@ outlets:
     layout: nameplate
     align: center
     accent: "#2a52c1"
-    logo: logos/the-hill.webp
+    logo: logos/the-hill.png
 
   DW:
     domains: [dw.com]
@@ -288,7 +288,7 @@ outlets:
     layout: frame
     accent: "#00a7e3"
     font: geometric-sans
-    logo: logos/france-24.webp
+    logo: logos/france-24.png
     logo_size: large
 
   The Independent:
@@ -307,7 +307,7 @@ outlets:
     accent: "#072a3a"
     font: reading-serif
     weight: regular
-    logo: logos/the-telegraph.webp
+    logo: logos/the-telegraph.png
 
   ProPublica:
     domains: [propublica.org]
@@ -326,7 +326,7 @@ outlets:
     accent: "#111111"
     font: news-serif
     background: "#f8f5d7"
-    logo: logos/semafor.webp
+    logo: logos/semafor.png
 
   Vox:
     domains: [vox.com]
@@ -343,7 +343,7 @@ outlets:
     accent: "#ff0e50"
     font: news-serif
     weight: black
-    logo: logos/slate.webp
+    logo: logos/slate.png
 
   Foreign Policy:
     domains: [foreignpolicy.com]
@@ -389,7 +389,7 @@ outlets:
     align: center
     accent: "#2a6df4"
     font: neutral-sans
-    logo: logos/business-insider.webp
+    logo: logos/business-insider.png
 
   Axios:
     domains: [axios.com]
@@ -397,7 +397,7 @@ outlets:
     detail: logo-inside
     accent: "#1f6fff"
     font: geometric-sans
-    logo: logos/axios.webp
+    logo: logos/axios.png
 
   Wired:
     domains: [wired.com]
@@ -406,7 +406,7 @@ outlets:
     accent: "#000000"
     font: neutral-sans
     weight: black
-    logo: logos/wired.webp
+    logo: logos/wired.png
 
   Ars Technica:
     domains: [arstechnica.com]
@@ -415,7 +415,7 @@ outlets:
     font: neutral-sans
     background: "#1c1e20"
     text: "#ffffff"
-    logo: logos/ars-technica.webp
+    logo: logos/ars-technica.png
 
   The Verge:
     domains: [theverge.com]
@@ -426,7 +426,7 @@ outlets:
     weight: black
     background: "#131313"
     text: "#ffffff"
-    logo: logos/the-verge.webp
+    logo: logos/the-verge.png
 
   TechCrunch:
     domains: [techcrunch.com]
@@ -457,7 +457,7 @@ outlets:
     layout: nameplate
     accent: "#e50815"
     font: news-serif
-    logo: logos/the-salt-lake-tribune.webp
+    logo: logos/the-salt-lake-tribune.png
 
   Daily Herald:
     domains: [heraldextra.com]
