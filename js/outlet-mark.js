@@ -50,7 +50,8 @@ export async function outletMark(ctx, article, theme, logo, { color, surface, ma
   const size = cap / capRatio;
   set(size);
   const { sized, lead } = iconAt(cap);
-  lines = lines.map((l) => cutToWidth(ctx, l, maxWidth - lead));
+  // 2px of slack: rounding the icon and the type can put a name that was sized to fit a hair over
+  lines = lines.map((l) => cutToWidth(ctx, l, maxWidth - lead + 2));
   const widths = lines.map((l) => widthOf(ctx, l));
   const rows = widths.map((w, i) => (i ? w : lead + w)); // the icon is part of the first row
   // left-aligned, later lines start under the first line's text, not under the icon
