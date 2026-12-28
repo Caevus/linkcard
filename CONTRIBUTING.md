@@ -89,7 +89,7 @@ Write only what differs from the default.
 
 | Setting | Values | Default | What it does |
 | --- | --- | --- | --- |
-| `domains` | Site domains, such as `[example.com]` | None | Sites that map to this Outlet. Subdomains match automatically. |
+| `domains` | Site domains, such as `[example.com]` | None | Sites that map to this Outlet, and give its Theme. List every one it publishes on. Subdomains match automatically. |
 | `layout` | `nameplate`, `open`, `bar`, `frame`, `printed` | `printed` | The arrangement of the Card. See below. |
 | `detail` | An option of the Layout | The Layout's first | See below. |
 | `align` | `left`, `center`, `right` | `center` for Printed, `left` for the others | Where the logo sits. |
@@ -113,7 +113,7 @@ A color is `#` and six hex digits, in quotes.
 | `frame` | Accent border around the Card | `logo-tab` (the border widens to hold the logo), `logo-inside` |
 | `printed` | Small logo with a fine rule, grouped with the headline | `line-beside`, `line-below` |
 
-Any Outlet that is not listed uses the `default` entry. After a change, check the Card on the dev page, http://localhost:8000/dev/outlets.html (see [Run locally](#run-locally)). It lists mistyped settings, which also appear as warnings in the browser console.
+Any Outlet that is not listed uses the `default` entry. After a change, check the Card on the dev page, http://localhost:8000/dev/outlets.html (see [Run locally](#run-locally)). It lists mistyped settings, and any domain that two Outlets claim; both also appear as warnings in the browser console. Its **Outlets** switch shows all Outlets, or only those that are new or changed compared with the live `outlets.yaml`. A logo file that changed while its entry did not is not detected. If the live file cannot be loaded, the page shows all Outlets and says why.
 
 ### Logos
 

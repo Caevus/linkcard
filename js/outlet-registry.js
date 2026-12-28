@@ -81,8 +81,9 @@ function toSpec(name, entry, listed, warn) {
 
 /**
  * Registry for the outlets.yaml text.
- * Interface: outletForDomain(host), resolveOutlet(host, given), specFor(outletName, host); `outlets`, the listed
- * Outlets as { name, domains } in list order; and `warnings`, the mistyped settings as { outlet, setting, message },
+ * Interface: outletForDomain(host), resolveOutlet(host, given), specFor(typedName, host); `outlets`, the listed
+ * Outlets as { name, domains } in list order; and `warnings`, the mistyped settings and shared domains as
+ * { outlet, setting, message },
  * which are also logged.
  */
 export function createRegistry(yamlText) {
@@ -99,7 +100,12 @@ export function createRegistry(yamlText) {
     specs.set(String(name), toSpec(String(name), o, true, warn));
     const domains = domainsOf(String(name), o?.domains, warn);
     outlets.push({ name: String(name), domains });
-    for (const dom of domains) byDomain.set(dom.toLowerCase(), String(name));
+    for (const dom of domains) {
+      const key = dom.toLowerCase();
+      const other = byDomain.get(key);
+      if (other && other !== String(name)) warn(String(name), "domains", `domain "${key}" is also listed under "${other}"`);
+      byDomain.set(key, String(name));
+    }
   }
   const defaultSpec = toSpec("default", data.default === undefined ? {} : data.default, false, warn);
 
@@ -124,11 +130,12 @@ export function createRegistry(yamlText) {
   }
 
   /**
-   * Theme spec: by Outlet name, then by the article's domain, then the default.
-   * Its `listed` says whether the Outlet has its own entry.
+   * Theme spec: by the Listed Outlet's name the user typed, then by the article's domain, then the default.
+   * Pass no name for one the page gave: that never selects a Theme. Its `listed` says whether the Outlet has its
+   * own entry.
    */
-  function specFor(outletName, host) {
-    return specs.get(outletName) || specs.get(outletForDomain(host) || "") || defaultSpec;
+  function specFor(typedName, host) {
+    return specs.get(typedName) || specs.get(outletForDomain(host) || "") || defaultSpec;
   }
 
   return { outletForDomain, resolveOutlet, specFor, outlets, warnings };

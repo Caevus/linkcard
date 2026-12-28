@@ -73,7 +73,7 @@ outlets:
     font: neutral-sans
 
   Reuters:
-    domains: [reuters.com]
+    domains: [reuters.com, reuters.co.uk]
     layout: nameplate
     detail: full-rule
     accent: "#fa6400"
@@ -112,7 +112,7 @@ outlets:
     logo: logos/pbs.png
 
   The Guardian:
-    domains: [theguardian.com]
+    domains: [theguardian.com, guardian.co.uk]
     layout: bar
     detail: fine-lines
     align: right
@@ -121,7 +121,7 @@ outlets:
     logo: logos/theguardian.png
 
   Bloomberg:
-    domains: [bloomberg.com]
+    domains: [bloomberg.com, bloomberg.co.jp]
     layout: bar
     accent: "#000000"
     font: neutral-sans
@@ -144,7 +144,7 @@ outlets:
     logo: logos/usa-today.png
 
   Politico:
-    domains: [politico.com]
+    domains: [politico.com, politico.eu]
     detail: line-below
     accent: "#d11a2a"
     logo: logos/politico.png
@@ -158,7 +158,7 @@ outlets:
     logo: logos/time.png
 
   Al Jazeera:
-    domains: [aljazeera.com]
+    domains: [aljazeera.com, aljazeera.net]
     layout: nameplate
     detail: double-rule
     align: right
@@ -194,7 +194,7 @@ outlets:
     logo: logos/cbs-news.png
 
   ABC News:
-    domains: [abcnews.go.com]
+    domains: [abcnews.go.com, abcnews.com]
     accent: "#1a1a1a"
     font: geometric-sans
     logo: logos/abc-news.png
@@ -278,7 +278,7 @@ outlets:
     logo: logos/the-hill.png
 
   DW:
-    domains: [dw.com]
+    domains: [dw.com, dw.de]
     layout: bar
     accent: "#00a5ff"
     font: neutral-sans
@@ -293,7 +293,7 @@ outlets:
     logo_size: large
 
   The Independent:
-    domains: [independent.co.uk]
+    domains: [independent.co.uk, the-independent.com]
     layout: nameplate
     detail: double-rule
     align: center
@@ -376,7 +376,7 @@ outlets:
     logo: logos/forbes.png
 
   HuffPost:
-    domains: [huffpost.com]
+    domains: [huffpost.com, huffingtonpost.com, huffingtonpost.co.uk]
     layout: bar
     align: center
     accent: "#2e7061"
@@ -384,7 +384,7 @@ outlets:
     logo: logos/huffpost.png
 
   Business Insider:
-    domains: [businessinsider.com]
+    domains: [businessinsider.com, insider.com, thisisinsider.com]
     layout: nameplate
     detail: full-rule
     align: center
@@ -401,7 +401,7 @@ outlets:
     logo: logos/axios.png
 
   Wired:
-    domains: [wired.com]
+    domains: [wired.com, wired.co.uk]
     layout: nameplate
     detail: double-rule
     accent: "#000000"
@@ -410,7 +410,7 @@ outlets:
     logo: logos/wired.png
 
   Ars Technica:
-    domains: [arstechnica.com]
+    domains: [arstechnica.com, arstechnica.co.uk]
     layout: nameplate
     accent: "#ff4e00"
     font: neutral-sans
@@ -437,7 +437,7 @@ outlets:
     logo: logos/tc.png
 
   Deseret News:
-    domains: [deseret.com]
+    domains: [deseret.com, deseretnews.com]
     layout: bar
     align: center
     accent: "#ffd217"
@@ -446,7 +446,7 @@ outlets:
     logo: logos/deseret-news.png
 
   KSL:
-    domains: [ksl.com]
+    domains: [ksl.com, ksltv.com, kslnewsradio.com]
     layout: bar
     accent: "#002d65"
     font: neutral-sans
