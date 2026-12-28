@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Addresses resolve from the repo root, as on the page itself: outlets.yaml names its logos from there. -->
+<base href="../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkCard Outlets (dev)</title>
+<link rel="icon" href="data:,">
+<style>
+  body { margin: 0; padding: 16px; font: 15px/22px system-ui, sans-serif; color: #1a1a18; background: #d9d9d6; }
+  h1 { font-size: 22px; margin: 12px 0 8px; }
+  h2 { font-size: 18px; margin: 20px 0 8px; }
+  .dev { margin: 0; padding: 4px 8px; background: #ffe9a8; }
+  .bar { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 8px 0; background: #d9d9d6; }
+  fieldset { display: flex; gap: 12px; margin: 0; padding: 0; border: 0; }
+  legend { float: left; margin-right: 12px; padding: 0; }
+  #problems { margin: 8px 0; padding: 8px 12px; background: #fff; border-left: 6px solid #b00020; overflow-wrap: anywhere; }
+  #problems.none { border-color: #2e7d32; }
+  #problems ul { margin: 4px 0 0; padding-left: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 500px), 500px)); gap: 12px 16px; }
+  figure { margin: 0; min-width: 0; }
+  .open { display: block; width: 100%; aspect-ratio: 1200 / 630; padding: 0; border: 0; background: #eee; cursor: zoom-in; }
+  .open canvas { display: block; width: 100%; height: 100%; }
+  figcaption { font-size: 12px; line-height: 17px; color: #444; overflow-wrap: anywhere; }
+  figcaption strong { font-size: 14px; color: #1a1a18; }
+  .swatch { display: inline-block; width: 10px; height: 10px; margin-right: 3px; border: 1px solid #777; }
+  .bad { color: #b00020; font-weight: 600; }
+  dialog { max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); padding: 0; border: 0; cursor: zoom-out; }
+  dialog::backdrop { background: rgb(0 0 0 / 0.8); }
+  dialog canvas { display: block; width: 1200px; max-width: 100%; height: auto; }
+  dialog p { margin: 0; padding: 4px 10px; font-size: 13px; }
+</style>
+</head>
+<body>
+<p class="dev"><strong>Dev page only.</strong> Not part of the shipped LinkCard. Serve the repo root with <code>python -m http.server</code> and open <code>/dev/outlets.html</code>.</p>
+
+<h1>LinkCard Outlets</h1>
+<div class="bar">
+  <fieldset id="lengths"><legend>Headline length</legend></fieldset>
+  <span id="progress" role="status">Loading&hellip;</span>
+</div>
+<div id="problems" hidden></div>
+
+<h2>Unlisted samples</h2>
+<div class="grid" id="samples"></div>
+<h2>Listed Outlets</h2>
+<div class="grid" id="listed"></div>
+
+<dialog id="full" aria-label="Card at full size"><canvas width="1200" height="630"></canvas><p></p></dialog>
+
+<script type="module">
+// Addresses here resolve against <base>, the repo root.
+import { loadRegistry } from "./js/outlet-registry.js";
+import { resolveTheme } from "./js/theme.js";
+import { renderCard } from "./js/card-renderer.js";
+import { loadImage } from "./js/images.js";
+import { onLateFont } from "./js/fonts.js";
+
+const LENGTHS = [30, 80, 160, 500];
+const STORED = "linkcard-dev-headline-length";
+const DATE = "November 9, 2026";
+const $ = (id) => document.getElementById(id);
+
+/* ---------- placeholder headlines: absurd on purpose, so that none reads as news ---------- */
+
+const SUBJECTS = [
+  "Teapot", "Retired Lighthouse", "Committee of Ducks", "Invisible Giraffe", "Sourdough Starter", "Left Sock",
+  "Polite Volcano", "Wizard’s Accountant", "Houseplant", "Time-Traveling Goat", "The Moon", "Haunted Toaster",
+  "Umbrella Union", "Gnome Orchestra", "Sentient Stapler", "Very Small Dragon", "Cube-Shaped Cloud",
+  "Penguin Choir", "Forgotten Password", "Marmalade Robot",
+];
+const SHORT = ["Takes a Nap", "Learns to Yodel", "Buys a Hat", "Demands Cake", "Joins a Circus", "Loses Tuesday", "Adopts a Pebble"];
+const MEDIUM = [
+  "Politely Asks the Ocean to Lower Its Voice After Nine",
+  "Wins Regional Staring Contest Against a Wardrobe",
+  "Declares Wednesday Optional, Calendar Disagrees",
+  "Says “No Comment” About the Missing Soup Ladle",
+  "Unveils Five-Year Plan to Finish One Crossword",
+  "Insists It Was Always a Trombone, Offers No Proof",
+  "Opens Museum Devoted Entirely to Slightly Bent Spoons",
+  "Challenges Gravity to a Rematch Behind the Bakery",
+  "Teaches Evening Class on Advanced Puddle Jumping",
+  "Files Formal Complaint Against the Letter Q",
+  "Spends Entire Budget on a Single Magnificent Button",
+  "Reports Feeling “Mostly Rectangular” This Morning",
+  "Hosts Quiet Parade for Things Found Under the Sofa",
+  "Refuses to Rhyme Until Somebody Returns the Ladder",
+  "Negotiates Truce Between Rival Jars of Pickles",
+  "Maps Every Squeaky Floorboard in an Imaginary Castle",
+  "Trades Three Riddles for a Gently Used Canoe",
+  "Practices Looking Surprised for an Upcoming Surprise",
+  "Proposes Renaming Thursday After a Favorite Biscuit",
+];
+const TAILS = [
+  ", While Nearby Spoons Pretend Not to Notice and a Kettle Takes Careful Minutes",
+  ", Prompting a Long Discussion Among Imaginary Neighbors About Where the Bananas Went",
+  ", Although the Official Rulebook, Written Entirely in Crayon, Says Nothing on the Matter",
+  ", and Promises a Follow-Up Announcement as Soon as Someone Locates the Ceremonial Kazoo",
+  ", as a Panel of Stuffed Otters Weighs Whether Any of This Counts as a Sandwich",
+  ", Despite Strong Objections From a Paper Crown and Two Extremely Opinionated Mittens",
+];
+
+/** A made-up headline of about `length` characters. Each `seed` reads differently. */
+function headline(seed, length) {
+  const subject = SUBJECTS[seed % SUBJECTS.length];
+  if (length <= 30) return `${subject} ${SHORT[seed % SHORT.length]}`;
+  let text = `${subject} ${MEDIUM[seed % MEDIUM.length]}`;
+  if (length <= 80) return text;
+  for (let i = 0; text.length < length - 40; i++) text += TAILS[(seed + i) % TAILS.length];
+  return text;
+}
+
+/** For the samples in other letters: the sentences repeated and cut to about `length` characters. */
+function cut(sentences, length, joiner) {
+  let text = sentences[0];
+  for (let i = 1; text.length < length; i++) text += joiner + sentences[i % sentences.length];
+  if (text.length <= length * 1.25) return text;
+  const space = text.lastIndexOf(" ", length);
+  return text.slice(0, space > length * 0.7 ? space : length);
+}
+
+const ACCENTED = [
+  "Señor Müller’s Crème Brûlée Façade Wins the Ångström Pickle Prize",
+  "Zażółć gęślą jaźń: Příliš žluťoučký kůň Naïvely Ørders Jalapeños",
+];
+const NON_LATIN = [
+  "架空の見出し：ティーポットが月に静かにしてほしいと丁寧にお願いしました。",
+  "Выдуманный чайник просит луну говорить потише.",
+];
+
+/** A square site icon drawn here, so that no file or site is needed. */
+function siteIcon(size) {
+  const canvas = document.createElement("canvas");
+  canvas.width = canvas.height = size;
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#7a2e6b";
+  ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = "#fff";
+  ctx.beginPath();
+  ctx.arc(size / 2, size / 2, size / 4, 0, Math.PI * 2);
+  ctx.fill();
+  return canvas.toDataURL();
+}
+
+/** The unlisted samples: a title, and the parts of the article that differ from a plain one. */
+const SAMPLES = [
+  { title: "Normal name, site icon", outlet: "The Pretend Gazette", icon: siteIcon(96) },
+  { title: "Very long name", outlet: "The Entirely Imaginary Upper Valley Intelligencer, Advertiser and Weekly Pickle Enthusiast" },
+  { title: "No date", outlet: "Nowhere Times", date: "" },
+  { title: "No Outlet name", outlet: "" },
+  { title: "Very long domain", outlet: "Longshore Ledger", domain: "news.the-extraordinarily-long-and-entirely-made-up-domain-name-of-the-longshore-ledger.example" },
+  { title: "Accented letters", outlet: "Café Révue Ålesund", headline: (n) => cut(ACCENTED, n, " ") },
+  { title: "Non-Latin headline", outlet: "架空新聞", headline: (n) => cut(NON_LATIN, n, "") },
+  { title: "Tiny site icon", outlet: "Thimble Courier", icon: siteIcon(16) },
+];
+
+/* ---------- the grid ---------- */
+
+let length = Number(localStorage.getItem(STORED));
+if (!LENGTHS.includes(length)) length = 80;
+
+let registry = null;
+const cards = []; // { title, spec, article(length), button, note }
+const failedLogos = new Map(); // card title -> logo
+const failedCards = new Map(); // card title -> error message
+
+function el(tag, text = "", className = "") {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  node.className = className;
+  return node;
+}
+
+/** The settings as the registry resolved them: words, then colors, then the logo. */
+function settingsLine(spec) {
+  const words = spec.layout
+    ? [`${spec.layout}/${spec.detail}`, spec.align, spec.font, spec.weight, spec.siteIcon ? "site icon" : ""]
+    : ["old design", spec.band ? "band" : "stripe", spec.serif ? "serif" : "sans", String(spec.weight)];
+  const line = el("div", words.filter(Boolean).join(" · "));
+  for (const [setting, value] of [["background", spec.background], ["text", spec.text], ["accent", spec.accent], ["name", spec.nameColor]]) {
+    if (!value) continue;
+    const swatch = el("span", "", "swatch");
+    swatch.style.background = value;
+    line.append(" · ", swatch, `${setting} ${value}`);
+  }
+  line.append(" · ", spec.logo ? `logo ${spec.logo.split("?")[0].split("/").pop()}` : "no logo");
+  return line;
+}
+
+function addCard(grid, title, spec, article) {
+  const figure = el("figure");
+  const button = el("button", "", "open");
+  button.type = "button";
+  button.setAttribute("aria-label", `${title}: open at full size`);
+  const caption = el("figcaption");
+  const note = el("div", "", "bad");
+  caption.append(el("strong", title), settingsLine(spec), note);
+  figure.append(button, caption);
+  $(grid).append(figure);
+  const card = { title, spec, article, button, note };
+  button.addEventListener("click", () => openFull(card));
+  cards.push(card);
+}
+
+/* ---------- problems ---------- */
+
+/** What is wrong with one Card, shown under it. A sample's settings are those of the `default` entry. */
+function showNote(card) {
+  const entry = card.spec.listed ? card.title : "default";
+  const own = registry.warnings.filter((w) => w.outlet === entry).map((w) => w.message);
+  if (failedLogos.has(card.title)) own.push("logo did not load");
+  if (failedCards.has(card.title)) own.push(`Card not drawn: ${failedCards.get(card.title)}`);
+  card.note.textContent = own.join("; ");
+}
+
+function showProblems(finished) {
+  const problems = [
+    ...registry.warnings.map((w) => `${w.outlet}: ${w.message}`),
+    ...[...failedLogos].map(([title, logo]) => `${title}: logo did not load: ${logo}`),
+    ...[...failedCards].map(([title, message]) => `${title}: Card not drawn: ${message}`),
+  ];
+  const box = $("problems");
+  box.hidden = !problems.length && !finished; // "no problems" is only true once every logo was tried
+  box.className = problems.length ? "" : "none";
+  const list = el("ul");
+  list.append(...problems.map((p) => el("li", p)));
+  box.replaceChildren(el("strong", problems.length ? `Problems (${problems.length})` : "No unknown settings or failed logos"), list);
+}
+
+/* ---------- drawing ---------- */
+
+let run = 0;
+/** Draws every Card, a few at a time, so that the page stays usable. A newer call takes over (last call wins). */
+async function drawAll() {
+  const id = ++run;
+  const queue = [...cards];
+  let done = 0;
+  const progress = () => { $("progress").textContent = `${done} of ${cards.length} Cards drawn`; };
+  progress();
+  showProblems(false);
+  const work = async () => {
+    for (let card; id === run && (card = queue.shift()); ) {
+      const { spec, title } = card;
+      // the renderer shares this load; without the check, a failed logo only shows as a name in type
+      if (spec.logo && !(await loadImage(spec.logo))) failedLogos.set(title, spec.logo);
+      const canvas = document.createElement("canvas");
+      let error = null;
+      try {
+        await renderCard(canvas, card.article(length), resolveTheme(spec), spec.logo);
+      } catch (e) {
+        error = e;
+      }
+      if (id !== run) return;
+      if (error) failedCards.set(title, error.message);
+      else failedCards.delete(title);
+      card.button.replaceChildren(...(error ? [] : [canvas]));
+      done++;
+      progress();
+      showNote(card);
+      showProblems(done === cards.length);
+      await new Promise((r) => setTimeout(r)); // let the page scroll and repaint between Cards
+    }
+  };
+  await Promise.all([work(), work(), work(), work()]);
+}
+
+/* ---------- full size ---------- */
+
+const full = $("full");
+let opened = null;
+
+function openFull(card) {
+  const drawn = card.button.querySelector("canvas");
+  if (!drawn) return;
+  opened = card;
+  full.querySelector("canvas").getContext("2d").drawImage(drawn, 0, 0);
+  full.querySelector("p").textContent = `${card.title} (left and right arrows for the next Card, Esc or click to close)`;
+  if (!full.open) full.showModal();
+}
+
+full.addEventListener("click", () => full.close());
+full.addEventListener("keydown", (e) => {
+  const step = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+  if (!step) return;
+  e.preventDefault();
+  openFull(cards[(cards.indexOf(opened) + step + cards.length) % cards.length]);
+});
+
+/* ---------- start ---------- */
+
+for (const value of LENGTHS) {
+  const radio = document.createElement("input");
+  radio.type = "radio";
+  radio.name = "length";
+  radio.checked = value === length;
+  radio.addEventListener("change", () => {
+    length = value;
+    localStorage.setItem(STORED, value);
+    drawAll();
+  });
+  const label = el("label");
+  label.append(radio, ` ${value}`);
+  $("lengths").append(label);
+}
+
+try {
+  registry = await loadRegistry();
+  SAMPLES.forEach((sample, i) => {
+    const domain = sample.domain ?? "sample.example";
+    const write = sample.headline ?? ((n) => headline(i + 7, n));
+    addCard("samples", sample.title, registry.specFor(sample.outlet, domain), (n) => (
+      { outlet: sample.outlet, headline: write(n), date: sample.date ?? DATE, domain, icon: sample.icon }
+    ));
+  });
+  registry.outlets.forEach(({ name, domains }, i) => {
+    const domain = domains[0] ?? "";
+    addCard("listed", name, registry.specFor(name, domain), (n) => ({ outlet: name, headline: headline(i, n), date: DATE, domain }));
+  });
+  onLateFont(drawAll);
+  drawAll();
+} catch (e) {
+  $("progress").textContent = `Could not load outlets.yaml (${e.message}). Serve the repo root over http, not file://.`;
+}
+</script>
+</body>
+</html>
