@@ -6,6 +6,8 @@ Logos belong to their owners. LinkCard uses them only to identify the source of 
 
 Prefer a file stored here: a stored logo asks no other site for anything, so no other site can tell which Outlet a Card is for. Store only a freely licensed file, such as one that Wikimedia Commons labels public domain. If a logo is not freely licensed, link to it instead.
 
+Ten older files are exceptions, kept although no free license was found for them: `bloomberg.png`, `cnbc.png`, `dailyherald.png`, `foreign-affairs.png`, `kuer.jpg`, `kutv.png`, `pbs.png`, `standardexaminer.png`, `tc.png`, and `utah-news-dispatch.png`.
+
 To store a logo, put the image (PNG, JPG, or WebP) here and name it in `outlets.yaml`:
 
 ```yaml
