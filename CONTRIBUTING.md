@@ -71,39 +71,56 @@ CI runs the syntax, sync, and test checks on every push.
 
 ## Customizing outlets
 
-`outlets.yaml` holds the theme of each outlet. The header of the file documents the fields. Each entry is keyed by the name shown on the card, and entries sit under `outlets:`. Here is an example for a made-up outlet:
+`outlets.yaml` sets the Theme of each Outlet. Each entry is keyed by the name shown on the Card, and entries sit under `outlets:`. There is no code for single Outlets: an entry holds only the settings below. Here is an example for a made-up Outlet:
 
 ```yaml
 outlets:
   Example News:
     domains: [example.com, news.example.com]
-    background: "#ffffff"
-    text: "#111111"
+    layout: bar
+    detail: dark-edge
     accent: "#c8102e"
-    font: serif
-    header: band
-    weight: bold
-    logo: logos/example.png
+    font: neutral-sans
+    weight: black
+    logo: logos/example.png   # white, since a Bar puts it on the accent color
 ```
 
-| Field | Values | Notes |
-| --- | --- | --- |
-| `domains` | Site domains, such as `example.com` | Sites that map to this outlet. Subdomains match automatically. |
-| `background`, `text`, `accent` | Colors in quotes, such as `"#ffffff"` | Card background, headline color, and header bar or stripe color. |
-| `font` | `serif` or `sans` | Headline typeface. |
-| `header` | `band` or `stripe` | `band` is a solid bar across the top. `stripe` is a thin bar down the left edge. |
-| `weight` | `regular`, `bold`, or `black` | Headline weight. `black` thickens the bold font slightly, since there is no true Black. |
-| `name_color` | Color in quotes (optional) | Outlet name color on the stripe header. Defaults to `accent`. Has no effect on a band. |
-| `logo` | File in `logos/`, or an image URL (optional) | See Logos below. |
+Write only what differs from the default.
 
-Any outlet that is not listed uses the `default` theme.
+| Setting | Values | Default | What it does |
+| --- | --- | --- | --- |
+| `domains` | Site domains, such as `[example.com]` | None | Sites that map to this Outlet. Subdomains match automatically. |
+| `layout` | `nameplate`, `open`, `bar`, `frame`, `printed` | `printed` | The arrangement of the Card. See below. |
+| `detail` | An option of the Layout | The Layout's first | See below. |
+| `align` | `left`, `center`, `right` | `center` for Printed, `left` for the others | Where the logo sits. |
+| `headline_align` | `left`, `center` | `center` when the logo is centered, `left` otherwise | How the headline is set. |
+| `accent` | A color | `"#2e4a6b"` (navy) | The color of the rules, the Bar, and the Frame. |
+| `font` | `news-serif`, `reading-serif`, `neutral-sans`, `geometric-sans`, `american-sans` | `american-sans` | Typeface of the headline, and of a name set in type. |
+| `weight` | `regular`, `bold`, `black` | `bold` | Headline weight. |
+| `background` | A color | `"#ffffff"` | Card color. |
+| `text` | A color | `"#121212"` | Headline color. |
+| `logo` | A file in `logos/`, or an image link | None: the Outlet name is set in type | See Logos below. |
+| `logo_size` | `normal`, `large` | `normal` | `large` is for a logo that comes out too small. |
+| `site_icon` | `true`, `false` | `false` for a listed Outlet, `true` for an unlisted one | Shows the site's icon beside the name, when there is no logo. |
+
+A color is `#` and six hex digits, in quotes.
+
+| Layout | What it looks like | `detail` options (the first is the default) |
+| --- | --- | --- |
+| `nameplate` | Large logo over a rule | `short-underline`, `full-rule`, `double-rule` |
+| `open` | Small logo on a quiet page, with a line above the footer | `accent-block`, `none` |
+| `bar` | Logo in a solid accent bar across the top | `plain`, `dark-edge`, `light-edge` (white line, for a Card that is not white), `fine-lines` |
+| `frame` | Accent border around the Card | `logo-tab` (the border widens to hold the logo), `logo-inside` |
+| `printed` | Small logo with a fine rule, grouped with the headline | `line-beside`, `line-below` |
+
+Any Outlet that is not listed uses the `default` entry. After a change, check the Card on the dev page, http://localhost:8000/dev/outlets.html (see [Run locally](#run-locally)). It lists mistyped settings, which also appear as warnings in the browser console.
 
 ### Logos
 
 1. Put the image (PNG, JPG, or WebP) in `logos/`.
 2. Name it in `outlets.yaml`, for example `logo: logos/nyt.png`.
 
-LinkCard shows a logo only when `logo:` names it. LinkCard fits the logo into a 460x52 box with no white background. Because of that, choose a logo that suits the theme. See `logos/README.md`.
+LinkCard shows a logo only when `logo:` names it, and sizes it automatically. It never recolors a logo, so choose one that suits the color behind it. See [logos/README.md](logos/README.md).
 
 ## Releasing the extension
 

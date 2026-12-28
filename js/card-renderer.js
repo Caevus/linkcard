@@ -2,7 +2,6 @@
 import { W, H, drawFooter } from "./card-rules.js";
 import { LAYOUTS } from "./card-layouts.js";
 import { FOOTER_FACE, loadFaces } from "./fonts.js";
-import { drawOldCard } from "./old-card.js";
 
 export { W, H };
 
@@ -14,7 +13,6 @@ export { W, H };
  * @param {string|null} [logo] configured logo: repo-relative path or image link
  */
 export async function renderCard(canvas, article, theme, logo = null) {
-  if (!theme.layout) return drawOldCard(canvas, article, theme, logo);
   await loadFaces([theme.type, FOOTER_FACE]);
   canvas.width = W;
   canvas.height = H;

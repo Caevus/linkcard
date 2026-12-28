@@ -1,36 +1,39 @@
-# Outlets: names, card looks, and logo links. Edit freely; restart the app after changes.
+# Outlets: names, Card looks, and logos. Edit freely; reload the page after changes.
 #
-# Each outlet is keyed by the name shown on the card, and has:
-#   domains:     sites that map to this name (subdomains match automatically)
-#   background:  card background color      text: headline color      accent: header band / stripe color
-#   font:        serif or sans              (headline typeface)
-#   header:      band (colored header bar) or stripe (left stripe)
-#   weight:      regular, bold, or black    (black thickens the bold font slightly; there is no true Black)
-#   name_color:  optional. Outlet-name color at the top. Defaults to the accent color.
-#                Only applies to the stripe header; on a band the name is white or black, whichever reads better.
-#   logo:        optional. A file in the logos folder (logo: logos/nyt.png) or a link to an image
-#                (logo: https://...). Drawn directly on the card, no white chip. A link must come from a
-#                host that allows other sites to use its images (Wikimedia does); otherwise the card falls
-#                back to the site's own icon. Logos are never found by filename; list them here.
-# Colors must be in quotes ("#ffffff"), since # starts a comment in YAML.
-# Colors are from memory and approximate. Unlisted outlets use the default look below.
+# Each Outlet is keyed by the name shown on the Card. Write only what differs from the default.
 #
-# A new design is replacing the fields above. An entry with no "header" uses it, as the default does:
-#   layout:      nameplate, open, bar, frame, or printed (default printed)
-#   detail:      a named option of the layout. nameplate: short-underline, full-rule, double-rule.
-#                open: accent-block, none. bar: plain, dark-edge, light-edge, fine-lines. frame: logo-tab, logo-inside.
-#                printed: line-beside, line-below. The first one listed is the default.
-#   align:       left, center, or right. Default: center for printed, left for the others.
-#   headline_align: left or center. Default: center when align is center, left otherwise.
-#   accent:      default "#2e4a6b" (LinkCard's navy)
-#   font:        news-serif, reading-serif, neutral-sans, geometric-sans, or american-sans
-#                (default american-sans)
-#   weight:      regular, bold, or black (default bold)
-#   background:  default "#ffffff"              text: default "#121212"
-#   logo_size:   normal or large (default normal). large is for a logo that comes out too small: it is drawn
-#                up to 1.5 times as tall and wide, and the layout makes room for it. Not used for a name in type.
-#   site_icon:   true or false. Default: false for a listed outlet, true for an unlisted one.
-# A setting equal to its default is left out.
+# Setting          Values and default
+#   domains        Site domains, such as [example.com]. Subdomains match automatically. Default: none.
+#   layout         nameplate, open, bar, frame, or printed. Default: printed.
+#   detail         An option of the layout; the first one listed is its default:
+#                    nameplate: short-underline, full-rule, double-rule
+#                    open:      accent-block, none
+#                    bar:       plain, dark-edge, light-edge, fine-lines
+#                    frame:     logo-tab, logo-inside
+#                    printed:   line-beside, line-below
+#   align          Where the logo sits: left, center, or right. Default: center for printed, left for the others.
+#   headline_align left or center. Default: center when align is center, left otherwise.
+#   accent         Color of the rules, Bar, and Frame. Default: "#2e4a6b" (LinkCard's navy).
+#   font           news-serif, reading-serif, neutral-sans, geometric-sans, or american-sans.
+#                  Default: american-sans.
+#   weight         Of the headline: regular, bold, or black. Default: bold.
+#   background     Card color. Default: "#ffffff".
+#   text           Headline color. Default: "#121212".
+#   logo           A file (logos/nyt.png) or a link to an image (https://...). Default: none, and the Outlet
+#                  name is set in type. See logos/README.md.
+#   logo_size      normal or large (for a logo that comes out too small). Default: normal.
+#   site_icon      true or false: the article site's icon beside the name, when there is no logo.
+#                  Default: false for a listed Outlet, true for an unlisted one.
+#
+# Example:
+#   Example News:
+#     domains: [example.com]
+#     layout: bar
+#     accent: "#c8102e"
+#     logo: logos/example.png
+#
+# Colors are "#" and six hex digits, in quotes, since # starts a comment in YAML.
+# Colors are from memory and approximate. Unlisted Outlets use the "default" entry below.
 
 default:
   background: "#fbfbf9"
