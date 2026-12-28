@@ -4,19 +4,26 @@ Where each logo came from. The notice about ownership and removal is in [README.
 
 | File | Source | License | Turned white |
 | --- | --- | --- | --- |
+| `404-media.png` | <https://commons.wikimedia.org/wiki/File:404_Media_logo_dark.png> (black background removed) | public domain | no |
+| `abc-news-australia.png` | <https://commons.wikimedia.org/wiki/File:ABC_News_(2017).svg> | public domain | yes |
 | `abc-news.png` | <https://commons.wikimedia.org/wiki/File:ABC_News_logo_2021.svg> | public domain | no |
 | `abc4.png` | <https://www.abc4.com/wp-content/uploads/sites/4/2020/01/cropped-ABC4Logo.png> | no free license found | no |
+| `abc7-new-york.png` | <https://commons.wikimedia.org/wiki/File:WABC-TV_(2021).svg> | public domain | no |
 | `al-jazeera.png` | <https://commons.wikimedia.org/wiki/File:Aljazeera_eng.svg> | public domain | no |
+| `ap-news.png` | <https://commons.wikimedia.org/wiki/File:Associated_Press_logo_2012.svg> | public domain | no |
 | `ars-technica.png` | <https://commons.wikimedia.org/wiki/File:Ars_Technica_logo_white.svg> | public domain | no |
 | `axios.png` | <https://commons.wikimedia.org/wiki/File:Axios_logo_(2020).svg> | public domain | no |
 | `bbc-news.png` | <https://commons.wikimedia.org/wiki/File:BBC_Logo_2021.svg> | public domain | no |
 | `bloomberg.png` | not recorded | no free license found | not recorded |
 | `business-insider.png` | <https://commons.wikimedia.org/wiki/File:Business_Insider_2023_logo.svg> | public domain | no |
+| `cbc-news.png` | <https://commons.wikimedia.org/wiki/File:CBC_News_2020.svg> | public domain | no |
 | `cbs-news.png` | <https://commons.wikimedia.org/wiki/File:CBS_News_logo_(2020).svg> | public domain | no |
 | `cnbc.png` | not recorded | no free license found | not recorded |
 | `cnn.png` | <https://commons.wikimedia.org/wiki/File:CNN_(White).svg> | public domain | no |
 | `dailyherald.png` | not recorded | no free license found | not recorded |
 | `deseret-news.png` | <https://www.deseret.com/pf/resources/deseretnews/assets/images/pb/primaryLogo.svg?d=415> (drawn as PNG) | no free license found | no |
+| `el-pais.png` | <https://commons.wikimedia.org/wiki/File:El_Pa%C3%ADs_logo.svg> | public domain | no |
+| `espn.png` | <https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg> | public domain | yes |
 | `financial-times.png` | <https://commons.wikimedia.org/wiki/File:Financial_Times_masthead.svg> | public domain | no |
 | `foreign-affairs.png` | <https://www.foreignaffairs.com/> (inline SVG) | no free license found | yes |
 | `foreign-policy.png` | <https://foreignpolicy.com/> (inline SVG) | no free license found | yes |
@@ -24,9 +31,14 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `fox13ut.png` | <https://ewscripps-brightspot.s3.amazonaws.com/24/a4/8e8db4e3481aa736296f1eda4ee7/main-logo.png> | no free license found | no |
 | `france-24.png` | <https://commons.wikimedia.org/wiki/File:France_24_logo_(2013).svg> | public domain | no |
 | `ksl.png` | <https://static.ksl.com/beta/node_modules/ksl-responsive-header/dist/51d664bc63e53f2a4398cf2601a38704.svg> (drawn as PNG) | no free license found | no |
+| `ktla.png` | <https://commons.wikimedia.org/wiki/File:KTLA_CW_2024.svg> | public domain | no |
 | `kuer.jpg` | <https://npr-brightspot.s3.amazonaws.com/37/23/9da7bb7240dda1a000ed249871cc/kuer-26-logo-horizontal-color-1375-350.jpg> | no free license found | no |
 | `kutv.png` | not recorded | no free license found | not recorded |
+| `la-presse.png` | <https://commons.wikimedia.org/wiki/File:2012_logo_for_La_Presse_newspaper.svg> | public domain | no |
 | `los-angeles-times.png` | <https://commons.wikimedia.org/wiki/File:Los_Angeles_Times_logo.svg> | public domain | no |
+| `national-geographic.png` | <https://commons.wikimedia.org/wiki/File:Natgeologo.svg> | public domain | no |
+| `national-post.png` | <https://en.wikipedia.org/wiki/File:NatPost_Logo.svg> | no free license found | yes |
+| `nature.png` | <https://commons.wikimedia.org/wiki/File:Nature_journal_logo.svg> | public domain | no |
 | `new-york-post.png` | <https://commons.wikimedia.org/wiki/File:New_York_Post_logo.png> | public domain | no |
 | `newsweek.png` | <https://commons.wikimedia.org/wiki/File:Newsweek_Logo.svg> | public domain | no |
 | `npr.png` | <https://commons.wikimedia.org/wiki/File:NPR_new_logo.svg> | public domain | no |
@@ -39,13 +51,17 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `standardexaminer.png` | not recorded | no free license found | not recorded |
 | `tc.png` | not recorded | no free license found | not recorded |
 | `the-atlantic.png` | <https://commons.wikimedia.org/wiki/File:The_Atlantic_Logo_11.2019.svg> | public domain | no |
+| `the-boston-globe.png` | <https://commons.wikimedia.org/wiki/File:The_Boston_Globe.svg> | public domain | no |
+| `the-daily-beast.png` | <https://commons.wikimedia.org/wiki/File:The_Daily_Beast_(logo).svg> | public domain | yes |
 | `the-economist.png` | <https://commons.wikimedia.org/wiki/File:The_Economist_Logo.svg> | public domain | no |
 | `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
 | `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
+| `the-new-england-journal-of-medicine.png` | <https://commons.wikimedia.org/wiki/File:The_New_England_Journal_of_Medicine_logo.svg> | public domain | no |
 | `the-new-york-times.png` | <https://commons.wikimedia.org/wiki/File:The_New_York_Times_logo.png> | public domain | no |
 | `the-new-yorker.png` | <https://commons.wikimedia.org/wiki/File:The_New_Yorker_Logo.svg> | public domain | no |
 | `the-salt-lake-tribune.png` | <https://commons.wikimedia.org/wiki/File:The-Salt-Lake-Tribune-Logo.svg> | public domain | no |
 | `the-telegraph.png` | <https://commons.wikimedia.org/wiki/File:The_Telegraph.svg> | public domain | no |
+| `the-times-of-india.png` | <https://commons.wikimedia.org/wiki/File:The_times_of_india.svg> | public domain | no |
 | `the-verge.png` | <https://commons.wikimedia.org/wiki/File:The_Verge_wordmark_2022.svg> | public domain | no |
 | `the-wall-street-journal.png` | <https://commons.wikimedia.org/wiki/File:WSJ_Logo.svg> | public domain | no |
 | `the-washington-post.png` | <https://commons.wikimedia.org/wiki/File:The_Washington_Post_logo.svg> | public domain | no |

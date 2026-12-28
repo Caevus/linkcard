@@ -34,7 +34,9 @@
 #     logo: logos/example.png
 #
 # Colors are "#" and six hex digits, in quotes, since # starts a comment in YAML.
-# Colors are from memory and approximate. Unlisted Outlets use the "default" entry below.
+# The colors of the original entries, those above the first group heading (except AP News), are from memory
+# and approximate. Later entries take theirs from the Outlet's homepage, or else from its logo.
+# Unlisted Outlets use the "default" entry below.
 
 default:
   background: "#fbfbf9"
@@ -68,9 +70,11 @@ outlets:
 
   AP News:
     domains: [apnews.com]
-    layout: nameplate
-    accent: "#ff322e"
+    layout: bar
+    accent: "#000000"
     font: neutral-sans
+    logo: logos/ap-news.png
+    logo_size: large
 
   Reuters:
     domains: [reuters.com, reuters.co.uk]
@@ -518,3 +522,153 @@ outlets:
     accent: "#efa704"
     font: geometric-sans
     logo: logos/utah-news-dispatch.png
+
+  # US metro and regional
+
+  The Boston Globe:
+    domains: [bostonglobe.com]
+    detail: line-below
+    accent: "#000000"
+    font: news-serif
+    text: "#000000"
+    logo: logos/the-boston-globe.png
+
+  # Canada
+
+  CBC News:
+    domains: [cbc.ca]
+    layout: open
+    accent: "#ff0000"
+    font: neutral-sans
+    text: "#000000"
+    logo: logos/cbc-news.png
+
+  National Post:
+    domains: [nationalpost.com]
+    layout: bar
+    accent: "#000000"
+    font: news-serif
+    logo: logos/national-post.png
+
+  La Presse:
+    domains: [lapresse.ca]
+    layout: nameplate
+    detail: full-rule
+    accent: "#000000"
+    font: geometric-sans
+    text: "#2d2d2d"
+    logo: logos/la-presse.png
+    logo_size: large
+
+  # International
+
+  ABC News (Australia):
+    domains: [abc.net.au]
+    layout: bar
+    accent: "#1e5aeb"
+    font: reading-serif
+    logo: logos/abc-news-australia.png
+
+  The Times of India:
+    domains: [timesofindia.indiatimes.com, timesofindia.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#be2819"
+    font: news-serif
+    text: "#000000"
+    logo: logos/the-times-of-india.png
+
+  El País:
+    domains: [elpais.com, elpais.es]
+    detail: line-beside
+    accent: "#006ba2"
+    font: news-serif
+    text: "#1b1818"
+    logo: logos/el-pais.png
+
+  # Journals and professional
+
+  Nature:
+    domains: [nature.com]
+    layout: open
+    detail: none
+    font: reading-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/nature.png
+
+  The New England Journal of Medicine:
+    domains: [nejm.org]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    accent: "#ff3000"
+    font: reading-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/the-new-england-journal-of-medicine.png
+
+  # Business, tech, and science
+
+  404 Media:
+    domains: [404media.co]
+    layout: open
+    accent: "#91fc4e"
+    font: geometric-sans
+    weight: regular
+    background: "#000000"
+    text: "#fafafa"
+    logo: logos/404-media.png
+    logo_size: large
+
+  National Geographic:
+    domains: [nationalgeographic.com, natgeo.com, nationalgeographic.co.uk, nationalgeographic.fr, nationalgeographic.de, nationalgeographic.es, nationalgeographic.com.es]
+    layout: frame
+    detail: logo-inside
+    accent: "#ffcc00"
+    font: geometric-sans
+    text: "#000000"
+    logo: logos/national-geographic.png
+    logo_size: large
+
+  # Magazines, opinion, and partisan
+
+  The Daily Beast:
+    domains: [thedailybeast.com, dailybeast.com]
+    layout: bar
+    align: center
+    accent: "#ea0606"
+    weight: black
+    text: "#02141f"
+    logo: logos/the-daily-beast.png
+
+  # Local TV
+
+  KTLA:
+    domains: [ktla.com]
+    layout: nameplate
+    accent: "#ff4300"
+    font: neutral-sans
+    weight: black
+    text: "#000000"
+    logo: logos/ktla.png
+
+  ABC7 New York:
+    domains: [abc7ny.com, 7online.com]
+    layout: bar
+    accent: "#0058f6"
+    font: neutral-sans
+    text: "#141618"
+    logo: logos/abc7-new-york.png
+
+  # Culture and sports
+
+  ESPN:
+    domains: [espn.com, espn.go.com, espn.co.uk, espn.in, espn.com.au]
+    layout: frame
+    accent: "#dd0000"
+    font: neutral-sans
+    weight: black
+    text: "#1d1e1f"
+    logo: logos/espn.png
