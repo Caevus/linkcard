@@ -14,14 +14,24 @@
 #                back to the site's own icon. Logos are never found by filename; list them here.
 # Colors must be in quotes ("#ffffff"), since # starts a comment in YAML.
 # Colors are from memory and approximate. Unlisted outlets use the default look below.
+#
+# A new design is replacing the fields above. An entry with no "header" uses it, as the default does:
+#   layout:      nameplate, open, bar, frame, or printed (default printed; only printed is drawn so far)
+#   detail:      a named option of the layout. nameplate: short-underline, full-rule, double-rule.
+#                open: accent-block, none. bar: plain, dark-edge, fine-lines. frame: logo-tab, logo-inside.
+#                printed: line-beside, line-below. The first one listed is the default.
+#   align:       left, center, or right. Default: center for printed, left for the others.
+#   accent:      default "#2e4a6b" (LinkCard's navy)
+#   font:        news-serif, reading-serif, neutral-sans, geometric-sans, or american-sans
+#                (default american-sans; only neutral-sans and american-sans are stored so far)
+#   weight:      regular, bold, or black (default bold)
+#   background:  default "#ffffff"              text: default "#121212"
+#   site_icon:   true or false. Default: false for a listed outlet, true for an unlisted one.
+# A setting equal to its default is left out.
 
 default:
-  background: "#fafaf8"
-  text: "#141820"
-  accent: "#d62828"
-  font: serif
-  header: stripe
-  weight: bold
+  background: "#fbfbf9"
+  text: "#1a1a18"
 
 outlets:
   The New York Times:

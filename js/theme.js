@@ -1,4 +1,5 @@
-// Theme resolution: turns an outlets.yaml Theme spec into concrete colors for the Card renderer.
+// Theme resolution: turns an outlets.yaml Theme spec into concrete colors and type for the Card renderer.
+import { TYPEFACES } from "./fonts.js";
 
 const rgb = (h) => {
   h = h.replace(/^#/, "");
@@ -18,8 +19,37 @@ const contrast = (a, b) => {
 };
 export const css = (c) => `rgb(${c[0]},${c[1]},${c[2]})`;
 
-/** Resolve a Theme spec (see outlet-registry.js) to colors and style flags. */
+const DARK_ICON = "#2b2b2b", LIGHT_ICON = "#ffffff";
+
+/** Colors, type, and Layout options of the new design. Colors are ready for the canvas. */
+function resolveDesign(spec) {
+  const bg = rgb(spec.background), fg = rgb(spec.text), accent = rgb(spec.accent);
+  const type = TYPEFACES[spec.font] ?? TYPEFACES["american-sans"];
+  return {
+    layout: spec.layout,
+    detail: spec.detail,
+    align: spec.align,
+    siteIcon: spec.siteIcon,
+    type,
+    weight: type.weights[spec.weight],
+    background: css(bg),
+    text: css(fg),
+    accent: css(accent),
+    rule: css(mix(bg, accent, 0.48)), // the fine line of Printed
+    footer: {
+      ink: css(mix(bg, fg, 0.7)),
+      background: css(bg),
+      icon: contrast(rgb(LIGHT_ICON), bg) > contrast(rgb(DARK_ICON), bg) ? LIGHT_ICON : DARK_ICON,
+    },
+  };
+}
+
+/**
+ * Resolve a Theme spec (see outlet-registry.js) to colors and style flags. A spec of the new design has a
+ * `layout`, and so does its Theme.
+ */
 export function resolveTheme(spec) {
+  if (spec.layout) return resolveDesign(spec);
   let weight = spec.weight;
   weight = weight === true ? "bold" : weight === false ? "regular" : String(weight).toLowerCase();
   if (!["regular", "bold", "black"].includes(weight)) weight = "bold";

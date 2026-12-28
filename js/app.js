@@ -2,6 +2,7 @@
 import { loadRegistry } from "./outlet-registry.js";
 import { resolveTheme } from "./theme.js";
 import { renderCard } from "./card-renderer.js";
+import { onLateFont } from "./fonts.js";
 import { buildMessage, formatFor, FORMATS } from "./message.js";
 import { recallFormat, rememberFormat } from "./format-memory.js";
 import { parseArticle, upgradeSnapshot, prettyDate } from "./parser.js";
@@ -147,6 +148,8 @@ async function update() {
   }
   return off;
 }
+
+onLateFont(update); // the preview must show what Copy image and Download would now draw
 
 /** Hide the result so an old Card and Message can't be copied after an error. */
 function clearResult() {
