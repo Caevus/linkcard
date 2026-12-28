@@ -25,7 +25,7 @@ The Message comes in seven Formats. Each one is written for the places listed ne
 | Forums | Discourse, phpBB, MyBB, vBulletin, and XenForo |
 | Markdown | GitHub, Lemmy, Ghost, and anywhere else that reads Markdown |
 
-A hint under the Message names the places each Format suits. LinkCard remembers the Format you picked last and opens on it next time.
+Under the Message, a hint names the places each Format suits, except Discord, which shows its wrap checkbox there instead. LinkCard remembers the Format you picked last and opens on it next time.
 
 ## Getting the article
 

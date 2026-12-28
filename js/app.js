@@ -68,8 +68,8 @@ function showLengthWarning(tooLong = []) {
 
 /** What depends on the Format: which box shows the Message, and the row under it (wrap checkbox or hint). */
 function showFormatLayout() {
-  $("message").hidden = !!format.preview;
-  $("preview").hidden = !format.preview;
+  $("message").hidden = !!format.formatted;
+  $("formatted").hidden = !format.formatted;
   $("wrapOption").hidden = !format.wrapOption;
   $("hint").textContent = format.hint || "";
   showLengthWarning(); // update() brings it back if the Message is too long
@@ -116,8 +116,8 @@ function showMessage(shown) {
   message = buildMessage(shown, format.id, $("suppress").checked);
   $("message").value = message.text;
   showLengthWarning(message.tooLong);
-  $("preview").innerHTML = format.preview ? message.html : ""; // buildMessage escapes everything from the article
-  for (const a of $("preview").querySelectorAll("a")) {
+  $("formatted").innerHTML = format.formatted ? message.html : ""; // buildMessage escapes everything from the article
+  for (const a of $("formatted").querySelectorAll("a")) {
     a.target = "_blank"; // never navigate the popup's frame away from LinkCard
     a.rel = "noopener noreferrer";
   }
@@ -273,9 +273,9 @@ $("copyImage").addEventListener("click", async () => {
 
 /** Selects the whole Message box, so it can be copied by hand. */
 function selectMessage() {
-  if (!format.preview) { $("message").select(); return; }
-  $("preview").focus();
-  getSelection().selectAllChildren($("preview"));
+  if (!format.formatted) { $("message").select(); return; }
+  $("formatted").focus();
+  getSelection().selectAllChildren($("formatted"));
 }
 
 const blobAs = (type, data) => new Blob([data], { type });

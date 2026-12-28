@@ -1,10 +1,11 @@
 // Message builder: the text posted alongside the Card. The only module that knows each Format's conventions.
 
-/** Backslash-escapes what would be read as formatting, inline or at the start of a line. */
+/** Backslash-escapes what would be read as formatting, inline or at the start of a line, and an `&` that starts an HTML entity. */
 const escapeMarkdown = (text) => text
   .replace(/[\\*_~`|[\]<]/g, "\\$&")
   .replace(/^([#>+-])/, "\\$1")
-  .replace(/^(\d+)([.)])/, "$1\\$2");
+  .replace(/^(\d+)([.)])/, "$1\\$2")
+  .replace(/&(?=#?\w+;)/g, "\\&");
 /** Reddit also reads `^` as superscript. */
 const escapeReddit = (text) => escapeMarkdown(text).replace(/\^/g, "\\^");
 const asWritten = (text) => text;
@@ -44,9 +45,9 @@ const LIMITS = [
 
 /**
  * Every Format, in menu order. `headline`, `meta`, and `link` mark up the three parts, `gap` goes between them,
- * and `escape` applies to headline and Meta only (links are never escaped). A Format with `wrapOption` leaves
+ * and `escape` applies to headline and meta line only (links are never escaped). A Format with `wrapOption` leaves
  * wrapping the link to the user; the others show their `hint` instead. A Format with `html` is also copied as HTML:
- * `headline` and `meta` mark up already-escaped text and `join` assembles the parts, link last. With `preview`, the
+ * `headline` and `meta` mark up already-escaped text and `join` assembles the parts, link last. With `formatted`, the
  * Message box shows that HTML. With `limits`, the builder reports the sites the text is too long for.
  */
 export const FORMATS = [
@@ -69,7 +70,7 @@ export const FORMATS = [
   },
   { id: "social", name: "Social", hint: "For X, Bluesky, Threads, Facebook, LinkedIn, and Signal.", limits: LIMITS, ...PLAIN },
   {
-    id: "email", name: "Email & docs", hint: "For Telegram, Substack, Beehiiv, email, and documents.", preview: true, ...PLAIN,
+    id: "email", name: "Email & docs", hint: "For Telegram, Substack, Beehiiv, email, and documents.", formatted: true, ...PLAIN,
     html: {
       headline: (s) => `<strong>${s}</strong>`, meta: asWritten,
       join: (parts) => `<p>${parts.join("<br>")}</p>`,
@@ -89,7 +90,7 @@ export const FORMATS = [
 export const formatFor = (id) => FORMATS.find((f) => f.id === id) || FORMATS[0];
 
 /**
- * Headline, Meta (Outlet and date), and link in one Format; an empty part is left out with its markup and line.
+ * Headline, meta line (Outlet and date), and link in one Format; an empty part is left out with its markup and line.
  * Returns the plain `text`, plus `html` for the Formats that have it and, for Social, `tooLong`: the `name` and
  * `limit` of each site whose limit the text exceeds. The text is never trimmed.
  */

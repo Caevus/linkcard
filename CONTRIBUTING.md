@@ -47,7 +47,7 @@ Run the tests with:
 node --test
 ```
 
-The tests check that LinkCard parses saved snapshots of real articles correctly. To add a fixture, see `test/fixtures/README.md`.
+The tests check that LinkCard parses saved snapshots of real articles correctly. To add a fixture, see `test/fixtures/README.md`. They also check the finished Message in every Format.
 
 CI runs the syntax, sync, and test checks on every push.
 
