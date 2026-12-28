@@ -76,6 +76,10 @@ The Social Format warns you when the Message is too long for X, Bluesky, or Thre
 
 The Discord Format has a checkbox labeled **Wrap link in <> (stops Discord adding its own preview)**. It is on by default, so the link is wrapped in `<>` and Discord doesn't add its own preview underneath. To post the bare link instead, clear the checkbox. It applies to Discord only, so it is hidden in the other Formats.
 
+## Supported outlets
+
+See the [list of outlets with their own Card design](docs/OUTLETS.md). LinkCard also works with any other outlet, using a general design.
+
 ## Logos
 
 Logos belong to their owners. LinkCard uses them only to identify the source of an article. They are not covered by the [MIT license](LICENSE), and their use implies no affiliation with any publication or endorsement by it. A logo is removed on request: [open an issue](https://github.com/Caevus/linkcard/issues).
