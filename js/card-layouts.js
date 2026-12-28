@@ -6,7 +6,9 @@ import { outletMark } from "./outlet-mark.js";
 
 /** Printed: a small logo with a fine rule, set with its headline as one group in white space. */
 async function printed(ctx, article, theme, logo) {
-  const mark = await outletMark(ctx, article, theme, logo, { color: theme.text, maxWidth: 560, cap: [46, 34] });
+  const mark = await outletMark(ctx, article, theme, logo, {
+    color: theme.text, surface: theme.background, maxWidth: 560, cap: [46, 34],
+  });
   const top = 56, gap = 56;
   const header = mark.height + mark.drop + gap;
   const fit = fitHeadline(ctx, theme, article.headline, { maxHeight: HEADLINE_BOTTOM - top - header, fewerLines: true });
