@@ -1367,6 +1367,166 @@ outlets:
     logo: logos/national-geographic.png
     logo_size: large
 
+  Fortune:
+    domains: [fortune.com]
+    layout: open
+    align: center
+    headline_align: left
+    accent: "#cf1417"
+    font: news-serif
+    text: "#111111"
+    logo: logos/fortune.png
+    logo_size: large
+
+  MarketWatch:
+    domains: [marketwatch.com]
+    detail: line-below
+    accent: "#121212"
+
+  Barron's:
+    domains: [barrons.com]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    accent: "#000000"
+    font: news-serif
+    text: "#000000"
+    logo: logos/barrons.png
+
+  Fast Company:
+    domains: [fastcompany.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#000000"
+    text: "#000000"
+    logo: logos/fast-company.png
+
+  Inc.:
+    domains: [inc.com]
+    layout: open
+    accent: "#000000"
+    text: "#000000"
+    logo: logos/inc.png
+
+  Quartz:
+    domains: [qz.com]
+    detail: line-below
+    align: left
+    accent: "#000000"
+    font: geometric-sans
+    text: "#000000"
+    logo: logos/quartz.png
+
+  Engadget:
+    domains: [engadget.com]
+    layout: nameplate
+    detail: short-underline
+    accent: "#0e0811"
+    text: "#0e0811"
+    logo: logos/engadget.png
+
+  Gizmodo:
+    domains: [gizmodo.com]
+    layout: open
+    accent: "#348fff"
+    background: "#030314"
+    text: "#ffffff"
+    logo: logos/gizmodo.png
+
+  CNET:
+    domains: [cnet.com]
+    layout: bar
+    accent: "#121218"
+    font: neutral-sans
+    text: "#000000"
+    logo: logos/cnet.png
+
+  ZDNET:
+    domains: [zdnet.com, zdnet.co.uk]
+    layout: bar
+    accent: "#d0ff4b"
+    font: neutral-sans
+    text: "#000000"
+    logo: logos/zdnet.png
+
+  MIT Technology Review:
+    domains: [technologyreview.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#89f0e1"
+    font: neutral-sans
+    background: "#070d1b"
+    text: "#ffffff"
+    logo: logos/mit-technology-review.png
+    logo_size: large
+
+  The Information:
+    domains: [theinformation.com]
+    layout: open
+    accent: "#f32a52"
+    font: news-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/the-information.png
+    logo_size: large
+
+  The Register:
+    domains: [theregister.com, theregister.co.uk]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#ff0000"
+    font: neutral-sans
+    text: "#333333"
+    logo: logos/the-register.png
+
+  Tom's Hardware:
+    domains: [tomshardware.com, tomshardware.co.uk]
+    layout: nameplate
+    detail: full-rule
+    accent: "#d8383b"
+    font: neutral-sans
+    text: "#333333"
+    logo: logos/toms-hardware.png
+
+  PCMag:
+    domains: [pcmag.com]
+    layout: open
+    accent: "#eb002e"
+    text: "#292929"
+    logo: logos/pcmag.png
+    logo_size: large
+
+  Scientific American:
+    domains: [scientificamerican.com]
+    detail: line-beside
+    accent: "#211d1d"
+    font: news-serif
+    text: "#211d1d"
+    logo: logos/scientific-american.png
+    logo_size: large
+
+  New Scientist:
+    domains: [newscientist.com, newscientist.co.uk]
+    layout: nameplate
+    detail: short-underline
+    align: center
+    accent: "#fbc437"
+    font: news-serif
+    weight: regular
+    background: "#131214"
+    text: "#ffffff"
+    logo: logos/new-scientist.png
+
+  Live Science:
+    domains: [livescience.com]
+    layout: bar
+    headline_align: center
+    accent: "#023953"
+    font: neutral-sans
+    text: "#1b1b1b"
+    logo: logos/live-science.png
+
   # Magazines, opinion, and partisan
 
   The Daily Beast:
