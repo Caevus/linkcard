@@ -1133,7 +1133,6 @@ outlets:
     background: "#222526"
     text: "#ffffff"
     logo: logos/the-sun.png
-    logo_size: large
 
   The Standard:
     domains: [standard.co.uk]
@@ -1252,6 +1251,7 @@ outlets:
     font: news-serif
     text: "#2d2d2d"
     logo: logos/haaretz.png
+    logo_size: large
 
   The Times of Israel:
     domains: [timesofisrael.com]
