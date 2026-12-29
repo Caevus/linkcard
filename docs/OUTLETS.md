@@ -1,6 +1,6 @@
 # Outlets with their own Card design
 
-LinkCard has a Card design for each of these 187 outlets, based on the outlet's own colors and logo.
+LinkCard has a Card design for each of these 205 outlets, based on the outlet's own colors and logo.
 
 **Is your outlet missing?** LinkCard still works with it. The Card uses a general design with the outlet's name, and the site's icon when there is one. To ask for a design, [open an issue](https://github.com/Caevus/linkcard/issues).
 
@@ -13,6 +13,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | ABC News (Australia) | abc.net.au |
 | ABC4 | abc4.com |
 | ABC7 New York | abc7ny.com, 7online.com |
+| Ad Age | adage.com |
 | Al Jazeera | aljazeera.com, aljazeera.net |
 | The American Conservative | theamericanconservative.com, amconmag.com |
 | AP News | apnews.com |
@@ -27,6 +28,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Barron's | barrons.com |
 | BBC News | bbc.com, bbc.co.uk |
 | Bloomberg | bloomberg.com, bloomberg.co.jp |
+| The BMJ | bmj.com |
 | The Boston Globe | bostonglobe.com |
 | Breitbart | breitbart.com |
 | The Bulwark | thebulwark.com |
@@ -35,14 +37,17 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Canada's National Observer | nationalobserver.com |
 | CBC News | cbc.ca |
 | CBS News | cbsnews.com |
+| Cell | cell.com |
 | Chicago Sun-Times | suntimes.com, chicagosuntimes.com |
 | Chicago Tribune | chicagotribune.com |
 | The Christian Science Monitor | csmonitor.com, christiansciencemonitor.com |
+| The Chronicle of Higher Education | chronicle.com |
 | CityNews | citynews.ca, 680news.com, news1130.com, 660news.com |
 | CNBC | cnbc.com |
 | CNET | cnet.com |
 | CNN | cnn.com |
 | The Colorado Sun | coloradosun.com |
+| Columbia Journalism Review | cjr.org |
 | CTV News | ctvnews.ca |
 | The Daily Beast | thedailybeast.com, dailybeast.com |
 | The Daily Caller | dailycaller.com |
@@ -51,6 +56,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Daily Mirror | mirror.co.uk |
 | The Daily Wire | dailywire.com |
 | The Dallas Morning News | dallasnews.com, dallasmorningnews.com |
+| Defense News | defensenews.com |
 | The Denver Post | denverpost.com |
 | Der Spiegel | spiegel.de |
 | Deseret News | deseret.com, deseretnews.com |
@@ -59,6 +65,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | DW | dw.com, dw.de |
 | The Economist | economist.com |
 | Edmonton Journal | edmontonjournal.com |
+| Education Week | edweek.org |
 | El País | elpais.com, elpais.es |
 | Engadget | engadget.com |
 | ESPN | espn.com, espn.go.com, espn.co.uk, espn.in, espn.com.au |
@@ -80,17 +87,21 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Guardian | theguardian.com, guardian.co.uk |
 | Haaretz | haaretz.com |
 | Harper's Magazine | harpers.org |
+| Harvard Business Review | hbr.org |
 | The Hill | thehill.com |
 | The Hill Times | hilltimes.com |
 | The Hindu | thehindu.com |
 | Houston Chronicle | houstonchronicle.com |
 | HuffPost | huffpost.com, huffingtonpost.com, huffingtonpost.co.uk |
+| IEEE Spectrum | spectrum.ieee.org |
 | Inc. | inc.com |
 | The Independent | independent.co.uk, the-independent.com |
 | The Information | theinformation.com |
+| Inside Higher Ed | insidehighered.com |
 | The Intercept | theintercept.com |
 | The Irish Times | irishtimes.com |
 | Jacobin | jacobin.com, jacobinmag.com |
+| JAMA | jamanetwork.com |
 | The Japan Times | japantimes.co.jp |
 | KSL | ksl.com, ksltv.com, kslnewsradio.com |
 | KTLA | ktla.com |
@@ -98,6 +109,8 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | KUTV | kutv.com |
 | The Kyiv Independent | kyivindependent.com |
 | La Presse | lapresse.ca |
+| The Lancet | thelancet.com |
+| Lawfare | lawfaremedia.org, lawfareblog.com |
 | Le Devoir | ledevoir.com, ledevoir.ca |
 | Le Monde | lemonde.fr |
 | Liberal Currents | liberalcurrents.com |
@@ -140,6 +153,8 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | PBS News | pbs.org |
 | PCMag | pcmag.com |
 | The Philadelphia Inquirer | inquirer.com, philly.com |
+| PLOS | plos.org |
+| PNAS | pnas.org |
 | Politico | politico.com, politico.eu |
 | ProPublica | propublica.org |
 | The Province | theprovince.com |
@@ -155,7 +170,9 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | San Antonio Express-News | expressnews.com |
 | The San Diego Union-Tribune | sandiegouniontribune.com, utsandiego.com, signonsandiego.com |
 | San Francisco Chronicle | sfchronicle.com |
+| Science | science.org |
 | Scientific American | scientificamerican.com |
+| SCOTUSblog | scotusblog.com |
 | The Seattle Times | seattletimes.com |
 | Semafor | semafor.com |
 | SFGATE | sfgate.com |
@@ -165,6 +182,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | South Florida Sun Sentinel | sun-sentinel.com, sunsentinel.com |
 | The Standard | standard.co.uk |
 | Standard-Examiner | standard.net |
+| STAT | statnews.com |
 | The Straits Times | straitstimes.com |
 | The Sun | thesun.co.uk |
 | The Sydney Morning Herald | smh.com.au |

@@ -1345,6 +1345,170 @@ outlets:
     text: "#000000"
     logo: logos/the-new-england-journal-of-medicine.png
 
+  Science:
+    domains: [science.org]
+    layout: nameplate
+    detail: full-rule
+    accent: "#000000"
+    font: news-serif
+    text: "#000000"
+    logo: logos/science.png
+
+  Cell:
+    domains: [cell.com]
+    layout: nameplate
+    accent: "#007dbc"
+    font: neutral-sans
+    logo: logos/cell.png
+
+  The Lancet:
+    domains: [thelancet.com]
+    align: center
+    headline_align: left
+    accent: "#1e191a"
+    font: reading-serif
+    weight: regular
+    text: "#1e191a"
+    logo: logos/the-lancet.png
+
+  The BMJ:
+    domains: [bmj.com]
+    layout: bar
+    accent: "#0171b9"
+    font: neutral-sans
+
+  JAMA:
+    domains: [jamanetwork.com]
+    layout: bar
+    accent: "#000000"
+    font: american-sans
+
+  PNAS:
+    domains: [pnas.org]
+    layout: open
+    accent: "#0076ca"
+    font: neutral-sans
+    text: "#1e191a"
+    logo: logos/pnas.png
+    logo_size: large
+
+  PLOS:
+    domains: [plos.org]
+    layout: nameplate
+    detail: none
+    align: center
+    headline_align: left
+    accent: "#18335a"
+    font: neutral-sans
+    text: "#18335a"
+    logo: logos/plos.png
+    logo_size: large
+
+  Harvard Business Review:
+    domains: [hbr.org]
+    layout: open
+    detail: none
+    align: center
+    headline_align: left
+    font: display-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/harvard-business-review.png
+    logo_size: large
+
+  IEEE Spectrum:
+    domains: [spectrum.ieee.org]
+    layout: open
+    accent: "#ff4b00"
+    font: news-serif
+    background: "#ecece9"
+    text: "#0d0d0d"
+    logo: logos/ieee-spectrum.png
+    logo_size: large
+
+  The Chronicle of Higher Education:
+    domains: [chronicle.com]
+    layout: nameplate
+    detail: center-underline
+    align: center
+    headline_align: left
+    accent: "#0a073e"
+    font: reading-serif
+    logo: logos/the-chronicle-of-higher-education.png
+
+  Inside Higher Ed:
+    domains: [insidehighered.com]
+    layout: bar
+    accent: "#333333"
+    font: neutral-sans
+    text: "#333333"
+    logo: logos/inside-higher-ed.png
+
+  Education Week:
+    domains: [edweek.org]
+    layout: open
+    align: center
+    headline_align: left
+    accent: "#0626a9"
+    font: news-serif
+    text: "#1f1f1f"
+    logo: logos/education-week.png
+    logo_size: large
+
+  STAT:
+    domains: [statnews.com]
+    layout: nameplate
+    accent: "#008299"
+    font: geometric-sans
+    weight: regular
+    text: "#001214"
+    logo: logos/stat.png
+
+  Ad Age:
+    domains: [adage.com]
+    layout: frame
+    accent: "#000000"
+    font: neutral-sans
+    weight: black
+    logo: logos/ad-age.png
+
+  Defense News:
+    domains: [defensenews.com]
+    layout: bar
+    accent: "#000000"
+    font: american-sans
+    text: "#000000"
+    logo: logos/defense-news.png
+
+  Lawfare:
+    domains: [lawfaremedia.org, lawfareblog.com]
+    headline_align: left
+    font: news-serif
+
+  SCOTUSblog:
+    domains: [scotusblog.com]
+    layout: frame
+    detail: logo-inside
+    align: center
+    headline_align: left
+    accent: "#182862"
+    font: news-serif
+    weight: regular
+    text: "#25232e"
+    logo: logos/scotusblog.png
+
+  Columbia Journalism Review:
+    domains: [cjr.org]
+    layout: nameplate
+    detail: none
+    align: center
+    headline_align: left
+    accent: "#ef4d27"
+    font: news-serif
+    weight: regular
+    text: "#222222"
+    logo: logos/columbia-journalism-review.png
+
   # Business, tech, and science
 
   404 Media:
