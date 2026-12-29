@@ -1374,6 +1374,7 @@ outlets:
     headline_align: left
     accent: "#cf1417"
     font: news-serif
+    background: "#ededed"
     text: "#111111"
     logo: logos/fortune.png
     logo_size: large
@@ -1509,12 +1510,12 @@ outlets:
 
   Scientific American:
     domains: [scientificamerican.com]
-    layout: bar
-    accent: "#ffffff"
+    layout: nameplate
+    detail: full-rule
+    accent: "#007fad"
     background: "#ebebeb"
     text: "#1a1a1a"
     logo: logos/scientific-american.png
-    logo_size: large
 
   New Scientist:
     domains: [newscientist.com, newscientist.co.uk]
