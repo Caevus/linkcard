@@ -1,6 +1,6 @@
 # Outlets with their own Card design
 
-LinkCard has a Card design for each of these 72 outlets, based on the outlet's own colors and logo.
+LinkCard has a Card design for each of these 94 outlets, based on the outlet's own colors and logo.
 
 **Is your outlet missing?** LinkCard still works with it. The Card uses a general design with the outlet's name, and the site's icon when there is one. To ask for a design, [open an issue](https://github.com/Caevus/linkcard/issues).
 
@@ -22,17 +22,23 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Bloomberg | bloomberg.com, bloomberg.co.jp |
 | The Boston Globe | bostonglobe.com |
 | Business Insider | businessinsider.com, insider.com, thisisinsider.com |
+| Calgary Herald | calgaryherald.com |
+| Canada's National Observer | nationalobserver.com |
 | CBC News | cbc.ca |
 | CBS News | cbsnews.com |
+| CityNews | citynews.ca, 680news.com, news1130.com, 660news.com |
 | CNBC | cnbc.com |
 | CNN | cnn.com |
+| CTV News | ctvnews.ca |
 | The Daily Beast | thedailybeast.com, dailybeast.com |
 | Daily Herald | heraldextra.com |
 | Deseret News | deseret.com, deseretnews.com |
 | DW | dw.com, dw.de |
 | The Economist | economist.com |
+| Edmonton Journal | edmontonjournal.com |
 | El País | elpais.com, elpais.es |
 | ESPN | espn.com, espn.go.com, espn.co.uk, espn.in, espn.com.au |
+| Financial Post | financialpost.com |
 | Financial Times | ft.com |
 | Forbes | forbes.com |
 | Foreign Affairs | foreignaffairs.com |
@@ -40,8 +46,11 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | FOX 13 | fox13now.com |
 | Fox News | foxnews.com |
 | France 24 | france24.com |
+| Global News | globalnews.ca |
+| The Globe and Mail | theglobeandmail.com, globeandmail.com, theglobeandmail.ca |
 | The Guardian | theguardian.com, guardian.co.uk |
 | The Hill | thehill.com |
+| The Hill Times | hilltimes.com |
 | HuffPost | huffpost.com, huffingtonpost.com, huffingtonpost.co.uk |
 | The Independent | independent.co.uk, the-independent.com |
 | KSL | ksl.com, ksltv.com, kslnewsradio.com |
@@ -49,8 +58,12 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | KUER | kuer.org |
 | KUTV | kutv.com |
 | La Presse | lapresse.ca |
+| Le Devoir | ledevoir.com, ledevoir.ca |
 | Los Angeles Times | latimes.com |
+| Maclean's | macleans.ca |
+| Montreal Gazette | montrealgazette.com |
 | MS NOW | msnbc.com, ms.now |
+| The Narwhal | thenarwhal.ca |
 | National Geographic | nationalgeographic.com, natgeo.com, nationalgeographic.co.uk, nationalgeographic.fr, nationalgeographic.de, nationalgeographic.es, nationalgeographic.com.es |
 | National Post | nationalpost.com |
 | Nature | nature.com |
@@ -61,9 +74,12 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The New Yorker | newyorker.com |
 | Newsweek | newsweek.com |
 | NPR | npr.org |
+| Ottawa Citizen | ottawacitizen.com |
 | PBS News | pbs.org |
 | Politico | politico.com, politico.eu |
 | ProPublica | propublica.org |
+| The Province | theprovince.com |
+| Radio-Canada | radio-canada.ca |
 | Reuters | reuters.com, reuters.co.uk |
 | The Salt Lake Tribune | sltrib.com |
 | Semafor | semafor.com |
@@ -73,12 +89,18 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Telegraph | telegraph.co.uk |
 | TIME | time.com |
 | The Times of India | timesofindia.indiatimes.com, timesofindia.com |
+| Toronto Star | thestar.com, thestar.ca |
+| Toronto Sun | torontosun.com |
+| The Tyee | thetyee.ca |
 | USA Today | usatoday.com |
 | Utah News Dispatch | utahnewsdispatch.com |
+| Vancouver Sun | vancouversun.com |
 | The Verge | theverge.com |
 | Vox | vox.com |
 | The Wall Street Journal | wsj.com |
+| The Walrus | thewalrus.ca |
 | The Washington Post | washingtonpost.com |
+| Winnipeg Free Press | winnipegfreepress.com, winnipegfreepress.ca |
 | Wired | wired.com, wired.co.uk |
 
 Logos belong to their owners, and a listing here doesn't imply any affiliation or endorsement. See the [logo notice](../logos/README.md).

@@ -559,6 +559,198 @@ outlets:
     logo: logos/la-presse.png
     logo_size: large
 
+  CTV News:
+    domains: [ctvnews.ca]
+    layout: nameplate
+    detail: full-rule
+    accent: "#003662"
+    font: geometric-sans
+    text: "#26292b"
+    logo: logos/ctv-news.png
+
+  Global News:
+    domains: [globalnews.ca]
+    layout: open
+    accent: "#d02001"
+    font: neutral-sans
+    text: "#231f20"
+    logo: logos/global-news.png
+    logo_size: large
+
+  The Globe and Mail:
+    domains: [theglobeandmail.com, globeandmail.com, theglobeandmail.ca]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    accent: "#595959"
+    font: reading-serif
+    text: "#191919"
+    logo: logos/the-globe-and-mail.png
+    logo_size: large
+
+  Toronto Star:
+    domains: [thestar.com, thestar.ca]
+    detail: line-beside
+    accent: "#006ed2"
+    font: news-serif
+    text: "#000000"
+    logo: logos/toronto-star.png
+    logo_size: large
+
+  Toronto Sun:
+    domains: [torontosun.com]
+    layout: frame
+    detail: logo-inside
+    align: center
+    accent: "#000000"
+    weight: black
+    text: "#000000"
+    logo: logos/toronto-sun.png
+
+  Financial Post:
+    domains: [financialpost.com]
+    layout: bar
+    accent: "#2e4ebf"
+    font: news-serif
+    logo: logos/financial-post.png
+
+  Maclean's:
+    domains: [macleans.ca]
+    layout: frame
+    accent: "#000000"
+    weight: black
+    text: "#000000"
+    logo: logos/macleans.png
+
+  The Walrus:
+    domains: [thewalrus.ca]
+    font: reading-serif
+
+  Le Devoir:
+    domains: [ledevoir.com, ledevoir.ca]
+    detail: line-below
+    accent: "#7b9ba9"
+    font: reading-serif
+    weight: regular
+    text: "#212529"
+    logo: logos/le-devoir.png
+
+  Radio-Canada:
+    domains: [radio-canada.ca]
+    layout: open
+    accent: "#dd0000"
+    font: neutral-sans
+    text: "#141414"
+    logo: logos/radio-canada.png
+    logo_size: large
+
+  Montreal Gazette:
+    domains: [montrealgazette.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#000000"
+    font: news-serif
+    text: "#000000"
+    logo: logos/montreal-gazette.png
+
+  Ottawa Citizen:
+    domains: [ottawacitizen.com]
+    layout: open
+    accent: "#73ab8f"
+    font: news-serif
+    logo: logos/ottawa-citizen.png
+    logo_size: large
+
+  Vancouver Sun:
+    domains: [vancouversun.com]
+    layout: nameplate
+    detail: double-rule
+    accent: "#2b644f"
+    font: news-serif
+    logo: logos/vancouver-sun.png
+
+  The Province:
+    domains: [theprovince.com]
+    layout: bar
+    accent: "#0a6eae"
+    weight: black
+    logo: logos/the-province.png
+
+  Calgary Herald:
+    domains: [calgaryherald.com]
+    layout: frame
+    accent: "#3a63a8"
+    font: news-serif
+    logo: logos/calgary-herald.png
+
+  Edmonton Journal:
+    domains: [edmontonjournal.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#df5315"
+    font: news-serif
+    logo: logos/edmonton-journal.png
+    logo_size: large
+
+  Winnipeg Free Press:
+    domains: [winnipegfreepress.com, winnipegfreepress.ca]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#007db8"
+    font: neutral-sans
+    text: "#002a5d"
+    logo: logos/winnipeg-free-press.png
+
+  The Tyee:
+    domains: [thetyee.ca]
+    layout: bar
+    align: center
+    accent: "#ffd000"
+    font: reading-serif
+    text: "#393939"
+    logo: logos/the-tyee.png
+
+  The Narwhal:
+    domains: [thenarwhal.ca]
+    layout: open
+    detail: none
+    align: center
+    accent: "#b30f00"
+    font: news-serif
+    weight: black
+    text: "#3e3c39"
+    logo: logos/the-narwhal.png
+    logo_size: large
+
+  Canada's National Observer:
+    domains: [nationalobserver.com]
+    layout: open
+    accent: "#ff3a1e"
+    font: neutral-sans
+    text: "#222222"
+    logo: logos/canadas-national-observer.png
+    logo_size: large
+
+  CityNews:
+    domains: [citynews.ca, 680news.com, news1130.com, 660news.com]
+    layout: bar
+    accent: "#0c0c0c"
+    font: neutral-sans
+    text: "#212529"
+    logo: logos/citynews.png
+
+  The Hill Times:
+    domains: [hilltimes.com]
+    layout: nameplate
+    align: center
+    accent: "#bc271a"
+    font: reading-serif
+    weight: black
+    text: "#000000"
+    logo: logos/the-hill-times.png
+
   # International
 
   ABC News (Australia):

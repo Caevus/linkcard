@@ -16,35 +16,47 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `bbc-news.png` | <https://commons.wikimedia.org/wiki/File:BBC_Logo_2021.svg> | public domain | no |
 | `bloomberg.png` | not recorded | no free license found | not recorded |
 | `business-insider.png` | <https://commons.wikimedia.org/wiki/File:Business_Insider_2023_logo.svg> | public domain | no |
+| `calgary-herald.png` | <https://commons.wikimedia.org/wiki/File:Calgary-Herald-Logo.svg> | public domain | yes |
+| `canadas-national-observer.png` | <https://commons.wikimedia.org/wiki/File:Canada%27s_National_Observer_logo.svg> | public domain | no |
 | `cbc-news.png` | <https://commons.wikimedia.org/wiki/File:CBC_News_2020.svg> | public domain | no |
 | `cbs-news.png` | <https://commons.wikimedia.org/wiki/File:CBS_News_logo_(2020).svg> | public domain | no |
+| `citynews.png` | <https://toronto.citynews.ca/wp-content/themes/citynews-2023/src/images/CityNews_Everywhere_White.svg> | no free license found | already white |
 | `cnbc.png` | not recorded | no free license found | not recorded |
 | `cnn.png` | <https://commons.wikimedia.org/wiki/File:CNN_(White).svg> | public domain | no |
+| `ctv-news.png` | <https://commons.wikimedia.org/wiki/File:CTV_News_2019.svg> | public domain | no |
 | `dailyherald.png` | not recorded | no free license found | not recorded |
 | `deseret-news.png` | <https://www.deseret.com/pf/resources/deseretnews/assets/images/pb/primaryLogo.svg?d=415> (drawn as PNG) | no free license found | no |
+| `edmonton-journal.png` | <https://commons.wikimedia.org/wiki/File:Edmonton_Journal_(2020-01-15).svg> | public domain | no |
 | `el-pais.png` | <https://commons.wikimedia.org/wiki/File:El_Pa%C3%ADs_logo.svg> | public domain | no |
 | `espn.png` | <https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg> | public domain | yes |
+| `financial-post.png` | <https://commons.wikimedia.org/wiki/File:Financial_Post.png> | public domain | no |
 | `financial-times.png` | <https://commons.wikimedia.org/wiki/File:Financial_Times_masthead.svg> | public domain | no |
 | `foreign-affairs.png` | <https://www.foreignaffairs.com/> (inline SVG) | no free license found | yes |
 | `foreign-policy.png` | <https://foreignpolicy.com/> (inline SVG) | no free license found | yes |
 | `fox-news.png` | <https://commons.wikimedia.org/wiki/File:Fox_News_Media_Logo.svg> (lettering cut out) | public domain | yes |
 | `fox13ut.png` | <https://ewscripps-brightspot.s3.amazonaws.com/24/a4/8e8db4e3481aa736296f1eda4ee7/main-logo.png> | no free license found | no |
 | `france-24.png` | <https://commons.wikimedia.org/wiki/File:France_24_logo_(2013).svg> | public domain | no |
+| `global-news.png` | <https://commons.wikimedia.org/wiki/File:Global_News_(2022).svg> | public domain | no |
 | `ksl.png` | <https://static.ksl.com/beta/node_modules/ksl-responsive-header/dist/51d664bc63e53f2a4398cf2601a38704.svg> (drawn as PNG) | no free license found | no |
 | `ktla.png` | <https://ktla.com/wp-content/uploads/sites/4/2023/01/KTLA-LOGO_LAS-VERY-OWN-logo.png> | no free license found | no |
 | `kuer.jpg` | <https://npr-brightspot.s3.amazonaws.com/37/23/9da7bb7240dda1a000ed249871cc/kuer-26-logo-horizontal-color-1375-350.jpg> | no free license found | no |
 | `kutv.png` | not recorded | no free license found | not recorded |
 | `la-presse.png` | <https://commons.wikimedia.org/wiki/File:2012_logo_for_La_Presse_newspaper.svg> | public domain | no |
+| `le-devoir.png` | <https://media2.ledevoir.com/images/archip/visuals/logo-desktop.svg> | no free license found | no |
 | `los-angeles-times.png` | <https://commons.wikimedia.org/wiki/File:Los_Angeles_Times_logo.svg> | public domain | no |
+| `macleans.png` | <https://commons.wikimedia.org/wiki/File:Maclean%27s_logo.svg> | public domain | yes |
+| `montreal-gazette.png` | <https://commons.wikimedia.org/wiki/File:Montreal_gazette_logo.svg> | public domain | no |
 | `national-geographic.png` | <https://commons.wikimedia.org/wiki/File:Natgeologo.svg> | public domain | no |
 | `national-post.png` | <https://en.wikipedia.org/wiki/File:NatPost_Logo.svg> | no free license found | no |
 | `nature.png` | <https://commons.wikimedia.org/wiki/File:Nature_journal_logo.svg> | public domain | no |
 | `new-york-post.png` | <https://commons.wikimedia.org/wiki/File:New_York_Post_logo.png> | public domain | no |
 | `newsweek.png` | <https://commons.wikimedia.org/wiki/File:Newsweek_Logo.svg> | public domain | no |
 | `npr.png` | <https://commons.wikimedia.org/wiki/File:NPR_new_logo.svg> | public domain | no |
+| `ottawa-citizen.png` | <https://commons.wikimedia.org/wiki/File:Ottawa_Citizen_(2020-01-15).svg> | public domain | no |
 | `pbs.png` | not recorded | no free license found | not recorded |
 | `politico.png` | <https://commons.wikimedia.org/wiki/File:Politico-logo_2024_red.svg> | public domain | no |
 | `propublica.png` | <https://www.propublica.org/> (inline SVG) | no free license found | no |
+| `radio-canada.png` | <https://ici.radio-canada.ca/> (inline SVG, gem in the site's red) | no free license found | no |
 | `reuters.png` | <https://commons.wikimedia.org/wiki/File:Reuters_logo_2024.svg> | public domain | no |
 | `semafor.png` | <https://commons.wikimedia.org/wiki/File:Semafor_text_logo.svg> | public domain | no |
 | `slate.png` | <https://commons.wikimedia.org/wiki/File:Slate_new_logo.svg> | public domain | no |
@@ -54,18 +66,27 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-boston-globe.png` | <https://commons.wikimedia.org/wiki/File:The_Boston_Globe.svg> | public domain | no |
 | `the-daily-beast.png` | <https://commons.wikimedia.org/wiki/File:The_Daily_Beast_(logo).svg> | public domain | yes |
 | `the-economist.png` | <https://commons.wikimedia.org/wiki/File:The_Economist_Logo.svg> | public domain | no |
+| `the-globe-and-mail.png` | <https://www.theglobeandmail.com/> (inline SVG) | no free license found | no |
+| `the-hill-times.png` | <https://www.hilltimes.com/wp-content/uploads/2022/06/Ht-Logo-gigapixel-1024x181.png.webp> | no free license found | no |
 | `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
 | `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
+| `the-narwhal.png` | <https://thenarwhal.ca/wp-content/themes/thenarwhal/assets/img/narwhal-logo-light.svg> (turned black, as the site's homepage shows it) | no free license found | no |
 | `the-new-england-journal-of-medicine.png` | <https://commons.wikimedia.org/wiki/File:The_New_England_Journal_of_Medicine_logo.svg> | public domain | no |
 | `the-new-york-times.png` | <https://commons.wikimedia.org/wiki/File:The_New_York_Times_logo.png> | public domain | no |
 | `the-new-yorker.png` | <https://commons.wikimedia.org/wiki/File:The_New_Yorker_Logo.svg> | public domain | no |
+| `the-province.png` | <https://commons.wikimedia.org/wiki/File:The_Province_(2019-10-31).svg> | public domain | no |
 | `the-salt-lake-tribune.png` | <https://commons.wikimedia.org/wiki/File:The-Salt-Lake-Tribune-Logo.svg> | public domain | no |
 | `the-telegraph.png` | <https://commons.wikimedia.org/wiki/File:The_Telegraph.svg> | public domain | no |
 | `the-times-of-india.png` | <https://commons.wikimedia.org/wiki/File:The_times_of_india.svg> | public domain | no |
+| `the-tyee.png` | <https://thetyee.ca/design-article.thetyee.ca/ui/img/thetyee.svg> | no free license found | no |
 | `the-verge.png` | <https://commons.wikimedia.org/wiki/File:The_Verge_wordmark_2022.svg> | public domain | no |
 | `the-wall-street-journal.png` | <https://commons.wikimedia.org/wiki/File:WSJ_Logo.svg> | public domain | no |
 | `the-washington-post.png` | <https://commons.wikimedia.org/wiki/File:The_Washington_Post_logo.svg> | public domain | no |
+| `toronto-star.png` | <https://commons.wikimedia.org/wiki/File:Toronto-Star-Logo.svg> | public domain | no |
+| `toronto-sun.png` | <https://commons.wikimedia.org/wiki/File:Toronto_Sun_Logo.svg> | public domain | no |
 | `usa-today.png` | <https://commons.wikimedia.org/wiki/File:USA_Today_(2020-01-29).svg> | public domain | no |
 | `utah-news-dispatch.png` | <https://utahnewsdispatch.com/wp-content/uploads/2023/12/UT-News-Dispatch-logo.png> | no free license found | no |
+| `vancouver-sun.png` | <https://commons.wikimedia.org/wiki/File:Vancouver_Sun_Logo.svg> | public domain | no |
 | `vox.png` | <https://www.vox.com/> (inline SVG) | no free license found | no |
+| `winnipeg-free-press.png` | <https://commons.wikimedia.org/wiki/File:The_Free_Press,_Winnipeg_(2025-07-30).svg> | public domain | no |
 | `wired.png` | <https://commons.wikimedia.org/wiki/File:Wired_logo.svg> | public domain | no |
