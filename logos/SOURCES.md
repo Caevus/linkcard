@@ -58,7 +58,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `le-devoir.png` | <https://media2.ledevoir.com/images/archip/visuals/logo-desktop.svg> | no free license found | no |
 | `le-monde.png` | <https://commons.wikimedia.org/wiki/File:Le_Monde.svg> | public domain | yes |
 | `liberal-currents.png` | <https://storage.ghost.io/c/b6/39/b6398cfc-5fe8-43f9-bf18-c8ef836a8846/content/images/2026/06/logo@2x-1.png>, the header logo of liberalcurrents.com | no free license found | no |
-| `liberalism-org.png` | <https://liberalism.org/logos/liberalism-wordmark.svg> (drawn as PNG) | no free license found | no |
+| `liberalism-org.png` | <https://liberalism.org/logos/liberalism-wordmark-light.svg> (drawn as PNG) | no free license found | no (supplied in cream, for a dark page) |
 | `los-angeles-times.png` | <https://commons.wikimedia.org/wiki/File:Los_Angeles_Times_logo.svg> | public domain | no |
 | `macleans.png` | <https://commons.wikimedia.org/wiki/File:Maclean%27s_logo.svg> | public domain | yes |
 | `miami-herald.png` | <https://commons.wikimedia.org/wiki/File:Miami_Herald_logo.svg> | public domain | no |
@@ -66,7 +66,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `mother-jones.png` | <https://commons.wikimedia.org/wiki/File:Mother_Jones_Logo_2019.svg> | public domain | no |
 | `national-geographic.png` | <https://commons.wikimedia.org/wiki/File:Natgeologo.svg> | public domain | no |
 | `national-post.png` | <https://en.wikipedia.org/wiki/File:NatPost_Logo.svg> | no free license found | no |
-| `national-review.png` | <https://commons.wikimedia.org/wiki/File:National_Review_logo.svg> | public domain | no |
+| `national-review.png` | <https://commons.wikimedia.org/wiki/File:National_Review_logo.svg> (recolored from black to the blue #0165b2 the site's header shows) | public domain | no |
 | `nature.png` | <https://commons.wikimedia.org/wiki/File:Nature_journal_logo.svg> | public domain | no |
 | `new-york-daily-news.png` | <https://www.nydailynews.com/wp-content/uploads/2023/08/New_York_Daily_News_nydredblack-1.svg> (drawn as PNG) | no free license found | no |
 | `new-york-magazine.png` | <https://commons.wikimedia.org/wiki/File:New_York_Magazine_Logo.svg> | public domain | no |
@@ -108,10 +108,10 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-colorado-sun.png` | <https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2024/11/cropped-black-text-transparent-bg.png> | no free license found | no |
 | `the-daily-beast.png` | <https://commons.wikimedia.org/wiki/File:The_Daily_Beast_(logo).svg> | public domain | yes |
 | `the-daily-caller.png` | <https://dailycaller.com/files/images/logo-white.png> | no free license found | no (supplied in white) |
-| `the-daily-wire.png` | <https://www.dailywire.com/> (inline SVG) | no free license found | no |
+| `the-daily-wire.png` | <https://www.dailywire.com/> (inline SVG) | no free license found | yes |
 | `the-dallas-morning-news.png` | <https://commons.wikimedia.org/wiki/File:The_Dallas_Morning_News_Logo.svg> | public domain | no |
 | `the-denver-post.png` | <https://commons.wikimedia.org/wiki/File:The_Denver_Post_logo.svg> | public domain | no |
-| `the-dispatch.png` | <https://thedispatch.com/> (inline SVG) | no free license found | no |
+| `the-dispatch.png` | <https://thedispatch.com/> (inline SVG) | no free license found | yes |
 | `the-economist.png` | <https://commons.wikimedia.org/wiki/File:The_Economist_Logo.svg> | public domain | no |
 | `the-free-press.png` | <https://substack.com/img/thefp/thefp-wordmark.svg>, the header logo of thefp.com (drawn as PNG) | no free license found | no |
 | `the-globe-and-mail.png` | <https://www.theglobeandmail.com/> (inline SVG) | no free license found | no |
@@ -119,7 +119,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
 | `the-hindu.png` | <https://www.thehindu.com/theme/images/th-online/thehindu-logo.svg> (drawn as PNG) | no free license found | no |
 | `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
-| `the-intercept.png` | <https://commons.wikimedia.org/wiki/File:The_Intercept_logo.svg> | public domain | no |
+| `the-intercept.png` | <https://commons.wikimedia.org/wiki/File:The_Intercept_logo.svg> (wordmark turned white on a solid #111111 box, as the site's article header sets it) | public domain | yes |
 | `the-irish-times.png` | <https://commons.wikimedia.org/wiki/File:The_Irish_Times_logo.svg> | public domain | yes |
 | `the-japan-times.png` | <https://commons.wikimedia.org/wiki/File:The-japan-times-logo.svg> | public domain | no |
 | `the-kyiv-independent.png` | <https://kyivindependent.com/assets/images/logo.svg> (drawn as PNG) | no free license found | no |
@@ -154,7 +154,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-wall-street-journal.png` | <https://commons.wikimedia.org/wiki/File:WSJ_Logo.svg> | public domain | no |
 | `the-walrus.png` | <https://s3.amazonaws.com/walrus-assets/img/Walrus_Logos_03_Wordmark.png> | no free license found | no (supplied in white) |
 | `the-washington-post.png` | <https://commons.wikimedia.org/wiki/File:The_Washington_Post_logo.svg> | public domain | no |
-| `the-washington-times.png` | <https://commons.wikimedia.org/wiki/File:The_Washington_Times_(2019-10-31).svg> | public domain | no |
+| `the-washington-times.png` | <https://www.washingtontimes.com/static/img/twt-logo.svg> (drawn as PNG) | no free license found | no |
 | `toronto-star.png` | <https://commons.wikimedia.org/wiki/File:Toronto-Star-Logo.svg> | public domain | no |
 | `toronto-sun.png` | <https://torontosun.com/wp-content/uploads/sites/2/2026/12/torontosun.svg> (drawn as PNG) | no free license found | no |
 | `united24-media.png` | <https://united24media.com/static/build/img/logo-media.B5xkr_Uj.svg> (drawn as PNG) | no free license found | no (supplied in white) |

@@ -1401,20 +1401,23 @@ outlets:
   National Review:
     domains: [nationalreview.com]
     detail: line-beside
-    accent: "#000000"
+    headline_align: left
+    accent: "#8ea9b8"
     font: news-serif
-    text: "#000000"
+    weight: regular
+    background: "#e5f0f7"
+    text: "#000831"
     logo: logos/national-review.png
 
   Reason:
     domains: [reason.com]
-    layout: open
+    layout: nameplate
+    detail: full-rule
     align: center
     headline_align: left
-    accent: "#f36c34"
+    accent: "#000000"
     text: "#333333"
     logo: logos/reason.png
-    logo_size: large
 
   The Intercept:
     domains: [theintercept.com]
@@ -1436,10 +1439,10 @@ outlets:
 
   The New Republic:
     domains: [newrepublic.com, tnr.com]
-    layout: open
+    layout: nameplate
+    detail: none
     align: center
     headline_align: left
-    accent: "#ff0000"
     font: news-serif
     weight: regular
     text: "#000000"
@@ -1448,11 +1451,8 @@ outlets:
 
   New York Magazine:
     domains: [nymag.com]
-    layout: nameplate
-    detail: short-underline
-    align: center
     headline_align: left
-    accent: "#db2800"
+    accent: "#121212"
     font: news-serif
     weight: regular
     text: "#000000"
@@ -1484,18 +1484,18 @@ outlets:
   The Dispatch:
     domains: [thedispatch.com]
     detail: line-below
-    accent: "#d1221f"
-    font: news-serif
+    accent: "#ffffff"
+    font: display-serif
     weight: regular
-    background: "#faf7f5"
-    text: "#1a1a1a"
+    background: "#050c23"
+    text: "#ffffff"
     logo: logos/the-dispatch.png
     logo_size: large
 
   The American Conservative:
     domains: [theamericanconservative.com, amconmag.com]
     layout: nameplate
-    detail: full-rule
+    detail: short-underline
     align: center
     headline_align: left
     accent: "#9c0000"
@@ -1518,11 +1518,14 @@ outlets:
   The Washington Times:
     domains: [washingtontimes.com]
     layout: nameplate
-    detail: double-rule
+    detail: full-rule
     align: center
-    accent: "#2c0c00"
+    headline_align: left
+    accent: "#a9091f"
     font: news-serif
+    text: "#000000"
     logo: logos/the-washington-times.png
+    logo_size: large
 
   The Daily Wire:
     domains: [dailywire.com]
@@ -1531,8 +1534,8 @@ outlets:
     headline_align: left
     accent: "#db3d3b"
     weight: regular
-    background: "#fafafa"
-    text: "#0a0909"
+    background: "#0a0909"
+    text: "#fafafa"
     logo: logos/the-daily-wire.png
     logo_size: large
 
@@ -1613,12 +1616,13 @@ outlets:
   Liberalism.org:
     domains: [liberalism.org]
     layout: nameplate
-    detail: short-underline
+    detail: center-underline
     headline_align: center
-    accent: "#b55434"
+    accent: "#e0825f"
     font: reading-serif
     weight: regular
-    text: "#52252e"
+    background: "#161113"
+    text: "#f3ece5"
     logo: logos/liberalism-org.png
 
   # Local TV
