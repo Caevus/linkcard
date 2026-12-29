@@ -558,7 +558,6 @@ outlets:
     align: center
     accent: "#000000"
     font: news-serif
-    weight: regular
     text: "#222222"
     logo: logos/the-philadelphia-inquirer.png
     logo_size: large
