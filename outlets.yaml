@@ -1377,6 +1377,251 @@ outlets:
     text: "#02141f"
     logo: logos/the-daily-beast.png
 
+  # Magazines and opinion
+
+  Mother Jones:
+    domains: [motherjones.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#db3700"
+    font: neutral-sans
+    text: "#000000"
+    logo: logos/mother-jones.png
+
+  The Nation:
+    domains: [thenation.com]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#e8192b"
+    font: news-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/the-nation.png
+
+  National Review:
+    domains: [nationalreview.com]
+    detail: line-beside
+    accent: "#000000"
+    font: news-serif
+    text: "#000000"
+    logo: logos/national-review.png
+
+  Reason:
+    domains: [reason.com]
+    layout: open
+    align: center
+    headline_align: left
+    accent: "#f36c34"
+    text: "#333333"
+    logo: logos/reason.png
+    logo_size: large
+
+  The Intercept:
+    domains: [theintercept.com]
+    layout: open
+    accent: "#6653ff"
+    weight: black
+    text: "#111111"
+    logo: logos/the-intercept.png
+    logo_size: large
+
+  Salon:
+    domains: [salon.com]
+    detail: line-beside
+    headline_align: left
+    accent: "#cf3c34"
+    font: news-serif
+    text: "#000000"
+    logo: logos/salon.png
+
+  The New Republic:
+    domains: [newrepublic.com, tnr.com]
+    layout: open
+    align: center
+    headline_align: left
+    accent: "#ff0000"
+    font: news-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/the-new-republic.png
+    logo_size: large
+
+  New York Magazine:
+    domains: [nymag.com]
+    layout: nameplate
+    detail: short-underline
+    align: center
+    headline_align: left
+    accent: "#db2800"
+    font: news-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/new-york-magazine.png
+    logo_size: large
+
+  Jacobin:
+    domains: [jacobin.com, jacobinmag.com]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#ff0000"
+    text: "#191919"
+    logo: logos/jacobin.png
+    logo_size: large
+
+  The Christian Science Monitor:
+    domains: [csmonitor.com, christiansciencemonitor.com]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    headline_align: left
+    accent: "#597897"
+    font: news-serif
+    weight: regular
+    text: "#2a2a2a"
+    logo: logos/the-christian-science-monitor.png
+    logo_size: large
+
+  The Dispatch:
+    domains: [thedispatch.com]
+    detail: line-below
+    accent: "#d1221f"
+    font: news-serif
+    weight: regular
+    background: "#faf7f5"
+    text: "#1a1a1a"
+    logo: logos/the-dispatch.png
+    logo_size: large
+
+  The American Conservative:
+    domains: [theamericanconservative.com, amconmag.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    headline_align: left
+    accent: "#9c0000"
+    font: news-serif
+    weight: regular
+    text: "#111827"
+    logo: logos/the-american-conservative.png
+
+  Washington Examiner:
+    domains: [washingtonexaminer.com]
+    layout: open
+    align: center
+    accent: "#db3745"
+    font: neutral-sans
+    weight: black
+    text: "#111111"
+    logo: logos/washington-examiner.png
+    logo_size: large
+
+  The Washington Times:
+    domains: [washingtontimes.com]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    accent: "#2c0c00"
+    font: news-serif
+    logo: logos/the-washington-times.png
+
+  The Daily Wire:
+    domains: [dailywire.com]
+    layout: open
+    align: center
+    headline_align: left
+    accent: "#db3d3b"
+    weight: regular
+    background: "#fafafa"
+    text: "#0a0909"
+    logo: logos/the-daily-wire.png
+    logo_size: large
+
+  Breitbart:
+    domains: [breitbart.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    headline_align: left
+    accent: "#ff5500"
+    text: "#111111"
+    logo: logos/breitbart.png
+
+  The Daily Caller:
+    domains: [dailycaller.com]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#000000"
+    weight: regular
+    text: "#000000"
+    logo: logos/the-daily-caller.png
+
+  Vanity Fair:
+    domains: [vanityfair.com]
+    layout: bar
+    align: center
+    accent: "#000000"
+    font: news-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/vanity-fair.png
+
+  Harper's Magazine:
+    domains: [harpers.org]
+    layout: nameplate
+    detail: full-rule
+    headline_align: center
+    accent: "#d9d9d9"
+    font: news-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/harpers-magazine.png
+    logo_size: large
+
+  The Bulwark:
+    domains: [thebulwark.com]
+    layout: open
+    accent: "#e81828"
+    background: "#000000"
+    text: "#ffffff"
+    logo: logos/the-bulwark.png
+    logo_size: large
+
+  The Free Press:
+    domains: [thefp.com, commonsense.news]
+    layout: open
+    accent: "#f2312c"
+    font: news-serif
+    background: "#f6f4ef"
+    text: "#161613"
+    logo: logos/the-free-press.png
+
+  Liberal Currents:
+    domains: [liberalcurrents.com]
+    layout: open
+    align: center
+    headline_align: left
+    accent: "#a95f36"
+    font: reading-serif
+    weight: regular
+    background: "#f7f7f3"
+    text: "#171715"
+    logo: logos/liberal-currents.png
+    logo_size: large
+
+  Liberalism.org:
+    domains: [liberalism.org]
+    layout: nameplate
+    detail: short-underline
+    headline_align: center
+    accent: "#b55434"
+    font: reading-serif
+    weight: regular
+    text: "#52252e"
+    logo: logos/liberalism-org.png
+
   # Local TV
 
   KTLA:
