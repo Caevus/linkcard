@@ -31,6 +31,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `fox13ut.png` | <https://ewscripps-brightspot.s3.amazonaws.com/24/a4/8e8db4e3481aa736296f1eda4ee7/main-logo.png> | no free license found | no |
 | `france-24.png` | <https://commons.wikimedia.org/wiki/File:France_24_logo_(2013).svg> | public domain | no |
 | `ksl.png` | <https://static.ksl.com/beta/node_modules/ksl-responsive-header/dist/51d664bc63e53f2a4398cf2601a38704.svg> (drawn as PNG) | no free license found | no |
+| `ktla.png` | <https://ktla.com/wp-content/uploads/sites/4/2023/01/KTLA-LOGO_LAS-VERY-OWN-logo.png> | no free license found | no |
 | `kuer.jpg` | <https://npr-brightspot.s3.amazonaws.com/37/23/9da7bb7240dda1a000ed249871cc/kuer-26-logo-horizontal-color-1375-350.jpg> | no free license found | no |
 | `kutv.png` | not recorded | no free license found | not recorded |
 | `la-presse.png` | <https://commons.wikimedia.org/wiki/File:2012_logo_for_La_Presse_newspaper.svg> | public domain | no |

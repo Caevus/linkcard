@@ -71,7 +71,7 @@ outlets:
   AP News:
     domains: [apnews.com]
     layout: open
-    detail: none
+    accent: "#000000"
     font: neutral-sans
     logo: logos/ap-news.png
 
@@ -650,6 +650,7 @@ outlets:
     font: news-serif
     background: "#1c1c1c"
     text: "#ffffff"
+    logo: logos/ktla.png
 
   ABC7 New York:
     domains: [abc7ny.com, 7online.com]
