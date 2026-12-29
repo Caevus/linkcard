@@ -9,7 +9,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `abc-news.png` | <https://commons.wikimedia.org/wiki/File:ABC_News_logo_2021.svg> | public domain | no |
 | `abc4.png` | <https://www.abc4.com/wp-content/uploads/sites/4/2020/01/cropped-ABC4Logo.png> | no free license found | no |
 | `abc7-new-york.png` | <https://cdn.abcotvs.net/abcotv/assets/news/global/images/feature-header/wabc-lg.svg> (drawn as PNG) | no free license found | no |
-| `ad-age.png` | <https://commons.wikimedia.org/wiki/File:AdAge_logo.svg> | public domain | yes |
+| `ad-age.png` | <https://commons.wikimedia.org/wiki/File:AdAge_logo.svg> | public domain | no |
 | `al-jazeera.png` | <https://commons.wikimedia.org/wiki/File:Aljazeera_eng.svg> | public domain | no |
 | `ap-news.png` | <https://commons.wikimedia.org/wiki/File:Associated_Press_logo_2012.svg> | public domain | no |
 | `ars-technica.png` | <https://commons.wikimedia.org/wiki/File:Ars_Technica_logo_white.svg> | public domain | no |
@@ -24,7 +24,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `canadas-national-observer.png` | <https://commons.wikimedia.org/wiki/File:Canada%27s_National_Observer_logo.svg> | public domain | no |
 | `cbc-news.png` | <https://commons.wikimedia.org/wiki/File:CBC_News_2020.svg> | public domain | no |
 | `cbs-news.png` | <https://commons.wikimedia.org/wiki/File:CBS_News_logo_(2020).svg> | public domain | no |
-| `cell.png` | <https://commons.wikimedia.org/wiki/File:Cell_Press_logo.png> (the publisher's logo) | public domain | no |
+| `cell.png` | <https://commons.wikimedia.org/wiki/File:Cell_Press_logo.png> (the publisher's logo) | public domain | yes |
 | `chicago-sun-times.png` | <https://cst.brightspotcdn.com/a7/da/9a739da544a698cdb98e1b1c5f27/ctimes-logo.svg> (drawn as PNG) | no free license found | no |
 | `chicago-tribune.png` | <https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Logo.svg> | public domain | no |
 | `citynews.png` | <https://toronto.citynews.ca/wp-content/themes/citynews-2023/src/images/CityNews_Everywhere_White.svg> | no free license found | already white |
@@ -65,11 +65,13 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `inc.png` | <https://commons.wikimedia.org/wiki/File:Inc._(business_magazine)_logo.svg> | public domain | no |
 | `inside-higher-ed.png` | <https://www.insidehighered.com/themes/custom/ihe/logo.svg> (drawn as PNG) | no free license found | no (supplied for a dark header) |
 | `jacobin.png` | <https://commons.wikimedia.org/wiki/File:Jacobin_Logo.svg> | public domain | yes |
+| `jama.png` | <https://cdn.jamanetwork.com/UI/app/svg/journals/jama-logo-rgb-tight-crop.svg> (link given by the owner; drawn as a PNG) | no free license found | no |
 | `ksl.png` | <https://static.ksl.com/beta/node_modules/ksl-responsive-header/dist/51d664bc63e53f2a4398cf2601a38704.svg> (drawn as PNG) | no free license found | no |
 | `ktla.png` | <https://ktla.com/wp-content/uploads/sites/4/2023/01/KTLA-LOGO_LAS-VERY-OWN-logo.png> | no free license found | no |
 | `kuer.jpg` | <https://npr-brightspot.s3.amazonaws.com/37/23/9da7bb7240dda1a000ed249871cc/kuer-26-logo-horizontal-color-1375-350.jpg> | no free license found | no |
 | `kutv.png` | not recorded | no free license found | not recorded |
 | `la-presse.png` | <https://commons.wikimedia.org/wiki/File:2012_logo_for_La_Presse_newspaper.svg> | public domain | no |
+| `lawfare.png` | <https://lawfare-assets-new.azureedge.net/assets/images/default-source/default-album/site-logo.png> (link given by the owner; 197x30) | no free license found | no |
 | `le-devoir.png` | <https://media2.ledevoir.com/images/archip/visuals/logo-desktop.svg> | no free license found | no |
 | `le-monde.png` | <https://commons.wikimedia.org/wiki/File:Le_Monde.svg> | public domain | yes |
 | `liberal-currents.png` | <https://storage.ghost.io/c/b6/39/b6398cfc-5fe8-43f9-bf18-c8ef836a8846/content/images/2026/06/logo@2x-1.png>, the header logo of liberalcurrents.com | no free license found | no |
@@ -110,7 +112,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `salon.png` | <https://commons.wikimedia.org/wiki/File:Salon_logo_2021.svg> | public domain | no |
 | `san-antonio-express-news.png` | <https://commons.wikimedia.org/wiki/File:San_Antonio_Express-News_logo.svg> | public domain | no |
 | `san-francisco-chronicle.png` | <https://commons.wikimedia.org/wiki/File:San_Francisco_Chronicle_(2019-10-31).svg> | public domain | yes |
-| `science.png` | <https://commons.wikimedia.org/wiki/File:Science_AAAS_logo.svg> | public domain | no |
+| `science.png` | <https://commons.wikimedia.org/wiki/File:Science_AAAS_logo.svg> (recolored in the red of the site header, `#c72326`) | public domain | no |
 | `scientific-american.png` | <https://commons.wikimedia.org/wiki/File:Scientific_American_logo.svg> | public domain | no |
 | `scotusblog.png` | <https://www.scotusblog.com/scotusblog-logo.svg> (drawn as PNG) | no free license found | no |
 | `semafor.png` | <https://commons.wikimedia.org/wiki/File:Semafor_text_logo.svg> | public domain | no |
@@ -129,6 +131,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-atlantic.png` | <https://commons.wikimedia.org/wiki/File:The_Atlantic_Logo_11.2019.svg> | public domain | no |
 | `the-baltimore-banner.png` | <https://www.thebanner.com/> (inline SVGs: the square and the wordmark, set as in the header) | no free license found | no |
 | `the-baltimore-sun.png` | <https://commons.wikimedia.org/wiki/File:BaltimoreSun.svg> | public domain | no |
+| `the-bmj.png` | <https://www.bmj.com/_next/image?url=%2Fnext-resources%2Fthebmj-logo-large.png&w=110&q=75> (link given by the owner; 110x40, white in its own blue box) | no free license found | no (supplied in white) |
 | `the-boston-globe.png` | <https://commons.wikimedia.org/wiki/File:The_Boston_Globe.svg> | public domain | no |
 | `the-bulwark.png` | <https://www.thebulwark.com/img/design_templates/thebulwark/thebulwark-logo.svg> (drawn as PNG) | no free license found | no |
 | `the-christian-science-monitor.png` | <https://www.csmonitor.com/bundles/csm/images/csm-logo-ornament-lines.svg> over <https://www.csmonitor.com/bundles/csm/images/csm-logo-name.svg>, as on the homepage (drawn as one PNG) | no free license found | no |

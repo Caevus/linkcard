@@ -1350,57 +1350,60 @@ outlets:
     layout: nameplate
     detail: full-rule
     accent: "#000000"
-    font: news-serif
-    text: "#000000"
+    font: neutral-sans
+    text: "#1a1a1a"
     logo: logos/science.png
 
   Cell:
     domains: [cell.com]
-    layout: nameplate
+    layout: bar
     accent: "#007dbc"
     font: neutral-sans
+    weight: regular
+    text: "#2e2e2e"
     logo: logos/cell.png
 
   The Lancet:
     domains: [thelancet.com]
-    align: center
-    headline_align: left
-    accent: "#1e191a"
-    font: reading-serif
+    layout: nameplate
+    detail: full-rule
+    accent: "#4d6a75"
+    font: neutral-sans
     weight: regular
-    text: "#1e191a"
+    text: "#2e2e2e"
     logo: logos/the-lancet.png
 
   The BMJ:
     domains: [bmj.com]
     layout: bar
-    accent: "#0171b9"
+    accent: "#2a6ebb"
     font: neutral-sans
+    logo: logos/the-bmj.png
 
   JAMA:
     domains: [jamanetwork.com]
-    layout: bar
-    accent: "#000000"
-    font: american-sans
+    layout: nameplate
+    detail: full-rule
+    accent: "#d71635"
+    font: neutral-sans
+    text: "#333333"
+    logo: logos/jama.png
 
   PNAS:
     domains: [pnas.org]
-    layout: open
-    accent: "#0076ca"
-    font: neutral-sans
-    text: "#1e191a"
+    layout: nameplate
+    detail: none
+    font: geometric-sans
+    text: "#0b0b0b"
     logo: logos/pnas.png
-    logo_size: large
 
   PLOS:
     domains: [plos.org]
-    layout: nameplate
-    detail: none
-    align: center
-    headline_align: left
-    accent: "#18335a"
+    layout: bar
+    accent: "#efefef"
     font: neutral-sans
-    text: "#18335a"
+    weight: regular
+    text: "#202020"
     logo: logos/plos.png
     logo_size: large
 
@@ -1418,22 +1421,22 @@ outlets:
 
   IEEE Spectrum:
     domains: [spectrum.ieee.org]
-    layout: open
-    accent: "#ff4b00"
-    font: news-serif
-    background: "#ecece9"
-    text: "#0d0d0d"
+    layout: bar
+    accent: "#ecece9"
+    font: neutral-sans
+    weight: regular
+    background: "#1a1a1a"
+    text: "#ffffff"
     logo: logos/ieee-spectrum.png
-    logo_size: large
 
   The Chronicle of Higher Education:
     domains: [chronicle.com]
     layout: nameplate
-    detail: center-underline
+    detail: full-rule
     align: center
-    headline_align: left
-    accent: "#0a073e"
-    font: reading-serif
+    accent: "#0039c3"
+    font: neutral-sans
+    text: "#000000"
     logo: logos/the-chronicle-of-higher-education.png
 
   Inside Higher Ed:
@@ -1466,10 +1469,13 @@ outlets:
 
   Ad Age:
     domains: [adage.com]
-    layout: frame
-    accent: "#000000"
+    layout: nameplate
+    detail: full-rule
+    align: center
+    headline_align: left
+    accent: "#0099ff"
     font: neutral-sans
-    weight: black
+    text: "#000000"
     logo: logos/ad-age.png
 
   Defense News:
@@ -1482,8 +1488,13 @@ outlets:
 
   Lawfare:
     domains: [lawfaremedia.org, lawfareblog.com]
+    layout: bar
     headline_align: left
+    accent: "#ffffff"
     font: news-serif
+    background: "#e5f0f1"
+    text: "#303030"
+    logo: logos/lawfare.png
 
   SCOTUSblog:
     domains: [scotusblog.com]
