@@ -16,7 +16,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `bbc-news.png` | <https://commons.wikimedia.org/wiki/File:BBC_Logo_2021.svg> | public domain | no |
 | `bloomberg.png` | not recorded | no free license found | not recorded |
 | `business-insider.png` | <https://commons.wikimedia.org/wiki/File:Business_Insider_2023_logo.svg> | public domain | no |
-| `calgary-herald.png` | <https://commons.wikimedia.org/wiki/File:Calgary-Herald-Logo.svg> | public domain | yes |
+| `calgary-herald.png` | <https://calgaryherald.com/wp-content/uploads/sites/2/2026/11/CalgaryHerald-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | yes |
 | `canadas-national-observer.png` | <https://commons.wikimedia.org/wiki/File:Canada%27s_National_Observer_logo.svg> | public domain | no |
 | `cbc-news.png` | <https://commons.wikimedia.org/wiki/File:CBC_News_2020.svg> | public domain | no |
 | `cbs-news.png` | <https://commons.wikimedia.org/wiki/File:CBS_News_logo_(2020).svg> | public domain | no |
@@ -26,7 +26,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `ctv-news.png` | <https://commons.wikimedia.org/wiki/File:CTV_News_2019.svg> | public domain | no |
 | `dailyherald.png` | not recorded | no free license found | not recorded |
 | `deseret-news.png` | <https://www.deseret.com/pf/resources/deseretnews/assets/images/pb/primaryLogo.svg?d=415> (drawn as PNG) | no free license found | no |
-| `edmonton-journal.png` | <https://commons.wikimedia.org/wiki/File:Edmonton_Journal_(2020-01-15).svg> | public domain | no |
+| `edmonton-journal.png` | <https://edmontonjournal.com/wp-content/uploads/sites/3/2026/11/EdmontonJournal-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | no |
 | `el-pais.png` | <https://commons.wikimedia.org/wiki/File:El_Pa%C3%ADs_logo.svg> | public domain | no |
 | `espn.png` | <https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg> | public domain | yes |
 | `financial-post.png` | <https://commons.wikimedia.org/wiki/File:Financial_Post.png> | public domain | no |
@@ -52,7 +52,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `new-york-post.png` | <https://commons.wikimedia.org/wiki/File:New_York_Post_logo.png> | public domain | no |
 | `newsweek.png` | <https://commons.wikimedia.org/wiki/File:Newsweek_Logo.svg> | public domain | no |
 | `npr.png` | <https://commons.wikimedia.org/wiki/File:NPR_new_logo.svg> | public domain | no |
-| `ottawa-citizen.png` | <https://commons.wikimedia.org/wiki/File:Ottawa_Citizen_(2020-01-15).svg> | public domain | no |
+| `ottawa-citizen.png` | <https://ottawacitizen.com/wp-content/uploads/sites/3/2026/11/OttawaCitizen-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | no |
 | `pbs.png` | not recorded | no free license found | not recorded |
 | `politico.png` | <https://commons.wikimedia.org/wiki/File:Politico-logo_2024_red.svg> | public domain | no |
 | `propublica.png` | <https://www.propublica.org/> (inline SVG) | no free license found | no |
@@ -67,7 +67,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-daily-beast.png` | <https://commons.wikimedia.org/wiki/File:The_Daily_Beast_(logo).svg> | public domain | yes |
 | `the-economist.png` | <https://commons.wikimedia.org/wiki/File:The_Economist_Logo.svg> | public domain | no |
 | `the-globe-and-mail.png` | <https://www.theglobeandmail.com/> (inline SVG) | no free license found | no |
-| `the-hill-times.png` | <https://www.hilltimes.com/wp-content/uploads/2022/06/Ht-Logo-gigapixel-1024x181.png.webp> | no free license found | no |
+| `the-hill-times.png` | <https://www.hilltimes.com/wp-content/uploads/2022/06/Ht-Logo-gigapixel-1024x181.png.webp> (dark gray lettering turned black; tower unchanged) | no free license found | no |
 | `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
 | `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
 | `the-narwhal.png` | <https://thenarwhal.ca/wp-content/themes/thenarwhal/assets/img/narwhal-logo-light.svg> (turned black, as the site's homepage shows it) | no free license found | no |
@@ -81,12 +81,13 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-tyee.png` | <https://thetyee.ca/design-article.thetyee.ca/ui/img/thetyee.svg> | no free license found | no |
 | `the-verge.png` | <https://commons.wikimedia.org/wiki/File:The_Verge_wordmark_2022.svg> | public domain | no |
 | `the-wall-street-journal.png` | <https://commons.wikimedia.org/wiki/File:WSJ_Logo.svg> | public domain | no |
+| `the-walrus.png` | <https://s3.amazonaws.com/walrus-assets/img/Walrus_Logos_03_Wordmark.png> | no free license found | no (supplied in white) |
 | `the-washington-post.png` | <https://commons.wikimedia.org/wiki/File:The_Washington_Post_logo.svg> | public domain | no |
 | `toronto-star.png` | <https://commons.wikimedia.org/wiki/File:Toronto-Star-Logo.svg> | public domain | no |
-| `toronto-sun.png` | <https://commons.wikimedia.org/wiki/File:Toronto_Sun_Logo.svg> | public domain | no |
+| `toronto-sun.png` | <https://torontosun.com/wp-content/uploads/sites/2/2026/12/torontosun.svg> (drawn as PNG) | no free license found | no |
 | `usa-today.png` | <https://commons.wikimedia.org/wiki/File:USA_Today_(2020-01-29).svg> | public domain | no |
 | `utah-news-dispatch.png` | <https://utahnewsdispatch.com/wp-content/uploads/2023/12/UT-News-Dispatch-logo.png> | no free license found | no |
-| `vancouver-sun.png` | <https://commons.wikimedia.org/wiki/File:Vancouver_Sun_Logo.svg> | public domain | no |
+| `vancouver-sun.png` | <https://vancouversun.com/wp-content/uploads/sites/2/2026/11/VancouverSun-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | no |
 | `vox.png` | <https://www.vox.com/> (inline SVG) | no free license found | no |
 | `winnipeg-free-press.png` | <https://commons.wikimedia.org/wiki/File:The_Free_Press,_Winnipeg_(2025-07-30).svg> | public domain | no |
 | `wired.png` | <https://commons.wikimedia.org/wiki/File:Wired_logo.svg> | public domain | no |

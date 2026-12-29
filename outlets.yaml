@@ -575,7 +575,6 @@ outlets:
     font: neutral-sans
     text: "#231f20"
     logo: logos/global-news.png
-    logo_size: large
 
   The Globe and Mail:
     domains: [theglobeandmail.com, globeandmail.com, theglobeandmail.ca]
@@ -606,33 +605,45 @@ outlets:
     weight: black
     text: "#000000"
     logo: logos/toronto-sun.png
+    logo_size: large
 
   Financial Post:
     domains: [financialpost.com]
     layout: bar
     accent: "#2e4ebf"
     font: news-serif
+    weight: regular
     logo: logos/financial-post.png
 
   Maclean's:
     domains: [macleans.ca]
     layout: frame
     accent: "#000000"
-    weight: black
+    font: news-serif
     text: "#000000"
     logo: logos/macleans.png
 
   The Walrus:
     domains: [thewalrus.ca]
-    font: reading-serif
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#221f20"
+    font: news-serif
+    weight: regular
+    text: "#333333"
+    logo: logos/the-walrus.png
 
   Le Devoir:
     domains: [ledevoir.com, ledevoir.ca]
-    detail: line-below
-    accent: "#7b9ba9"
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#ffffff"
     font: reading-serif
     weight: regular
-    text: "#212529"
+    background: "#000000"
+    text: "#ffffff"
     logo: logos/le-devoir.png
 
   Radio-Canada:
@@ -651,6 +662,7 @@ outlets:
     align: center
     accent: "#000000"
     font: news-serif
+    weight: regular
     text: "#000000"
     logo: logos/montreal-gazette.png
 
@@ -660,7 +672,6 @@ outlets:
     accent: "#73ab8f"
     font: news-serif
     logo: logos/ottawa-citizen.png
-    logo_size: large
 
   Vancouver Sun:
     domains: [vancouversun.com]
@@ -691,7 +702,6 @@ outlets:
     accent: "#df5315"
     font: news-serif
     logo: logos/edmonton-journal.png
-    logo_size: large
 
   Winnipeg Free Press:
     domains: [winnipegfreepress.com, winnipegfreepress.ca]
@@ -726,12 +736,12 @@ outlets:
 
   Canada's National Observer:
     domains: [nationalobserver.com]
-    layout: open
-    accent: "#ff3a1e"
+    layout: nameplate
+    detail: full-rule
+    accent: "#000000"
     font: neutral-sans
     text: "#222222"
     logo: logos/canadas-national-observer.png
-    logo_size: large
 
   CityNews:
     domains: [citynews.ca, 680news.com, news1130.com, 660news.com]
@@ -748,7 +758,7 @@ outlets:
     accent: "#bc271a"
     font: reading-serif
     weight: black
-    text: "#000000"
+    text: "#252121"
     logo: logos/the-hill-times.png
 
   # International
