@@ -79,7 +79,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `san-francisco-chronicle.png` | <https://commons.wikimedia.org/wiki/File:San_Francisco_Chronicle_(2019-10-31).svg> | public domain | yes |
 | `semafor.png` | <https://commons.wikimedia.org/wiki/File:Semafor_text_logo.svg> | public domain | no |
 | `sfgate.png` | <https://commons.wikimedia.org/wiki/File:Logo_of_SFGate.svg> | public domain | no |
-| `sky-news.png` | <https://commons.wikimedia.org/wiki/File:Sky_News_2026.svg> | public domain | no |
+| `sky-news.png` | <https://commons.wikimedia.org/wiki/File:Sky_News_2026.svg> (as the site shows it on its dark header: white box removed, "sky" turned white) | public domain | only the word "sky" |
 | `slate.png` | <https://commons.wikimedia.org/wiki/File:Slate_new_logo.svg> | public domain | no |
 | `south-china-morning-post.png` | <https://commons.wikimedia.org/wiki/File:SCMP_logo.svg> | public domain | no |
 | `south-florida-sun-sentinel.png` | <https://commons.wikimedia.org/wiki/File:South_Florida_Sun-Sentinel_(2020-01-12).svg> | public domain | no |
@@ -102,12 +102,12 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
 | `the-hindu.png` | <https://www.thehindu.com/theme/images/th-online/thehindu-logo.svg> (drawn as PNG) | no free license found | no |
 | `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
-| `the-irish-times.png` | <https://commons.wikimedia.org/wiki/File:The_Irish_Times_logo.svg> | public domain | no |
+| `the-irish-times.png` | <https://commons.wikimedia.org/wiki/File:The_Irish_Times_logo.svg> | public domain | yes |
 | `the-japan-times.png` | <https://commons.wikimedia.org/wiki/File:The-japan-times-logo.svg> | public domain | no |
 | `the-kyiv-independent.png` | <https://kyivindependent.com/assets/images/logo.svg> (drawn as PNG) | no free license found | no |
 | `the-mercury-news.png` | <https://commons.wikimedia.org/wiki/File:The_Mercury_News_(2018-01-24).svg> | public domain | no |
 | `the-minnesota-star-tribune.png` | <https://www.startribune.com/> (inline SVGs: the star and the wordmark, set as in the header) | no free license found | no |
-| `the-moscow-times.png` | <https://www.themoscowtimes.com/static/mt-logo-black.47cd6466.svg> (drawn as PNG) | no free license found | no |
+| `the-moscow-times.png` | <https://www.themoscowtimes.com/static/mt.aebf8842.svg> (drawn as PNG) | no free license found | no |
 | `the-narwhal.png` | <https://thenarwhal.ca/wp-content/themes/thenarwhal/assets/img/narwhal-logo-light.svg> (turned black, as the site's homepage shows it) | no free license found | no |
 | `the-new-england-journal-of-medicine.png` | <https://commons.wikimedia.org/wiki/File:The_New_England_Journal_of_Medicine_logo.svg> | public domain | no |
 | `the-new-york-times.png` | <https://commons.wikimedia.org/wiki/File:The_New_York_Times_logo.png> | public domain | no |
@@ -122,7 +122,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-seattle-times.png` | <https://commons.wikimedia.org/wiki/File:The_Seattle_Times_logo.svg> | public domain | no |
 | `the-standard.png` | <https://www.standard.co.uk/> (inline SVG of the header) | no free license found | no |
 | `the-straits-times.png` | <https://www.straitstimes.com/assets/ST-logo-default-aoeSLh4S.png> | no free license found | no |
-| `the-sun.png` | <https://commons.wikimedia.org/wiki/File:The_Sun.svg> | public domain | no |
+| `the-sun.png` | <https://commons.wikimedia.org/wiki/File:The_Sun.svg> (red box removed, leaving the white lettering) | public domain | no (supplied in white) |
 | `the-sydney-morning-herald.png` | <https://commons.wikimedia.org/wiki/File:The_Sydney_Morning_Herald_logo.svg> | public domain | yes |
 | `the-telegraph.png` | <https://commons.wikimedia.org/wiki/File:The_Telegraph.svg> | public domain | no |
 | `the-texas-tribune.png` | <https://www.texastribune.org/wp-content/uploads/2025/09/TexasTribuneLogo_horizontal-color.png> | no free license found | no |

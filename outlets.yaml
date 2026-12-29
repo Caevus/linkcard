@@ -1098,18 +1098,20 @@ outlets:
 
   Sky News:
     domains: [news.sky.com]
-    layout: frame
-    detail: logo-inside
-    accent: "#ff0000"
-    text: "#1f1f1f"
+    layout: open
+    accent: "#cb0505"
+    font: neutral-sans
+    weight: regular
+    background: "#111111"
+    text: "#ffffff"
     logo: logos/sky-news.png
+    logo_size: large
 
   Daily Mail:
     domains: [dailymail.co.uk, dailymail.com]
     layout: nameplate
-    detail: double-rule
-    align: center
-    accent: "#000000"
+    detail: full-rule
+    accent: "#004db3"
     font: neutral-sans
     text: "#000000"
     logo: logos/daily-mail.png
@@ -1118,35 +1120,39 @@ outlets:
     domains: [mirror.co.uk]
     layout: bar
     accent: "#a92323"
-    font: neutral-sans
+    font: geometric-sans
+    background: "#f6f9f8"
     text: "#262438"
     logo: logos/daily-mirror.png
 
   The Sun:
     domains: [thesun.co.uk]
-    layout: nameplate
-    detail: full-rule
-    accent: "#eb1000"
+    layout: bar
+    accent: "#eb1701"
     weight: black
-    text: "#000000"
+    background: "#222526"
+    text: "#ffffff"
     logo: logos/the-sun.png
     logo_size: large
 
   The Standard:
     domains: [standard.co.uk]
-    layout: open
-    align: center
-    accent: "#dc062b"
+    layout: printed
+    detail: line-below
+    headline_align: left
+    accent: "#000000"
     font: news-serif
+    weight: regular
     text: "#000000"
     logo: logos/the-standard.png
     logo_size: large
 
   The Irish Times:
     domains: [irishtimes.com]
-    layout: open
+    layout: bar
     align: center
-    accent: "#fad165"
+    headline_align: left
+    accent: "#000000"
     font: news-serif
     weight: regular
     text: "#000000"
@@ -1187,6 +1193,7 @@ outlets:
     domains: [thehindu.com]
     layout: open
     align: center
+    headline_align: left
     accent: "#b00020"
     font: news-serif
     text: "#000000"
@@ -1198,8 +1205,10 @@ outlets:
     layout: nameplate
     detail: short-underline
     align: center
+    headline_align: left
     accent: "#ffca05"
     font: news-serif
+    weight: regular
     text: "#000000"
     logo: logos/south-china-morning-post.png
     logo_size: large
@@ -1209,6 +1218,7 @@ outlets:
     layout: nameplate
     detail: full-rule
     align: center
+    headline_align: left
     accent: "#c8102e"
     font: news-serif
     text: "#151515"
@@ -1228,8 +1238,6 @@ outlets:
 
   The Straits Times:
     domains: [straitstimes.com]
-    layout: nameplate
-    detail: full-rule
     accent: "#0c2850"
     font: news-serif
     text: "#161616"
@@ -1237,10 +1245,10 @@ outlets:
 
   Haaretz:
     domains: [haaretz.com]
-    layout: nameplate
-    detail: full-rule
+    layout: open
+    detail: block-left
     align: center
-    accent: "#4b4ef1"
+    accent: "#f7b439"
     font: news-serif
     text: "#2d2d2d"
     logo: logos/haaretz.png
@@ -1249,14 +1257,16 @@ outlets:
     domains: [timesofisrael.com]
     layout: bar
     accent: "#0e4e97"
-    text: "#000000"
+    font: neutral-sans
+    text: "#1e1e1e"
     logo: logos/the-times-of-israel.png
 
   The Kyiv Independent:
     domains: [kyivindependent.com]
-    layout: open
+    layout: nameplate
+    detail: full-rule
     align: center
-    accent: "#0b3cea"
+    accent: "#f3f3f3"
     font: geometric-sans
     text: "#000000"
     logo: logos/the-kyiv-independent.png
@@ -1272,13 +1282,13 @@ outlets:
 
   The Moscow Times:
     domains: [themoscowtimes.com]
-    layout: nameplate
-    detail: double-rule
-    align: center
+    layout: frame
+    detail: logo-inside
     accent: "#0c419a"
     font: news-serif
     weight: regular
-    text: "#08101f"
+    background: "#121212"
+    text: "#f5f5f5"
     logo: logos/the-moscow-times.png
     logo_size: large
 
@@ -1308,7 +1318,8 @@ outlets:
     layout: bar
     accent: "#e64415"
     font: news-serif
-    text: "#000000"
+    background: "#1f1e1c"
+    text: "#ffffff"
     logo: logos/der-spiegel.png
 
   # Journals and professional
