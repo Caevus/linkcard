@@ -1380,41 +1380,50 @@ outlets:
 
   MarketWatch:
     domains: [marketwatch.com]
-    detail: line-below
-    accent: "#121212"
+    layout: bar
+    accent: "#000000"
+    text: "#000000"
+    logo: logos/marketwatch.png
 
   Barron's:
     domains: [barrons.com]
     layout: nameplate
-    detail: double-rule
+    detail: short-underline
     align: center
-    accent: "#000000"
-    font: news-serif
-    text: "#000000"
+    headline_align: left
+    accent: "#007bbd"
+    font: reading-serif
+    text: "#001e20"
     logo: logos/barrons.png
 
   Fast Company:
     domains: [fastcompany.com]
     layout: nameplate
     detail: full-rule
-    accent: "#000000"
+    align: center
+    headline_align: left
+    accent: "#cbd1f9"
+    font: geometric-sans
     text: "#000000"
     logo: logos/fast-company.png
 
   Inc.:
     domains: [inc.com]
-    layout: open
-    accent: "#000000"
+    layout: nameplate
+    detail: short-underline
+    accent: "#ff3b00"
+    weight: black
     text: "#000000"
     logo: logos/inc.png
+    logo_size: large
 
   Quartz:
     domains: [qz.com]
     detail: line-below
-    align: left
-    accent: "#000000"
-    font: geometric-sans
-    text: "#000000"
+    accent: "#667698"
+    font: neutral-sans
+    background: "#111a2c"
+    text: "#f9f8f6"
     logo: logos/quartz.png
 
   Engadget:
@@ -1462,8 +1471,9 @@ outlets:
 
   The Information:
     domains: [theinformation.com]
-    layout: open
-    accent: "#f32a52"
+    layout: bar
+    detail: dark-edge
+    accent: "#2f3538"
     font: news-serif
     weight: regular
     text: "#000000"
@@ -1499,10 +1509,10 @@ outlets:
 
   Scientific American:
     domains: [scientificamerican.com]
-    detail: line-beside
-    accent: "#211d1d"
-    font: news-serif
-    text: "#211d1d"
+    layout: bar
+    accent: "#ffffff"
+    background: "#ebebeb"
+    text: "#1a1a1a"
     logo: logos/scientific-american.png
     logo_size: large
 

@@ -69,6 +69,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `live-science.png` | <https://www.livescience.com/> (inline SVG, its navy background removed) | no free license found | no (supplied in white and orange) |
 | `los-angeles-times.png` | <https://commons.wikimedia.org/wiki/File:Los_Angeles_Times_logo.svg> | public domain | no |
 | `macleans.png` | <https://commons.wikimedia.org/wiki/File:Maclean%27s_logo.svg> | public domain | yes |
+| `marketwatch.png` | <https://www.marketwatch.com/> (header SVG supplied by the owner; `currentColor` set to the header's green, #33ff00) | no free license found | no |
 | `miami-herald.png` | <https://commons.wikimedia.org/wiki/File:Miami_Herald_logo.svg> | public domain | no |
 | `mit-technology-review.png` | <https://www.technologyreview.com/> (inline SVG) | no free license found | yes |
 | `montreal-gazette.png` | <https://commons.wikimedia.org/wiki/File:Montreal_gazette_logo.svg> | public domain | no |
@@ -91,7 +92,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `pcmag.png` | <https://www.pcmag.com/images/pcmag.svg> (drawn as PNG) | no free license found | no |
 | `politico.png` | <https://commons.wikimedia.org/wiki/File:Politico-logo_2024_red.svg> | public domain | no |
 | `propublica.png` | <https://www.propublica.org/> (inline SVG) | no free license found | no |
-| `quartz.png` | <https://commons.wikimedia.org/wiki/File:Quartz_(publication)_logo.svg> | public domain | no |
+| `quartz.png` | <https://static.qz.com/quartz-v1.198.0/_next/static/media/quartz-logo.1poxn91047rb6.svg> (the site's header logo, drawn as PNG) | no free license found | yes |
 | `radio-canada.png` | <https://ici.radio-canada.ca/> (inline SVG, gem in the site's red) | no free license found | no |
 | `reason.png` | <https://commons.wikimedia.org/wiki/File:Reason_logo.svg> | public domain | no |
 | `reuters.png` | <https://commons.wikimedia.org/wiki/File:Reuters_logo_2024.svg> | public domain | no |
@@ -132,7 +133,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
 | `the-hindu.png` | <https://www.thehindu.com/theme/images/th-online/thehindu-logo.svg> (drawn as PNG) | no free license found | no |
 | `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
-| `the-information.png` | <https://www.theinformation.com/> (inline SVG) | no free license found | no |
+| `the-information.png` | <https://www.theinformation.com/> (the article page footer's inline SVG: red mark and stacked white name) | no free license found | no |
 | `the-intercept.png` | <https://commons.wikimedia.org/wiki/File:The_Intercept_logo.svg> (wordmark turned white on a solid #111111 box, as the site's article header sets it) | public domain | yes |
 | `the-irish-times.png` | <https://commons.wikimedia.org/wiki/File:The_Irish_Times_logo.svg> | public domain | yes |
 | `the-japan-times.png` | <https://commons.wikimedia.org/wiki/File:The-japan-times-logo.svg> | public domain | no |
