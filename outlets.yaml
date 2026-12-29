@@ -1991,6 +1991,125 @@ outlets:
     logo: logos/abc7-new-york.png
     logo_size: large
 
+  ABC7 Los Angeles:
+    domains: [abc7.com]
+    layout: bar
+    detail: dark-edge
+    accent: "#0058f6"
+    font: neutral-sans
+    text: "#141618"
+    logo: logos/abc7-los-angeles.png
+    logo_size: large
+
+  KTVU:
+    domains: [ktvu.com]
+    layout: bar
+    accent: "#00144e"
+    font: neutral-sans
+    weight: black
+    text: "#222222"
+    logo: logos/ktvu.png
+
+  KHOU:
+    domains: [khou.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#045ea8"
+    font: geometric-sans
+    text: "#111b23"
+    logo: logos/khou.png
+
+  WFAA:
+    domains: [wfaa.com]
+    layout: bar
+    detail: dark-edge
+    accent: "#045ea8"
+    font: geometric-sans
+    text: "#111b23"
+    logo: logos/wfaa.png
+    logo_size: large
+
+  KVUE:
+    domains: [kvue.com]
+    layout: bar
+    accent: "#045ea8"
+    font: geometric-sans
+    text: "#111b23"
+    logo: logos/kvue.png
+
+  NBC New York:
+    domains: [nbcnewyork.com]
+    layout: frame
+    accent: "#193a73"
+    font: neutral-sans
+    text: "#1a1a1a"
+    logo: logos/nbc-new-york.png
+
+  PIX11:
+    domains: [pix11.com]
+    layout: bar
+    accent: "#ffffff"
+    font: news-serif
+    background: "#1c1c1c"
+    text: "#ffffff"
+    logo: logos/pix11.png
+
+  Local 10:
+    domains: [local10.com]
+    layout: bar
+    align: right
+    headline_align: left
+    accent: "#23262b"
+    font: geometric-sans
+    text: "#000000"
+    logo: logos/local-10.png
+
+  WFLA:
+    domains: [wfla.com]
+    layout: bar
+    accent: "#ffffff"
+    font: news-serif
+    background: "#1c1c1c"
+    text: "#ffffff"
+    logo: logos/wfla.png
+
+  WESH:
+    domains: [wesh.com]
+    layout: frame
+    accent: "#2c2c2c"
+    font: geometric-sans
+    weight: regular
+    text: "#000000"
+    logo: logos/wesh.png
+    logo_size: large
+
+  ABC7 Chicago:
+    domains: [abc7chicago.com]
+    layout: bar
+    detail: fine-lines
+    accent: "#0058f6"
+    font: neutral-sans
+    text: "#141618"
+    logo: logos/abc7-chicago.png
+    logo_size: large
+
+  NBC Chicago:
+    domains: [nbcchicago.com]
+    layout: frame
+    accent: "#173872"
+    font: neutral-sans
+    text: "#1a1a1a"
+    logo: logos/nbc-chicago.png
+
+  WGN:
+    domains: [wgntv.com]
+    layout: bar
+    accent: "#020d6e"
+    font: news-serif
+    background: "#1c1c1c"
+    text: "#ffffff"
+    logo: logos/wgn.png
+
   # Culture and sports
 
   ESPN:
@@ -2001,3 +2120,96 @@ outlets:
     weight: black
     text: "#1d1e1f"
     logo: logos/espn.png
+
+  Rolling Stone:
+    domains: [rollingstone.com]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    accent: "#d71920"
+    font: news-serif
+    weight: black
+    text: "#000000"
+    logo: logos/rolling-stone.png
+    logo_size: large
+
+  Variety:
+    domains: [variety.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    headline_align: left
+    accent: "#000000"
+    font: neutral-sans
+    weight: regular
+    text: "#000000"
+    logo: logos/variety.png
+
+  The Hollywood Reporter:
+    domains: [hollywoodreporter.com]
+    layout: open
+    align: center
+    headline_align: left
+    accent: "#d92128"
+    font: reading-serif
+    text: "#000000"
+    logo: logos/the-hollywood-reporter.png
+    logo_size: large
+
+  Billboard:
+    domains: [billboard.com]
+    layout: bar
+    accent: "#00ff9a"
+    weight: black
+    text: "#000000"
+    logo: logos/billboard.png
+
+  Pitchfork:
+    domains: [pitchfork.com]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#1a1a1a"
+    font: reading-serif
+    text: "#000000"
+    logo: logos/pitchfork.png
+
+  Entertainment Weekly:
+    domains: [ew.com]
+    align: center
+    accent: "#000000"
+    text: "#000000"
+    logo: logos/entertainment-weekly.png
+    logo_size: large
+
+  Sports Illustrated:
+    domains: [si.com]
+    layout: bar
+    accent: "#000000"
+    font: neutral-sans
+    weight: black
+    text: "#000000"
+    logo: logos/sports-illustrated.png
+
+  IGN:
+    domains: [ign.com]
+    layout: bar
+    accent: "#ffffff"
+    font: neutral-sans
+    weight: black
+    background: "#f5f7f6"
+    text: "#181c25"
+    logo: logos/ign.png
+
+  Polygon:
+    domains: [polygon.com]
+    layout: frame
+    detail: logo-inside
+    align: center
+    headline_align: left
+    accent: "#e90c59"
+    font: geometric-sans
+    weight: black
+    text: "#181818"
+    logo: logos/polygon.png
+    logo_size: large

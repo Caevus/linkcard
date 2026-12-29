@@ -8,6 +8,8 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `abc-news-australia.png` | <https://commons.wikimedia.org/wiki/File:ABC_News_(2017).svg> | public domain | yes |
 | `abc-news.png` | <https://commons.wikimedia.org/wiki/File:ABC_News_logo_2021.svg> | public domain | no |
 | `abc4.png` | <https://www.abc4.com/wp-content/uploads/sites/4/2020/01/cropped-ABC4Logo.png> | no free license found | no |
+| `abc7-chicago.png` | <https://cdn.abcotvs.net/abcotv/assets/news/global/images/feature-header/wls-lg.svg> (drawn as PNG) | no free license found | no (supplied in white) |
+| `abc7-los-angeles.png` | <https://cdn.abcotvs.net/abcotv/assets/news/global/images/feature-header/kabc-lg.svg> (drawn as PNG) | no free license found | no (supplied in white) |
 | `abc7-new-york.png` | <https://cdn.abcotvs.net/abcotv/assets/news/global/images/feature-header/wabc-lg.svg> (drawn as PNG) | no free license found | no |
 | `ad-age.png` | <https://commons.wikimedia.org/wiki/File:AdAge_logo.svg> | public domain | no |
 | `al-jazeera.png` | <https://commons.wikimedia.org/wiki/File:Aljazeera_eng.svg> | public domain | no |
@@ -17,6 +19,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `axios.png` | <https://commons.wikimedia.org/wiki/File:Axios_logo_(2020).svg> | public domain | no |
 | `barrons.png` | <https://commons.wikimedia.org/wiki/File:Logo_Barron's.svg> | public domain | no |
 | `bbc-news.png` | <https://commons.wikimedia.org/wiki/File:BBC_Logo_2021.svg> | public domain | no |
+| `billboard.png` | <https://commons.wikimedia.org/wiki/File:Billboard_logo_(2026).svg> | public domain | no |
 | `bloomberg.png` | not recorded | no free license found | not recorded |
 | `breitbart.png` | <https://www.breitbart.com/> (the header's B image and name text, captured as one PNG) | no free license found | no |
 | `business-insider.png` | <https://commons.wikimedia.org/wiki/File:Business_Insider_2023_logo.svg> | public domain | no |
@@ -44,6 +47,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `education-week.png` | <https://www.edweek.org/> (inline SVG, drawn as PNG) | no free license found | no |
 | `el-pais.png` | <https://commons.wikimedia.org/wiki/File:El_Pa%C3%ADs_logo.svg> | public domain | no |
 | `engadget.png` | <https://commons.wikimedia.org/wiki/File:Engadget-logo.svg> | public domain | no |
+| `entertainment-weekly.png` | <https://commons.wikimedia.org/wiki/File:Entertainment_Weekly_logo.svg> | public domain | no |
 | `espn.png` | <https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg> | public domain | yes |
 | `euronews.png` | <https://commons.wikimedia.org/wiki/File:Euronews_Logo_2025.svg> | public domain | no |
 | `fast-company.png` | <https://commons.wikimedia.org/wiki/File:FC_logo_transparent.png> | CC0 (public domain dedication) | no |
@@ -62,14 +66,18 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `harvard-business-review.png` | <https://en.wikipedia.org/wiki/File:Harvard_Business_Review_logo_2024.png> | public domain (label on English Wikipedia) | no |
 | `houston-chronicle.png` | <https://www.houstonchronicle.com/> (inline SVG, in the white of the site header) | no free license found | already white |
 | `ieee-spectrum.png` | <https://commons.wikimedia.org/wiki/File:IEEE-Spectrum.svg> | public domain | no |
+| `ign.png` | <https://www.ign.com/> (inline SVG of the header) | no free license found | no |
 | `inc.png` | <https://commons.wikimedia.org/wiki/File:Inc._(business_magazine)_logo.svg> | public domain | no |
 | `inside-higher-ed.png` | <https://www.insidehighered.com/themes/custom/ihe/logo.svg> (drawn as PNG) | no free license found | no (supplied for a dark header) |
 | `jacobin.png` | <https://commons.wikimedia.org/wiki/File:Jacobin_Logo.svg> | public domain | yes |
 | `jama.png` | <https://cdn.jamanetwork.com/UI/app/svg/journals/jama-logo-rgb-tight-crop.svg> (link given by the owner; drawn as a PNG) | no free license found | no |
+| `khou.png` | <https://commons.wikimedia.org/wiki/File:KHOU_logo.svg> (the CBS eye cut off, as in the station's header) | public domain | no |
 | `ksl.png` | <https://static.ksl.com/beta/node_modules/ksl-responsive-header/dist/51d664bc63e53f2a4398cf2601a38704.svg> (drawn as PNG) | no free license found | no |
 | `ktla.png` | <https://ktla.com/wp-content/uploads/sites/4/2023/01/KTLA-LOGO_LAS-VERY-OWN-logo.png> | no free license found | no |
+| `ktvu.png` | <https://commons.wikimedia.org/wiki/File:KTVU_2020_blue_logo.svg> | public domain | yes |
 | `kuer.jpg` | <https://npr-brightspot.s3.amazonaws.com/37/23/9da7bb7240dda1a000ed249871cc/kuer-26-logo-horizontal-color-1375-350.jpg> | no free license found | no |
 | `kutv.png` | not recorded | no free license found | not recorded |
+| `kvue.png` | <https://commons.wikimedia.org/wiki/File:KVUE_ABC_2022.svg> | public domain | yes (its white lettering left clear) |
 | `la-presse.png` | <https://commons.wikimedia.org/wiki/File:2012_logo_for_La_Presse_newspaper.svg> | public domain | no |
 | `lawfare.png` | <https://lawfare-assets-new.azureedge.net/assets/images/default-source/default-album/site-logo.png> (link given by the owner; 197x30) | no free license found | no |
 | `le-devoir.png` | <https://media2.ledevoir.com/images/archip/visuals/logo-desktop.svg> | no free license found | no |
@@ -77,6 +85,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `liberal-currents.png` | <https://storage.ghost.io/c/b6/39/b6398cfc-5fe8-43f9-bf18-c8ef836a8846/content/images/2026/06/logo@2x-1.png>, the header logo of liberalcurrents.com | no free license found | no |
 | `liberalism-org.png` | <https://liberalism.org/logos/liberalism-mark-light.svg> and <https://liberalism.org/logos/liberalism-wordmark-light.svg>, set together as in the site's header (drawn as PNG) | no free license found | no (supplied in cream, for a dark page) |
 | `live-science.png` | <https://www.livescience.com/> (inline SVG, its navy background removed) | no free license found | no (supplied in white and orange) |
+| `local-10.png` | <https://www.local10.com/pf/resources/Local10-logo.svg> (drawn as PNG) | no free license found | no |
 | `los-angeles-times.png` | <https://commons.wikimedia.org/wiki/File:Los_Angeles_Times_logo.svg> | public domain | no |
 | `macleans.png` | <https://commons.wikimedia.org/wiki/File:Maclean%27s_logo.svg> | public domain | yes |
 | `marketwatch.png` | <https://www.marketwatch.com/> (header SVG supplied by the owner; `currentColor` set to the header's green, #33ff00) | no free license found | no |
@@ -88,6 +97,8 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `national-post.png` | <https://en.wikipedia.org/wiki/File:NatPost_Logo.svg> | no free license found | no |
 | `national-review.png` | <https://commons.wikimedia.org/wiki/File:National_Review_logo.svg> (recolored from black to the blue #0165b2 the site's header shows) | public domain | no |
 | `nature.png` | <https://commons.wikimedia.org/wiki/File:Nature_journal_logo.svg> | public domain | no |
+| `nbc-chicago.png` | <https://media.nbcchicago.com/2024/08/WMAQ_station_logo_dark.png> | no free license found | no (supplied in white) |
+| `nbc-new-york.png` | <https://media.nbcnewyork.com/2024/08/WNBC_station_logo_dark.png> | no free license found | no (supplied in white) |
 | `new-scientist.png` | <https://commons.wikimedia.org/wiki/File:New_Scientist_logo.svg> | public domain | yes |
 | `new-york-daily-news.png` | <https://www.nydailynews.com/wp-content/uploads/2023/08/New_York_Daily_News_nydredblack-1.svg> (drawn as PNG) | no free license found | no |
 | `new-york-magazine.png` | <https://commons.wikimedia.org/wiki/File:New_York_Magazine_Logo.svg> | public domain | no |
@@ -100,14 +111,18 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `ottawa-citizen.png` | <https://ottawacitizen.com/wp-content/uploads/sites/3/2026/11/OttawaCitizen-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | no |
 | `pbs.png` | not recorded | no free license found | not recorded |
 | `pcmag.png` | <https://www.pcmag.com/images/pcmag.svg> (drawn as PNG) | no free license found | no |
+| `pitchfork.png` | <https://commons.wikimedia.org/wiki/File:Pitchfork_logo.svg> | public domain | yes |
+| `pix11.png` | <https://commons.wikimedia.org/wiki/File:PIX11_2017.svg> | public domain | no |
 | `plos.png` | <https://commons.wikimedia.org/wiki/File:Logo_Plos.svg> | CC BY-SA 4.0 | no |
 | `pnas.png` | <https://commons.wikimedia.org/wiki/File:PNAS_logo_new.svg> | public domain | no |
 | `politico.png` | <https://commons.wikimedia.org/wiki/File:Politico-logo_2024_red.svg> | public domain | no |
+| `polygon.png` | <https://commons.wikimedia.org/wiki/File:Polygon_logo_(2024).svg> | public domain | no |
 | `propublica.png` | <https://www.propublica.org/> (inline SVG) | no free license found | no |
 | `quartz.png` | <https://static.qz.com/quartz-v1.198.0/_next/static/media/quartz-logo.1poxn91047rb6.svg> (the site's header logo, drawn as PNG) | no free license found | yes |
 | `radio-canada.png` | <https://ici.radio-canada.ca/> (inline SVG, gem in the site's red) | no free license found | no |
 | `reason.png` | <https://commons.wikimedia.org/wiki/File:Reason_logo.svg> | public domain | no |
 | `reuters.png` | <https://commons.wikimedia.org/wiki/File:Reuters_logo_2024.svg> | public domain | no |
+| `rolling-stone.png` | <https://www.rollingstone.com/> (inline SVG) | no free license found | no |
 | `rte.png` | <https://www.rte.ie/djstatic/dotie/img/logo-rte-hh-primary.svg> (drawn as PNG, without the "100" of the centenary lockup) | no free license found | no |
 | `salon.png` | <https://commons.wikimedia.org/wiki/File:Salon_logo_2021.svg> | public domain | no |
 | `san-antonio-express-news.png` | <https://commons.wikimedia.org/wiki/File:San_Antonio_Express-News_logo.svg> | public domain | no |
@@ -121,6 +136,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `slate.png` | <https://commons.wikimedia.org/wiki/File:Slate_new_logo.svg> | public domain | no |
 | `south-china-morning-post.png` | <https://commons.wikimedia.org/wiki/File:SCMP_logo.svg> | public domain | no |
 | `south-florida-sun-sentinel.png` | <https://commons.wikimedia.org/wiki/File:South_Florida_Sun-Sentinel_(2020-01-12).svg> | public domain | no |
+| `sports-illustrated.png` | <https://commons.wikimedia.org/wiki/File:Sports_Illustrated_-_official_initial_logo.svg> | public domain | yes |
 | `standardexaminer.png` | not recorded | no free license found | not recorded |
 | `stat.png` | <https://commons.wikimedia.org/wiki/File:Stat_News_logo.svg> | public domain | no |
 | `tampa-bay-times.png` | <https://www.tampabay.com/> (inline SVG) | no free license found | no |
@@ -149,6 +165,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-hill-times.png` | <https://www.hilltimes.com/wp-content/uploads/2022/06/Ht-Logo-gigapixel-1024x181.png.webp> (dark gray lettering turned black; tower unchanged) | no free license found | no |
 | `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
 | `the-hindu.png` | <https://www.thehindu.com/theme/images/th-online/thehindu-logo.svg> (drawn as PNG) | no free license found | no |
+| `the-hollywood-reporter.png` | <https://www.hollywoodreporter.com/> (inline SVG) | no free license found | no |
 | `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
 | `the-information.png` | <https://www.theinformation.com/> (the article page footer's inline SVG: red mark and stacked white name) | no free license found | no |
 | `the-intercept.png` | <https://commons.wikimedia.org/wiki/File:The_Intercept_logo.svg> (wordmark turned white on a solid #111111 box, as the site's article header sets it) | public domain | yes |
@@ -197,8 +214,13 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `utah-news-dispatch.png` | <https://utahnewsdispatch.com/wp-content/uploads/2023/12/UT-News-Dispatch-logo.png> | no free license found | no |
 | `vancouver-sun.png` | <https://vancouversun.com/wp-content/uploads/sites/2/2026/11/VancouverSun-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | no |
 | `vanity-fair.png` | <https://commons.wikimedia.org/wiki/File:Vanity_Fair_logo_(2025,_black).svg> | public domain | yes |
+| `variety.png` | <https://commons.wikimedia.org/wiki/File:Variety_logo.svg> | public domain | no |
 | `vox.png` | <https://www.vox.com/> (inline SVG) | no free license found | no |
 | `washington-examiner.png` | <https://www.washingtonexaminer.com/wp-content/uploads/2026/10/cropped-2023-examinar-logo-comp-1.webp> (saved as PNG) | no free license found | no |
+| `wesh.png` | <https://commons.wikimedia.org/wiki/File:WESH_2_logo_2021.png> | public domain | no |
+| `wfaa.png` | <https://commons.wikimedia.org/wiki/File:WFAA_(2021).svg> | public domain | yes |
+| `wfla.png` | <https://commons.wikimedia.org/wiki/File:WFLA-TV_NBC_8_Tampa,_Florida_logo.svg> | public domain | no |
+| `wgn.png` | <https://commons.wikimedia.org/wiki/File:WGN_9_logo.svg> | public domain | yes (its white numeral left clear) |
 | `winnipeg-free-press.png` | <https://commons.wikimedia.org/wiki/File:The_Free_Press,_Winnipeg_(2025-07-30).svg> | public domain | no |
 | `wired.png` | <https://commons.wikimedia.org/wiki/File:Wired_logo.svg> | public domain | no |
 | `zdnet.png` | <https://www.zdnet.com/> (inline SVG) | no free license found | no |
