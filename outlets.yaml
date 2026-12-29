@@ -1377,8 +1377,6 @@ outlets:
     text: "#02141f"
     logo: logos/the-daily-beast.png
 
-  # Magazines and opinion
-
   Mother Jones:
     domains: [motherjones.com]
     layout: nameplate
@@ -1468,7 +1466,6 @@ outlets:
     accent: "#ff0000"
     text: "#191919"
     logo: logos/jacobin.png
-    logo_size: large
 
   The Christian Science Monitor:
     domains: [csmonitor.com, christiansciencemonitor.com]
@@ -1597,6 +1594,7 @@ outlets:
     background: "#f6f4ef"
     text: "#161613"
     logo: logos/the-free-press.png
+    logo_size: large
 
   Liberal Currents:
     domains: [liberalcurrents.com]
