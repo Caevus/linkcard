@@ -1,6 +1,6 @@
 # Outlets with their own Card design
 
-LinkCard has a Card design for each of these 123 outlets, based on the outlet's own colors and logo.
+LinkCard has a Card design for each of these 146 outlets, based on the outlet's own colors and logo.
 
 **Is your outlet missing?** LinkCard still works with it. The Card uses a general design with the outlet's name, and the site's icon when there is one. To ask for a design, [open an issue](https://github.com/Caevus/linkcard/issues).
 
@@ -40,8 +40,11 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | CTV News | ctvnews.ca |
 | The Daily Beast | thedailybeast.com, dailybeast.com |
 | Daily Herald | heraldextra.com |
+| Daily Mail | dailymail.co.uk, dailymail.com |
+| Daily Mirror | mirror.co.uk |
 | The Dallas Morning News | dallasnews.com, dallasmorningnews.com |
 | The Denver Post | denverpost.com |
+| Der Spiegel | spiegel.de |
 | Deseret News | deseret.com, deseretnews.com |
 | Detroit Free Press | freep.com, detroitfreepress.com |
 | DW | dw.com, dw.de |
@@ -49,6 +52,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Edmonton Journal | edmontonjournal.com |
 | El País | elpais.com, elpais.es |
 | ESPN | espn.com, espn.go.com, espn.co.uk, espn.in, espn.com.au |
+| Euronews | euronews.com |
 | Financial Post | financialpost.com |
 | Financial Times | ft.com |
 | Forbes | forbes.com |
@@ -60,23 +64,30 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Global News | globalnews.ca |
 | The Globe and Mail | theglobeandmail.com, globeandmail.com, theglobeandmail.ca |
 | The Guardian | theguardian.com, guardian.co.uk |
+| Haaretz | haaretz.com |
 | The Hill | thehill.com |
 | The Hill Times | hilltimes.com |
+| The Hindu | thehindu.com |
 | Houston Chronicle | houstonchronicle.com |
 | HuffPost | huffpost.com, huffingtonpost.com, huffingtonpost.co.uk |
 | The Independent | independent.co.uk, the-independent.com |
+| The Irish Times | irishtimes.com |
+| The Japan Times | japantimes.co.jp |
 | KSL | ksl.com, ksltv.com, kslnewsradio.com |
 | KTLA | ktla.com |
 | KUER | kuer.org |
 | KUTV | kutv.com |
+| The Kyiv Independent | kyivindependent.com |
 | La Presse | lapresse.ca |
 | Le Devoir | ledevoir.com, ledevoir.ca |
+| Le Monde | lemonde.fr |
 | Los Angeles Times | latimes.com |
 | Maclean's | macleans.ca |
 | The Mercury News | mercurynews.com, siliconvalley.com |
 | Miami Herald | miamiherald.com |
 | The Minnesota Star Tribune | startribune.com |
 | Montreal Gazette | montrealgazette.com |
+| The Moscow Times | themoscowtimes.com |
 | MS NOW | msnbc.com, ms.now |
 | The Narwhal | thenarwhal.ca |
 | National Geographic | nationalgeographic.com, natgeo.com, nationalgeographic.co.uk, nationalgeographic.fr, nationalgeographic.de, nationalgeographic.es, nationalgeographic.com.es |
@@ -88,8 +99,10 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | New York Post | nypost.com |
 | The New York Times | nytimes.com |
 | The New Yorker | newyorker.com |
+| The New Zealand Herald | nzherald.co.nz |
 | Newsday | newsday.com |
 | Newsweek | newsweek.com |
+| Nikkei Asia | asia.nikkei.com |
 | NPR | npr.org |
 | The Oregonian | oregonlive.com |
 | Orlando Sentinel | orlandosentinel.com |
@@ -101,6 +114,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Province | theprovince.com |
 | Radio-Canada | radio-canada.ca |
 | Reuters | reuters.com, reuters.co.uk |
+| RTÉ | rte.ie |
 | The Sacramento Bee | sacbee.com, sacramentobee.com |
 | The Salt Lake Tribune | sltrib.com |
 | San Antonio Express-News | expressnews.com |
@@ -109,18 +123,27 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Seattle Times | seattletimes.com |
 | Semafor | semafor.com |
 | SFGATE | sfgate.com |
+| Sky News | news.sky.com |
 | Slate | slate.com |
+| South China Morning Post | scmp.com |
 | South Florida Sun Sentinel | sun-sentinel.com, sunsentinel.com |
+| The Standard | standard.co.uk |
 | Standard-Examiner | standard.net |
+| The Straits Times | straitstimes.com |
+| The Sun | thesun.co.uk |
+| The Sydney Morning Herald | smh.com.au |
 | Tampa Bay Times | tampabay.com, sptimes.com |
 | TechCrunch | techcrunch.com |
 | The Telegraph | telegraph.co.uk |
 | The Texas Tribune | texastribune.org |
 | TIME | time.com |
+| The Times | thetimes.com, thetimes.co.uk |
 | The Times of India | timesofindia.indiatimes.com, timesofindia.com |
+| The Times of Israel | timesofisrael.com |
 | Toronto Star | thestar.com, thestar.ca |
 | Toronto Sun | torontosun.com |
 | The Tyee | thetyee.ca |
+| UNITED24 Media | united24media.com |
 | USA Today | usatoday.com |
 | Utah News Dispatch | utahnewsdispatch.com |
 | Vancouver Sun | vancouversun.com |

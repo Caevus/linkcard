@@ -1088,6 +1088,231 @@ outlets:
     text: "#1b1818"
     logo: logos/el-pais.png
 
+  The Times:
+    domains: [thetimes.com, thetimes.co.uk]
+    layout: bar
+    accent: "#01000d"
+    font: news-serif
+    text: "#1d1d1b"
+    logo: logos/the-times.png
+
+  Sky News:
+    domains: [news.sky.com]
+    layout: frame
+    detail: logo-inside
+    accent: "#ff0000"
+    text: "#1f1f1f"
+    logo: logos/sky-news.png
+
+  Daily Mail:
+    domains: [dailymail.co.uk, dailymail.com]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    accent: "#000000"
+    font: neutral-sans
+    text: "#000000"
+    logo: logos/daily-mail.png
+
+  Daily Mirror:
+    domains: [mirror.co.uk]
+    layout: bar
+    accent: "#a92323"
+    font: neutral-sans
+    text: "#262438"
+    logo: logos/daily-mirror.png
+
+  The Sun:
+    domains: [thesun.co.uk]
+    layout: nameplate
+    detail: full-rule
+    accent: "#eb1000"
+    weight: black
+    text: "#000000"
+    logo: logos/the-sun.png
+    logo_size: large
+
+  The Standard:
+    domains: [standard.co.uk]
+    layout: open
+    align: center
+    accent: "#dc062b"
+    font: news-serif
+    text: "#000000"
+    logo: logos/the-standard.png
+    logo_size: large
+
+  The Irish Times:
+    domains: [irishtimes.com]
+    layout: open
+    align: center
+    accent: "#fad165"
+    font: news-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/the-irish-times.png
+    logo_size: large
+
+  RTÉ:
+    domains: [rte.ie]
+    layout: nameplate
+    detail: full-rule
+    accent: "#235bae"
+    font: geometric-sans
+    text: "#0a0a0a"
+    logo: logos/rte.png
+
+  The Sydney Morning Herald:
+    domains: [smh.com.au]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#0a1633"
+    font: news-serif
+    weight: regular
+    text: "#232323"
+    logo: logos/the-sydney-morning-herald.png
+
+  The New Zealand Herald:
+    domains: [nzherald.co.nz]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#000000"
+    font: neutral-sans
+    text: "#151515"
+    logo: logos/the-new-zealand-herald.png
+
+  The Hindu:
+    domains: [thehindu.com]
+    layout: open
+    align: center
+    accent: "#b00020"
+    font: news-serif
+    text: "#000000"
+    logo: logos/the-hindu.png
+    logo_size: large
+
+  South China Morning Post:
+    domains: [scmp.com]
+    layout: nameplate
+    detail: short-underline
+    align: center
+    accent: "#ffca05"
+    font: news-serif
+    text: "#000000"
+    logo: logos/south-china-morning-post.png
+    logo_size: large
+
+  The Japan Times:
+    domains: [japantimes.co.jp]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#c8102e"
+    font: news-serif
+    weight: regular
+    text: "#151515"
+    logo: logos/the-japan-times.png
+    logo_size: large
+
+  Nikkei Asia:
+    domains: [asia.nikkei.com]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#0076bf"
+    font: news-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/nikkei-asia.png
+
+  The Straits Times:
+    domains: [straitstimes.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#0c2850"
+    font: news-serif
+    weight: regular
+    text: "#161616"
+    logo: logos/the-straits-times.png
+
+  Haaretz:
+    domains: [haaretz.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#4b4ef1"
+    font: news-serif
+    text: "#2d2d2d"
+    logo: logos/haaretz.png
+
+  The Times of Israel:
+    domains: [timesofisrael.com]
+    layout: bar
+    accent: "#346f99"
+    text: "#000000"
+    logo: logos/the-times-of-israel.png
+
+  The Kyiv Independent:
+    domains: [kyivindependent.com]
+    layout: open
+    align: center
+    accent: "#0b3cea"
+    font: geometric-sans
+    text: "#000000"
+    logo: logos/the-kyiv-independent.png
+    logo_size: large
+
+  UNITED24 Media:
+    domains: [united24media.com]
+    layout: bar
+    accent: "#000000"
+    font: neutral-sans
+    text: "#000000"
+    logo: logos/united24-media.png
+
+  The Moscow Times:
+    domains: [themoscowtimes.com]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    accent: "#0c419a"
+    font: news-serif
+    weight: regular
+    text: "#08101f"
+    logo: logos/the-moscow-times.png
+    logo_size: large
+
+  Euronews:
+    domains: [euronews.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#0172f0"
+    font: neutral-sans
+    weight: black
+    text: "#1a1b1b"
+    logo: logos/euronews.png
+    logo_size: large
+
+  Le Monde:
+    domains: [lemonde.fr]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#181a1e"
+    font: news-serif
+    text: "#2a303c"
+    logo: logos/le-monde.png
+
+  Der Spiegel:
+    domains: [spiegel.de]
+    layout: bar
+    accent: "#e64415"
+    font: news-serif
+    text: "#000000"
+    logo: logos/der-spiegel.png
+
   # Journals and professional
 
   Nature:
