@@ -61,6 +61,14 @@ export const TYPEFACES = {
     leading: 1.08, tracking: -0.018, weights: { regular: 600, bold: 700, black: 800 },
     black: { leading: 1.05, tracking: -0.025 },
   },
+  // the face of the page's own type, under a name of its own, so that neither changes the other
+  "display-serif": {
+    family: "LinkCard Fraunces", file: "fraunces.woff2", range: "400 700",
+    subsets: [],
+    borrow: ["news-serif", "neutral-sans"],
+    stack: '"LinkCard Fraunces", Georgia, "Times New Roman", serif',
+    leading: 1.08, tracking: -0.012, weights: { regular: 500, bold: 700, black: 700 },
+  },
   "american-sans": {
     family: "LinkCard Libre Franklin", file: "libre-franklin.woff2", range: "700 800",
     subsets: ["latin-ext", "cyrillic", "cyrillic-ext", "vietnamese"],

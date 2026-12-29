@@ -6,7 +6,8 @@
 #   domains        Site domains, such as [example.com]. Subdomains match automatically. Default: none.
 #   layout         nameplate, open, bar, frame, or printed. Default: printed.
 #   detail         An option of the layout; the first one listed is its default:
-#                    nameplate: short-underline, full-rule, double-rule
+#                    nameplate: short-underline, full-rule, double-rule, center-underline (a short rule
+#                               at the center of the Card, wherever the logo is), none (no rule)
 #                    open:      accent-block, none, block-left (the block at the left, for a centered or right logo)
 #                    bar:       plain, dark-edge, light-edge, fine-lines
 #                    frame:     logo-tab, logo-inside
@@ -14,8 +15,8 @@
 #   align          Where the logo sits: left, center, or right. Default: center for printed, left for the others.
 #   headline_align left or center. Default: center when align is center, left otherwise.
 #   accent         Color of the rules, Bar, and Frame. Default: "#2e4a6b" (LinkCard's navy).
-#   font           news-serif, reading-serif, neutral-sans, geometric-sans, or american-sans.
-#                  Default: american-sans.
+#   font           news-serif, reading-serif, neutral-sans, geometric-sans, american-sans, or display-serif
+#                  (Fraunces). Default: american-sans.
 #   weight         Of the headline: regular, bold, or black. Default: bold.
 #   background     Card color. Default: "#ffffff".
 #   text           Headline color. Default: "#121212".

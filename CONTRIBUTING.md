@@ -95,7 +95,7 @@ Write only what differs from the default.
 | `align` | `left`, `center`, `right` | `center` for Printed, `left` for the others | Where the logo sits. |
 | `headline_align` | `left`, `center` | `center` when the logo is centered, `left` otherwise | How the headline is set. |
 | `accent` | A color | `"#2e4a6b"` (navy) | The color of the rules, the Bar, and the Frame. |
-| `font` | `news-serif`, `reading-serif`, `neutral-sans`, `geometric-sans`, `american-sans` | `american-sans` | Typeface of the headline, and of a name set in type. |
+| `font` | `news-serif`, `reading-serif`, `neutral-sans`, `geometric-sans`, `american-sans`, `display-serif` | `american-sans` | Typeface of the headline, and of a name set in type. |
 | `weight` | `regular`, `bold`, `black` | `bold` | Headline weight. |
 | `background` | A color | `"#ffffff"` | Card color. |
 | `text` | A color | `"#121212"` | Headline color. |
@@ -107,7 +107,7 @@ A color is `#` and six hex digits, in quotes.
 
 | Layout | What it looks like | `detail` options (the first is the default) |
 | --- | --- | --- |
-| `nameplate` | Large logo over a rule | `short-underline`, `full-rule`, `double-rule` |
+| `nameplate` | Large logo over a rule | `short-underline`, `full-rule`, `double-rule`, `center-underline` (a short rule at the center of the Card, wherever the logo is), `none` (no rule) |
 | `open` | Small logo on a quiet page, with a line above the footer | `accent-block`, `none`, `block-left` (the block at the left, for a centered or right logo) |
 | `bar` | Logo in a solid accent bar across the top | `plain`, `dark-edge`, `light-edge` (white line, for a Card that is not white), `fine-lines` |
 | `frame` | Accent border around the Card | `logo-tab` (the border widens to hold the logo), `logo-inside` |
@@ -127,7 +127,7 @@ LinkCard shows a logo only when `logo:` names it, and sizes it automatically. It
 
 ## Fonts and alphabets
 
-The fonts in `fonts/` are Google Fonts families, split into a Latin file and one file for each further alphabet. A Card loads only the files that its letters need. A typeface that lacks an alphabet borrows one that has it, for the whole headline or Outlet name. Chinese, Japanese, Korean, Hebrew, and Arabic use the device's fonts. `js/fonts.js` lists what each typeface holds, and `dev/outlets.html` has a sample of each alphabet.
+The fonts in `fonts/` are Google Fonts families, split into a Latin file and one file for each further alphabet. A Card loads only the files that its letters need. A typeface that lacks an alphabet borrows one that has it, for the whole headline or Outlet name. `display-serif` is Fraunces, which the page itself uses too. Only its Latin file is stored, so a text with letters beyond it is set in `news-serif`, or else `neutral-sans`. Chinese, Japanese, Korean, Hebrew, and Arabic use the device's fonts. `js/fonts.js` lists what each typeface holds, and `dev/outlets.html` has a sample of each alphabet.
 
 ## Releasing the extension
 

@@ -13,7 +13,7 @@ export function hostOf(url) {
 
 /** The Layouts, each with its named `detail` options. The first option is the default. */
 const DETAILS = {
-  nameplate: ["short-underline", "full-rule", "double-rule"],
+  nameplate: ["short-underline", "full-rule", "double-rule", "center-underline", "none"],
   open: ["accent-block", "none", "block-left"],
   bar: ["plain", "dark-edge", "light-edge", "fine-lines"],
   frame: ["logo-tab", "logo-inside"],

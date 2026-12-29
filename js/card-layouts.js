@@ -14,7 +14,9 @@ function headline(ctx, article, theme, { top, bottom, bias, maxWidth }) {
   drawHeadline(ctx, theme, fit, top + (bottom - top - fit.height) * bias);
 }
 
-/** Nameplate: a large logo over a rule. */
+const CENTER_RULE = 120; // the width of Nameplate's center underline
+
+/** Nameplate: a large logo over a rule, or alone. */
 async function nameplate(ctx, article, theme, logo) {
   const mark = await outletMark(ctx, article, theme, logo,
     { color: theme.text, surface: theme.background, maxWidth: 700, maxHeight: 98, area: 34000, cap: [51.6, 34] });
@@ -29,10 +31,11 @@ async function nameplate(ctx, article, theme, logo) {
     ctx.fillRect(left, top + down, width, height);
   };
   if (theme.detail === "full-rule") rule(theme.accent, 143, 8);
+  else if (theme.detail === "center-underline") rule(theme.accent, 140, 9, (W - CENTER_RULE) / 2, CENTER_RULE);
   else if (theme.detail === "double-rule") {
     rule(theme.accent, 142, 7);
     rule(theme.accent, 154, 2);
-  } else {
+  } else if (theme.detail !== "none") {
     rule(theme.paleRule, 147, 2);
     rule(theme.accent, 140, 9, x, mark.width);
   }
