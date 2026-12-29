@@ -47,10 +47,11 @@ async function open(ctx, article, theme, logo) {
   // level with the accent block, unless a tall logo needs more room above
   const y = Math.max(77, (mark.needsRoom ? 40 : 30) + mark.height / 2) - mark.height / 2;
   mark.draw(ctx, leftOf(theme, mark.width), y);
-  if (theme.detail === "accent-block") {
-    // opposite the logo; a centered one has no opposite side, so the block takes the right
+  if (theme.detail !== "none") {
+    // opposite the logo; a centered one has no opposite side, so the block takes the right, unless it's block-left
+    const atLeft = theme.align === "right" || (theme.detail === "block-left" && theme.align === "center");
     ctx.fillStyle = theme.accent;
-    ctx.fillRect(theme.align === "right" ? MARGIN : W - MARGIN - 56, 66, 56, 22);
+    ctx.fillRect(atLeft ? MARGIN : W - MARGIN - 56, 66, 56, 22);
   }
   ctx.fillStyle = theme.footRule;
   ctx.fillRect(MARGIN, 518, WIDTH, 1.5); // clears the LinkCard icon by about 24px

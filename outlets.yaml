@@ -7,7 +7,7 @@
 #   layout         nameplate, open, bar, frame, or printed. Default: printed.
 #   detail         An option of the layout; the first one listed is its default:
 #                    nameplate: short-underline, full-rule, double-rule
-#                    open:      accent-block, none
+#                    open:      accent-block, none, block-left (the block at the left, for a centered or right logo)
 #                    bar:       plain, dark-edge, light-edge, fine-lines
 #                    frame:     logo-tab, logo-inside
 #                    printed:   line-beside, line-below
