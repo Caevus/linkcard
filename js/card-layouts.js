@@ -14,7 +14,7 @@ function headline(ctx, article, theme, { top, bottom, bias, maxWidth }) {
   drawHeadline(ctx, theme, fit, top + (bottom - top - fit.height) * bias);
 }
 
-const CENTER_RULE = 120; // the width of Nameplate's center underline
+const CENTER_RULE = 400; // the width of Nameplate's center underline
 
 /** Nameplate: a large logo over a rule, or alone. */
 async function nameplate(ctx, article, theme, logo) {

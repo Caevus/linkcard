@@ -58,7 +58,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `le-devoir.png` | <https://media2.ledevoir.com/images/archip/visuals/logo-desktop.svg> | no free license found | no |
 | `le-monde.png` | <https://commons.wikimedia.org/wiki/File:Le_Monde.svg> | public domain | yes |
 | `liberal-currents.png` | <https://storage.ghost.io/c/b6/39/b6398cfc-5fe8-43f9-bf18-c8ef836a8846/content/images/2026/06/logo@2x-1.png>, the header logo of liberalcurrents.com | no free license found | no |
-| `liberalism-org.png` | <https://liberalism.org/logos/liberalism-wordmark-light.svg> (drawn as PNG) | no free license found | no (supplied in cream, for a dark page) |
+| `liberalism-org.png` | <https://liberalism.org/logos/liberalism-mark-light.svg> and <https://liberalism.org/logos/liberalism-wordmark-light.svg>, set together as in the site's header (drawn as PNG) | no free license found | no (supplied in cream, for a dark page) |
 | `los-angeles-times.png` | <https://commons.wikimedia.org/wiki/File:Los_Angeles_Times_logo.svg> | public domain | no |
 | `macleans.png` | <https://commons.wikimedia.org/wiki/File:Maclean%27s_logo.svg> | public domain | yes |
 | `miami-herald.png` | <https://commons.wikimedia.org/wiki/File:Miami_Herald_logo.svg> | public domain | no |

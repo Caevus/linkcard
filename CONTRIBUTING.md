@@ -107,7 +107,7 @@ A color is `#` and six hex digits, in quotes.
 
 | Layout | What it looks like | `detail` options (the first is the default) |
 | --- | --- | --- |
-| `nameplate` | Large logo over a rule | `short-underline`, `full-rule`, `double-rule`, `center-underline` (a short rule at the center of the Card, wherever the logo is), `none` (no rule) |
+| `nameplate` | Large logo over a rule | `short-underline`, `full-rule`, `double-rule`, `center-underline` (a rule a third as wide as the Card, at its center, wherever the logo is), `none` (no rule) |
 | `open` | Small logo on a quiet page, with a line above the footer | `accent-block`, `none`, `block-left` (the block at the left, for a centered or right logo) |
 | `bar` | Logo in a solid accent bar across the top | `plain`, `dark-edge`, `light-edge` (white line, for a Card that is not white), `fine-lines` |
 | `frame` | Accent border around the Card | `logo-tab` (the border widens to hold the logo), `logo-inside` |
