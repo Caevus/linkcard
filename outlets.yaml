@@ -692,8 +692,7 @@ outlets:
 
   The Atlanta Journal-Constitution:
     domains: [ajc.com, accessatlanta.com]
-    layout: nameplate
-    detail: short-underline
+    layout: open
     align: center
     accent: "#004fff"
     font: news-serif
@@ -753,8 +752,9 @@ outlets:
     layout: nameplate
     detail: short-underline
     align: center
-    accent: "#000000"
-    text: "#000000"
+    accent: "#f6ca15"
+    font: news-serif
+    text: "#2a2a2a"
     logo: logos/the-oregonian.png
 
   The Baltimore Sun:
@@ -770,9 +770,9 @@ outlets:
 
   The Baltimore Banner:
     domains: [thebanner.com, thebaltimorebanner.com]
-    layout: nameplate
-    detail: full-rule
-    accent: "#000000"
+    layout: open
+    accent: "#fc6003"
+    weight: black
     text: "#000000"
     logo: logos/the-baltimore-banner.png
     logo_size: large
@@ -791,7 +791,7 @@ outlets:
     domains: [nydailynews.com]
     layout: open
     align: center
-    accent: "#ec2127"
+    accent: "#32408f"
     font: news-serif
     background: "#fbfbfb"
     text: "#1f1e1c"
@@ -803,7 +803,7 @@ outlets:
     layout: nameplate
     detail: full-rule
     align: center
-    accent: "#303030"
+    accent: "#1665cf"
     font: neutral-sans
     weight: regular
     text: "#303030"
@@ -814,16 +814,17 @@ outlets:
     domains: [sacbee.com, sacramentobee.com]
     layout: printed
     detail: line-below
-    accent: "#000000"
+    accent: "#241f21"
     font: neutral-sans
-    text: "#000000"
+    background: "#f5f7fa"
+    text: "#1f2933"
     logo: logos/the-sacramento-bee.png
     logo_size: large
 
   The San Diego Union-Tribune:
     domains: [sandiegouniontribune.com, utsandiego.com, signonsandiego.com]
-    layout: printed
-    detail: line-beside
+    layout: open
+    align: center
     accent: "#32408f"
     font: news-serif
     background: "#fbfbfb"
