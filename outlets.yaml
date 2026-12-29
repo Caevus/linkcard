@@ -742,7 +742,7 @@ outlets:
     layout: printed
     detail: line-below
     accent: "#00854b"
-    font: reading-serif
+    font: news-serif
     weight: regular
     text: "#0d0d0d"
     logo: logos/the-minnesota-star-tribune.png
