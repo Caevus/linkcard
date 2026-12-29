@@ -1,6 +1,6 @@
 # Outlets with their own Card design
 
-LinkCard has a Card design for each of these 109 outlets, based on the outlet's own colors and logo.
+LinkCard has a Card design for each of these 123 outlets, based on the outlet's own colors and logo.
 
 **Is your outlet missing?** LinkCard still works with it. The Card uses a general design with the outlet's name, and the site's icon when there is one. To ask for a design, [open an issue](https://github.com/Caevus/linkcard/issues).
 
@@ -15,10 +15,14 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | ABC7 New York | abc7ny.com, 7online.com |
 | Al Jazeera | aljazeera.com, aljazeera.net |
 | AP News | apnews.com |
+| The Arizona Republic | azcentral.com |
 | Ars Technica | arstechnica.com, arstechnica.co.uk |
+| The Atlanta Journal-Constitution | ajc.com, accessatlanta.com |
 | The Atlantic | theatlantic.com |
 | Austin American-Statesman | statesman.com, austin360.com |
 | Axios | axios.com |
+| The Baltimore Banner | thebanner.com, thebaltimorebanner.com |
+| The Baltimore Sun | baltimoresun.com |
 | BBC News | bbc.com, bbc.co.uk |
 | Bloomberg | bloomberg.com, bloomberg.co.jp |
 | The Boston Globe | bostonglobe.com |
@@ -32,11 +36,14 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | CityNews | citynews.ca, 680news.com, news1130.com, 660news.com |
 | CNBC | cnbc.com |
 | CNN | cnn.com |
+| The Colorado Sun | coloradosun.com |
 | CTV News | ctvnews.ca |
 | The Daily Beast | thedailybeast.com, dailybeast.com |
 | Daily Herald | heraldextra.com |
 | The Dallas Morning News | dallasnews.com, dallasmorningnews.com |
+| The Denver Post | denverpost.com |
 | Deseret News | deseret.com, deseretnews.com |
+| Detroit Free Press | freep.com, detroitfreepress.com |
 | DW | dw.com, dw.de |
 | The Economist | economist.com |
 | Edmonton Journal | edmontonjournal.com |
@@ -68,6 +75,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Maclean's | macleans.ca |
 | The Mercury News | mercurynews.com, siliconvalley.com |
 | Miami Herald | miamiherald.com |
+| The Minnesota Star Tribune | startribune.com |
 | Montreal Gazette | montrealgazette.com |
 | MS NOW | msnbc.com, ms.now |
 | The Narwhal | thenarwhal.ca |
@@ -76,11 +84,14 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Nature | nature.com |
 | NBC News | nbcnews.com |
 | The New England Journal of Medicine | nejm.org |
+| New York Daily News | nydailynews.com |
 | New York Post | nypost.com |
 | The New York Times | nytimes.com |
 | The New Yorker | newyorker.com |
+| Newsday | newsday.com |
 | Newsweek | newsweek.com |
 | NPR | npr.org |
+| The Oregonian | oregonlive.com |
 | Orlando Sentinel | orlandosentinel.com |
 | Ottawa Citizen | ottawacitizen.com |
 | PBS News | pbs.org |
@@ -90,7 +101,10 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Province | theprovince.com |
 | Radio-Canada | radio-canada.ca |
 | Reuters | reuters.com, reuters.co.uk |
+| The Sacramento Bee | sacbee.com, sacramentobee.com |
 | The Salt Lake Tribune | sltrib.com |
+| San Antonio Express-News | expressnews.com |
+| The San Diego Union-Tribune | sandiegouniontribune.com, utsandiego.com, signonsandiego.com |
 | San Francisco Chronicle | sfchronicle.com |
 | The Seattle Times | seattletimes.com |
 | Semafor | semafor.com |

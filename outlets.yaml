@@ -681,6 +681,156 @@ outlets:
     logo: logos/austin-american-statesman.png
     logo_size: large
 
+  San Antonio Express-News:
+    domains: [expressnews.com]
+    layout: open
+    align: center
+    accent: "#b5060c"
+    text: "#111111"
+    logo: logos/san-antonio-express-news.png
+    logo_size: large
+
+  The Atlanta Journal-Constitution:
+    domains: [ajc.com, accessatlanta.com]
+    layout: nameplate
+    detail: short-underline
+    align: center
+    accent: "#004fff"
+    font: news-serif
+    weight: regular
+    text: "#282828"
+    logo: logos/the-atlanta-journal-constitution.png
+    logo_size: large
+
+  The Arizona Republic:
+    domains: [azcentral.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#303030"
+    font: neutral-sans
+    weight: regular
+    text: "#303030"
+    logo: logos/the-arizona-republic.png
+    logo_size: large
+
+  The Denver Post:
+    domains: [denverpost.com]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    accent: "#7d161e"
+    font: news-serif
+    text: "#0a0908"
+    logo: logos/the-denver-post.png
+    logo_size: large
+
+  The Colorado Sun:
+    domains: [coloradosun.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#0e211f"
+    font: news-serif
+    weight: regular
+    text: "#111111"
+    logo: logos/the-colorado-sun.png
+    logo_size: large
+
+  The Minnesota Star Tribune:
+    domains: [startribune.com]
+    layout: printed
+    detail: line-below
+    accent: "#00854b"
+    font: reading-serif
+    weight: regular
+    text: "#0d0d0d"
+    logo: logos/the-minnesota-star-tribune.png
+    logo_size: large
+
+  The Oregonian:
+    domains: [oregonlive.com]
+    layout: nameplate
+    detail: short-underline
+    align: center
+    accent: "#000000"
+    text: "#000000"
+    logo: logos/the-oregonian.png
+
+  The Baltimore Sun:
+    domains: [baltimoresun.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#1c2551"
+    font: news-serif
+    text: "#0a0908"
+    logo: logos/the-baltimore-sun.png
+    logo_size: large
+
+  The Baltimore Banner:
+    domains: [thebanner.com, thebaltimorebanner.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#000000"
+    text: "#000000"
+    logo: logos/the-baltimore-banner.png
+    logo_size: large
+
+  Newsday:
+    domains: [newsday.com]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#0077c8"
+    font: neutral-sans
+    text: "#000000"
+    logo: logos/newsday.png
+
+  New York Daily News:
+    domains: [nydailynews.com]
+    layout: open
+    align: center
+    accent: "#ec2127"
+    font: news-serif
+    background: "#fbfbfb"
+    text: "#1f1e1c"
+    logo: logos/new-york-daily-news.png
+    logo_size: large
+
+  Detroit Free Press:
+    domains: [freep.com, detroitfreepress.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#303030"
+    font: neutral-sans
+    weight: regular
+    text: "#303030"
+    logo: logos/detroit-free-press.png
+    logo_size: large
+
+  The Sacramento Bee:
+    domains: [sacbee.com, sacramentobee.com]
+    layout: printed
+    detail: line-below
+    accent: "#000000"
+    font: neutral-sans
+    text: "#000000"
+    logo: logos/the-sacramento-bee.png
+    logo_size: large
+
+  The San Diego Union-Tribune:
+    domains: [sandiegouniontribune.com, utsandiego.com, signonsandiego.com]
+    layout: printed
+    detail: line-beside
+    accent: "#32408f"
+    font: news-serif
+    background: "#fbfbfb"
+    text: "#1f1e1c"
+    logo: logos/the-san-diego-union-tribune.png
+    logo_size: large
+
   # Canada
 
   CBC News:

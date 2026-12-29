@@ -29,6 +29,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `ctv-news.png` | <https://commons.wikimedia.org/wiki/File:CTV_News_2019.svg> | public domain | no |
 | `dailyherald.png` | not recorded | no free license found | not recorded |
 | `deseret-news.png` | <https://www.deseret.com/pf/resources/deseretnews/assets/images/pb/primaryLogo.svg?d=415> (drawn as PNG) | no free license found | no |
+| `detroit-free-press.png` | <https://www.freep.com/> (inline SVG) | no free license found | no |
 | `edmonton-journal.png` | <https://edmontonjournal.com/wp-content/uploads/sites/3/2026/11/EdmontonJournal-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | no |
 | `el-pais.png` | <https://commons.wikimedia.org/wiki/File:El_Pa%C3%ADs_logo.svg> | public domain | no |
 | `espn.png` | <https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg> | public domain | yes |
@@ -54,7 +55,9 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `national-geographic.png` | <https://commons.wikimedia.org/wiki/File:Natgeologo.svg> | public domain | no |
 | `national-post.png` | <https://en.wikipedia.org/wiki/File:NatPost_Logo.svg> | no free license found | no |
 | `nature.png` | <https://commons.wikimedia.org/wiki/File:Nature_journal_logo.svg> | public domain | no |
+| `new-york-daily-news.png` | <https://www.nydailynews.com/wp-content/uploads/2023/08/New_York_Daily_News_nydredblack-1.svg> (drawn as PNG) | no free license found | no |
 | `new-york-post.png` | <https://commons.wikimedia.org/wiki/File:New_York_Post_logo.png> | public domain | no |
+| `newsday.png` | <https://www.newsday.com/img/newsdayLogo.svg> (drawn as PNG) | no free license found | no (supplied in white) |
 | `newsweek.png` | <https://commons.wikimedia.org/wiki/File:Newsweek_Logo.svg> | public domain | no |
 | `npr.png` | <https://commons.wikimedia.org/wiki/File:NPR_new_logo.svg> | public domain | no |
 | `orlando-sentinel.png` | <https://www.orlandosentinel.com/wp-content/uploads/2023/03/cropped-Screen_Shot_2023-03-29_at_3.22.03_PM-removebg-preview-1.png> | no free license found | no |
@@ -64,6 +67,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `propublica.png` | <https://www.propublica.org/> (inline SVG) | no free license found | no |
 | `radio-canada.png` | <https://ici.radio-canada.ca/> (inline SVG, gem in the site's red) | no free license found | no |
 | `reuters.png` | <https://commons.wikimedia.org/wiki/File:Reuters_logo_2024.svg> | public domain | no |
+| `san-antonio-express-news.png` | <https://commons.wikimedia.org/wiki/File:San_Antonio_Express-News_logo.svg> | public domain | no |
 | `san-francisco-chronicle.png` | <https://commons.wikimedia.org/wiki/File:San_Francisco_Chronicle_(2019-10-31).svg> | public domain | yes |
 | `semafor.png` | <https://commons.wikimedia.org/wiki/File:Semafor_text_logo.svg> | public domain | no |
 | `sfgate.png` | <https://commons.wikimedia.org/wiki/File:Logo_of_SFGate.svg> | public domain | no |
@@ -72,23 +76,33 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `standardexaminer.png` | not recorded | no free license found | not recorded |
 | `tampa-bay-times.png` | <https://www.tampabay.com/> (inline SVG) | no free license found | no |
 | `tc.png` | not recorded | no free license found | not recorded |
+| `the-arizona-republic.png` | <https://www.azcentral.com/> (inline SVG, the joint azcentral lockup of the site header) | no free license found | no |
+| `the-atlanta-journal-constitution.png` | <https://commons.wikimedia.org/wiki/File:The_Atlanta_Journal-Constitution_Logo.svg> | public domain | no |
 | `the-atlantic.png` | <https://commons.wikimedia.org/wiki/File:The_Atlantic_Logo_11.2019.svg> | public domain | no |
+| `the-baltimore-banner.png` | <https://www.thebanner.com/> (inline SVGs: the square and the wordmark, set as in the header) | no free license found | no |
+| `the-baltimore-sun.png` | <https://commons.wikimedia.org/wiki/File:BaltimoreSun.svg> | public domain | no |
 | `the-boston-globe.png` | <https://commons.wikimedia.org/wiki/File:The_Boston_Globe.svg> | public domain | no |
+| `the-colorado-sun.png` | <https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2024/11/cropped-black-text-transparent-bg.png> | no free license found | no |
 | `the-daily-beast.png` | <https://commons.wikimedia.org/wiki/File:The_Daily_Beast_(logo).svg> | public domain | yes |
 | `the-dallas-morning-news.png` | <https://commons.wikimedia.org/wiki/File:The_Dallas_Morning_News_Logo.svg> | public domain | no |
+| `the-denver-post.png` | <https://commons.wikimedia.org/wiki/File:The_Denver_Post_logo.svg> | public domain | no |
 | `the-economist.png` | <https://commons.wikimedia.org/wiki/File:The_Economist_Logo.svg> | public domain | no |
 | `the-globe-and-mail.png` | <https://www.theglobeandmail.com/> (inline SVG) | no free license found | no |
 | `the-hill-times.png` | <https://www.hilltimes.com/wp-content/uploads/2022/06/Ht-Logo-gigapixel-1024x181.png.webp> (dark gray lettering turned black; tower unchanged) | no free license found | no |
 | `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
 | `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
 | `the-mercury-news.png` | <https://commons.wikimedia.org/wiki/File:The_Mercury_News_(2018-01-24).svg> | public domain | no |
+| `the-minnesota-star-tribune.png` | <https://www.startribune.com/> (inline SVGs: the star and the wordmark, set as in the header) | no free license found | no |
 | `the-narwhal.png` | <https://thenarwhal.ca/wp-content/themes/thenarwhal/assets/img/narwhal-logo-light.svg> (turned black, as the site's homepage shows it) | no free license found | no |
 | `the-new-england-journal-of-medicine.png` | <https://commons.wikimedia.org/wiki/File:The_New_England_Journal_of_Medicine_logo.svg> | public domain | no |
 | `the-new-york-times.png` | <https://commons.wikimedia.org/wiki/File:The_New_York_Times_logo.png> | public domain | no |
 | `the-new-yorker.png` | <https://commons.wikimedia.org/wiki/File:The_New_Yorker_Logo.svg> | public domain | no |
+| `the-oregonian.png` | <https://commons.wikimedia.org/wiki/File:The_Oregonian_logo.svg> | public domain | no |
 | `the-philadelphia-inquirer.png` | <https://commons.wikimedia.org/wiki/File:Inquirer_Nameplate_Black.svg> | public domain | no |
 | `the-province.png` | <https://commons.wikimedia.org/wiki/File:The_Province_(2019-10-31).svg> | public domain | no |
+| `the-sacramento-bee.png` | <https://commons.wikimedia.org/wiki/File:The_Sacramento_Bee_logo.svg> | public domain | no |
 | `the-salt-lake-tribune.png` | <https://commons.wikimedia.org/wiki/File:The-Salt-Lake-Tribune-Logo.svg> | public domain | no |
+| `the-san-diego-union-tribune.png` | <https://www.sandiegouniontribune.com/wp-content/uploads/2024/06/SDUT_logo_black_horizontal.png> | no free license found | no |
 | `the-seattle-times.png` | <https://commons.wikimedia.org/wiki/File:The_Seattle_Times_logo.svg> | public domain | no |
 | `the-telegraph.png` | <https://commons.wikimedia.org/wiki/File:The_Telegraph.svg> | public domain | no |
 | `the-texas-tribune.png` | <https://www.texastribune.org/wp-content/uploads/2025/09/TexasTribuneLogo_horizontal-color.png> | no free license found | no |
