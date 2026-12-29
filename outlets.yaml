@@ -567,9 +567,9 @@ outlets:
     layout: nameplate
     detail: short-underline
     align: center
-    accent: "#1e191a"
+    accent: "#231f20"
     font: news-serif
-    text: "#1e191a"
+    text: "#231f20"
     logo: logos/the-seattle-times.png
 
   San Francisco Chronicle:
@@ -586,7 +586,9 @@ outlets:
   SFGATE:
     domains: [sfgate.com]
     layout: open
-    accent: "#ff1d46"
+    align: center
+    headline_align: left
+    accent: "#6838ed"
     font: geometric-sans
     text: "#000000"
     logo: logos/sfgate.png
@@ -606,8 +608,10 @@ outlets:
     domains: [miamiherald.com]
     layout: printed
     detail: line-below
-    accent: "#0b67b2"
-    font: news-serif
+    accent: "#241f21"
+    font: neutral-sans
+    background: "#f5f7fa"
+    text: "#1f2933"
     logo: logos/miami-herald.png
     logo_size: large
 
