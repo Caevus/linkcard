@@ -1211,7 +1211,6 @@ outlets:
     align: center
     accent: "#c8102e"
     font: news-serif
-    weight: regular
     text: "#151515"
     logo: logos/the-japan-times.png
     logo_size: large
@@ -1233,7 +1232,6 @@ outlets:
     detail: full-rule
     accent: "#0c2850"
     font: news-serif
-    weight: regular
     text: "#161616"
     logo: logos/the-straits-times.png
 
@@ -1250,7 +1248,7 @@ outlets:
   The Times of Israel:
     domains: [timesofisrael.com]
     layout: bar
-    accent: "#346f99"
+    accent: "#0e4e97"
     text: "#000000"
     logo: logos/the-times-of-israel.png
 
