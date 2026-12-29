@@ -8,7 +8,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `abc-news-australia.png` | <https://commons.wikimedia.org/wiki/File:ABC_News_(2017).svg> | public domain | yes |
 | `abc-news.png` | <https://commons.wikimedia.org/wiki/File:ABC_News_logo_2021.svg> | public domain | no |
 | `abc4.png` | <https://www.abc4.com/wp-content/uploads/sites/4/2020/01/cropped-ABC4Logo.png> | no free license found | no |
-| `abc7-new-york.png` | <https://commons.wikimedia.org/wiki/File:WABC-TV_(2021).svg> | public domain | no |
+| `abc7-new-york.png` | <https://cdn.abcotvs.net/abcotv/assets/news/global/images/feature-header/wabc-lg.svg> (drawn as PNG) | no free license found | no |
 | `al-jazeera.png` | <https://commons.wikimedia.org/wiki/File:Aljazeera_eng.svg> | public domain | no |
 | `ap-news.png` | <https://commons.wikimedia.org/wiki/File:Associated_Press_logo_2012.svg> | public domain | no |
 | `ars-technica.png` | <https://commons.wikimedia.org/wiki/File:Ars_Technica_logo_white.svg> | public domain | no |
@@ -31,13 +31,12 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `fox13ut.png` | <https://ewscripps-brightspot.s3.amazonaws.com/24/a4/8e8db4e3481aa736296f1eda4ee7/main-logo.png> | no free license found | no |
 | `france-24.png` | <https://commons.wikimedia.org/wiki/File:France_24_logo_(2013).svg> | public domain | no |
 | `ksl.png` | <https://static.ksl.com/beta/node_modules/ksl-responsive-header/dist/51d664bc63e53f2a4398cf2601a38704.svg> (drawn as PNG) | no free license found | no |
-| `ktla.png` | <https://commons.wikimedia.org/wiki/File:KTLA_CW_2024.svg> | public domain | no |
 | `kuer.jpg` | <https://npr-brightspot.s3.amazonaws.com/37/23/9da7bb7240dda1a000ed249871cc/kuer-26-logo-horizontal-color-1375-350.jpg> | no free license found | no |
 | `kutv.png` | not recorded | no free license found | not recorded |
 | `la-presse.png` | <https://commons.wikimedia.org/wiki/File:2012_logo_for_La_Presse_newspaper.svg> | public domain | no |
 | `los-angeles-times.png` | <https://commons.wikimedia.org/wiki/File:Los_Angeles_Times_logo.svg> | public domain | no |
 | `national-geographic.png` | <https://commons.wikimedia.org/wiki/File:Natgeologo.svg> | public domain | no |
-| `national-post.png` | <https://en.wikipedia.org/wiki/File:NatPost_Logo.svg> | no free license found | yes |
+| `national-post.png` | <https://en.wikipedia.org/wiki/File:NatPost_Logo.svg> | no free license found | no |
 | `nature.png` | <https://commons.wikimedia.org/wiki/File:Nature_journal_logo.svg> | public domain | no |
 | `new-york-post.png` | <https://commons.wikimedia.org/wiki/File:New_York_Post_logo.png> | public domain | no |
 | `newsweek.png` | <https://commons.wikimedia.org/wiki/File:Newsweek_Logo.svg> | public domain | no |

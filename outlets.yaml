@@ -70,11 +70,10 @@ outlets:
 
   AP News:
     domains: [apnews.com]
-    layout: bar
-    accent: "#000000"
+    layout: open
+    detail: none
     font: neutral-sans
     logo: logos/ap-news.png
-    logo_size: large
 
   Reuters:
     domains: [reuters.com, reuters.co.uk]
@@ -546,7 +545,7 @@ outlets:
   National Post:
     domains: [nationalpost.com]
     layout: bar
-    accent: "#000000"
+    accent: "#fecd05"
     font: news-serif
     logo: logos/national-post.png
 
@@ -646,12 +645,11 @@ outlets:
 
   KTLA:
     domains: [ktla.com]
-    layout: nameplate
-    accent: "#ff4300"
-    font: neutral-sans
-    weight: black
-    text: "#000000"
-    logo: logos/ktla.png
+    layout: bar
+    accent: "#113893"
+    font: news-serif
+    background: "#1c1c1c"
+    text: "#ffffff"
 
   ABC7 New York:
     domains: [abc7ny.com, 7online.com]
@@ -660,6 +658,7 @@ outlets:
     font: neutral-sans
     text: "#141618"
     logo: logos/abc7-new-york.png
+    logo_size: large
 
   # Culture and sports
 
