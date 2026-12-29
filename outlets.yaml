@@ -532,6 +532,152 @@ outlets:
     text: "#000000"
     logo: logos/the-boston-globe.png
 
+  Chicago Tribune:
+    domains: [chicagotribune.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#1162a5"
+    font: news-serif
+    text: "#000000"
+    logo: logos/chicago-tribune.png
+
+  Chicago Sun-Times:
+    domains: [suntimes.com, chicagosuntimes.com]
+    layout: open
+    align: center
+    accent: "#d3242c"
+    text: "#2a2a2a"
+    logo: logos/chicago-sun-times.png
+    logo_size: large
+
+  The Philadelphia Inquirer:
+    domains: [inquirer.com, philly.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#000000"
+    font: news-serif
+    weight: regular
+    text: "#222222"
+    logo: logos/the-philadelphia-inquirer.png
+    logo_size: large
+
+  The Seattle Times:
+    domains: [seattletimes.com]
+    layout: nameplate
+    detail: short-underline
+    align: center
+    accent: "#1e191a"
+    font: news-serif
+    text: "#1e191a"
+    logo: logos/the-seattle-times.png
+
+  San Francisco Chronicle:
+    domains: [sfchronicle.com]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#111111"
+    font: reading-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/san-francisco-chronicle.png
+
+  SFGATE:
+    domains: [sfgate.com]
+    layout: open
+    accent: "#ff1d46"
+    font: geometric-sans
+    text: "#000000"
+    logo: logos/sfgate.png
+
+  The Mercury News:
+    domains: [mercurynews.com, siliconvalley.com]
+    layout: nameplate
+    detail: double-rule
+    align: center
+    accent: "#006394"
+    font: news-serif
+    text: "#000000"
+    logo: logos/the-mercury-news.png
+    logo_size: large
+
+  Miami Herald:
+    domains: [miamiherald.com]
+    layout: printed
+    detail: line-below
+    accent: "#0b67b2"
+    font: news-serif
+    logo: logos/miami-herald.png
+    logo_size: large
+
+  Tampa Bay Times:
+    domains: [tampabay.com, sptimes.com]
+    layout: nameplate
+    detail: short-underline
+    align: center
+    accent: "#00785f"
+    text: "#333333"
+    logo: logos/tampa-bay-times.png
+
+  Orlando Sentinel:
+    domains: [orlandosentinel.com]
+    layout: printed
+    detail: line-beside
+    accent: "#156cb4"
+    font: news-serif
+    text: "#000000"
+    logo: logos/orlando-sentinel.png
+
+  South Florida Sun Sentinel:
+    domains: [sun-sentinel.com, sunsentinel.com]
+    layout: printed
+    detail: line-below
+    accent: "#115975"
+    font: news-serif
+    text: "#000000"
+    logo: logos/south-florida-sun-sentinel.png
+    logo_size: large
+
+  The Dallas Morning News:
+    domains: [dallasnews.com, dallasmorningnews.com]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    accent: "#095c97"
+    text: "#000000"
+    logo: logos/the-dallas-morning-news.png
+    logo_size: large
+
+  Houston Chronicle:
+    domains: [houstonchronicle.com]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#1c2146"
+    text: "#000000"
+    logo: logos/houston-chronicle.png
+
+  The Texas Tribune:
+    domains: [texastribune.org]
+    layout: open
+    accent: "#ffc200"
+    font: news-serif
+    text: "#000000"
+    logo: logos/the-texas-tribune.png
+    logo_size: large
+
+  Austin American-Statesman:
+    domains: [statesman.com, austin360.com]
+    layout: nameplate
+    detail: short-underline
+    align: center
+    accent: "#104c9c"
+    text: "#000000"
+    logo: logos/austin-american-statesman.png
+    logo_size: large
+
   # Canada
 
   CBC News:

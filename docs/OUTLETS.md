@@ -1,6 +1,6 @@
 # Outlets with their own Card design
 
-LinkCard has a Card design for each of these 94 outlets, based on the outlet's own colors and logo.
+LinkCard has a Card design for each of these 109 outlets, based on the outlet's own colors and logo.
 
 **Is your outlet missing?** LinkCard still works with it. The Card uses a general design with the outlet's name, and the site's icon when there is one. To ask for a design, [open an issue](https://github.com/Caevus/linkcard/issues).
 
@@ -17,6 +17,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | AP News | apnews.com |
 | Ars Technica | arstechnica.com, arstechnica.co.uk |
 | The Atlantic | theatlantic.com |
+| Austin American-Statesman | statesman.com, austin360.com |
 | Axios | axios.com |
 | BBC News | bbc.com, bbc.co.uk |
 | Bloomberg | bloomberg.com, bloomberg.co.jp |
@@ -26,12 +27,15 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Canada's National Observer | nationalobserver.com |
 | CBC News | cbc.ca |
 | CBS News | cbsnews.com |
+| Chicago Sun-Times | suntimes.com, chicagosuntimes.com |
+| Chicago Tribune | chicagotribune.com |
 | CityNews | citynews.ca, 680news.com, news1130.com, 660news.com |
 | CNBC | cnbc.com |
 | CNN | cnn.com |
 | CTV News | ctvnews.ca |
 | The Daily Beast | thedailybeast.com, dailybeast.com |
 | Daily Herald | heraldextra.com |
+| The Dallas Morning News | dallasnews.com, dallasmorningnews.com |
 | Deseret News | deseret.com, deseretnews.com |
 | DW | dw.com, dw.de |
 | The Economist | economist.com |
@@ -51,6 +55,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Guardian | theguardian.com, guardian.co.uk |
 | The Hill | thehill.com |
 | The Hill Times | hilltimes.com |
+| Houston Chronicle | houstonchronicle.com |
 | HuffPost | huffpost.com, huffingtonpost.com, huffingtonpost.co.uk |
 | The Independent | independent.co.uk, the-independent.com |
 | KSL | ksl.com, ksltv.com, kslnewsradio.com |
@@ -61,6 +66,8 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Le Devoir | ledevoir.com, ledevoir.ca |
 | Los Angeles Times | latimes.com |
 | Maclean's | macleans.ca |
+| The Mercury News | mercurynews.com, siliconvalley.com |
+| Miami Herald | miamiherald.com |
 | Montreal Gazette | montrealgazette.com |
 | MS NOW | msnbc.com, ms.now |
 | The Narwhal | thenarwhal.ca |
@@ -74,19 +81,27 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The New Yorker | newyorker.com |
 | Newsweek | newsweek.com |
 | NPR | npr.org |
+| Orlando Sentinel | orlandosentinel.com |
 | Ottawa Citizen | ottawacitizen.com |
 | PBS News | pbs.org |
+| The Philadelphia Inquirer | inquirer.com, philly.com |
 | Politico | politico.com, politico.eu |
 | ProPublica | propublica.org |
 | The Province | theprovince.com |
 | Radio-Canada | radio-canada.ca |
 | Reuters | reuters.com, reuters.co.uk |
 | The Salt Lake Tribune | sltrib.com |
+| San Francisco Chronicle | sfchronicle.com |
+| The Seattle Times | seattletimes.com |
 | Semafor | semafor.com |
+| SFGATE | sfgate.com |
 | Slate | slate.com |
+| South Florida Sun Sentinel | sun-sentinel.com, sunsentinel.com |
 | Standard-Examiner | standard.net |
+| Tampa Bay Times | tampabay.com, sptimes.com |
 | TechCrunch | techcrunch.com |
 | The Telegraph | telegraph.co.uk |
+| The Texas Tribune | texastribune.org |
 | TIME | time.com |
 | The Times of India | timesofindia.indiatimes.com, timesofindia.com |
 | Toronto Star | thestar.com, thestar.ca |
