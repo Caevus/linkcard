@@ -25,9 +25,15 @@ export function guessHeadline(url) {
   if (!segs.length) return "";
   let last = segs[segs.length - 1];
   try { last = decodeURIComponent(last); } catch { /* keep raw */ }
-  const words = last.replace(/\.\w+$/, "").split("-");
-  while (words.length && /^(?=.*\d)[0-9a-f]{8,}$/.test(words[words.length - 1])) words.pop();
-  const text = words.join(" ").trim();
+  let text;
+  if (last.includes("_")) {
+    // Underscores mark spaces (Wikipedia style); hyphens and periods are kept.
+    text = last.replace(/_/g, " ").trim();
+  } else {
+    const words = last.replace(/\.\w+$/, "").split("-");
+    while (words.length && /^(?=.*\d)[0-9a-f]{8,}$/.test(words[words.length - 1])) words.pop();
+    text = words.join(" ").trim();
+  }
   return text.charAt(0).toUpperCase() + text.slice(1);
 }
 
