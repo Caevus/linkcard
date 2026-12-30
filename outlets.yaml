@@ -2306,8 +2306,7 @@ outlets:
     layout: bar
     accent: "#1b1b1b"
     font: neutral-sans
-    background: "#252934"
-    text: "#ffffff"
+    text: "#252934"
     logo: logos/gamesradar.png
 
   # Satire
