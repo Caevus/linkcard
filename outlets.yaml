@@ -1768,6 +1768,7 @@ outlets:
   The Intercept:
     domains: [theintercept.com]
     layout: open
+    headline_case: upper
     accent: "#6653ff"
     weight: black
     text: "#111111"
@@ -1891,6 +1892,7 @@ outlets:
     detail: full-rule
     align: center
     headline_align: left
+    headline_case: upper
     accent: "#ff5500"
     text: "#111111"
     logo: logos/breitbart.png
