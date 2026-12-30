@@ -2318,13 +2318,14 @@ outlets:
 
   The Onion:
     domains: [theonion.com]
-    layout: bar
+    layout: nameplate
+    detail: double-rule
     align: center
     headline_align: left
-    accent: "#ffffff"
+    accent: "#006b3a"
     font: news-serif
-    background: "#000000"
-    text: "#ffffff"
+    weight: black
+    text: "#000000"
     logo: logos/the-onion.png
 
   The Beaverton:
