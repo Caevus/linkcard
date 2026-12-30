@@ -70,6 +70,7 @@ const STORED = "linkcard-dev-headline-length";
 const STORED_SHOWN = "linkcard-dev-outlets-shown";
 const LIVE = "https://caevus.github.io/linkcard/outlets.yaml";
 const DATE = "November 9, 2026";
+const REVISED = `Revised ${DATE}`; // the date of an info page
 const $ = (id) => document.getElementById(id);
 
 /* ---------- placeholder headlines: absurd on purpose, so that none reads as news ---------- */
@@ -450,7 +451,10 @@ try {
   });
   registry.outlets.forEach(({ name, domains }) => {
     const domain = (domains[0] ?? "").replace(/^\*\./, "example.");
-    addCard("listed", name, registry.specFor(name, domain), (n) => ({ outlet: name, headline: headline(name, n), date: DATE, domain }));
+    const spec = registry.specFor(name, domain);
+    const icon = spec.siteIcon && !spec.logo ? siteIcon(96) : undefined; // as a real page would bring one
+    const date = registry.typeFor(domain) === "info" ? REVISED : DATE;
+    addCard("listed", name, spec, (n) => ({ outlet: name, headline: headline(name, n), date, domain, icon }));
   });
   await offerSwitch();
   onLate(drawAll);
