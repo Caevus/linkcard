@@ -2409,7 +2409,7 @@ outlets:
   Wikipedia:
     domains: [wikipedia.org]
     type: info
-    layout: nameplate
+    align: left
     accent: "#3366cc"
     font: reading-serif
     weight: regular
