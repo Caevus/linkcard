@@ -1487,12 +1487,10 @@ outlets:
   Harvard Business Review:
     domains: [hbr.org]
     layout: open
-    detail: none
-    align: center
-    headline_align: left
-    font: display-serif
+    accent: "#dc0000"
+    font: news-serif
     weight: regular
-    text: "#000000"
+    text: "#282828"
     logo: logos/harvard-business-review.png
     logo_size: large
 
