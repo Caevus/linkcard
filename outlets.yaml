@@ -523,6 +523,38 @@ outlets:
     font: geometric-sans
     logo: logos/utah-news-dispatch.png
 
+  # US national
+
+  NewsNation:
+    domains: [newsnationnow.com]
+    layout: bar
+    detail: light-edge
+    accent: "#000000"
+    font: news-serif
+    background: "#1c1c1c"
+    text: "#ffffff"
+    logo: logos/newsnation.png
+
+  Jewish Insider:
+    domains: [jewishinsider.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#c02607"
+    font: news-serif
+    text: "#333333"
+    logo: logos/jewish-insider.png
+
+  Stars and Stripes:
+    domains: [stripes.com]
+    layout: open
+    align: center
+    headline_align: left
+    accent: "#0472e3"
+    font: news-serif
+    text: "#111111"
+    logo: logos/stars-and-stripes.png
+    logo_size: large
+
   # US metro and regional
 
   The Boston Globe:
@@ -1062,6 +1094,18 @@ outlets:
     text: "#252121"
     logo: logos/the-hill-times.png
 
+  The Hub:
+    domains: [thehub.ca]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    headline_align: left
+    accent: "#042a79"
+    font: display-serif
+    weight: regular
+    text: "#101c38"
+    logo: logos/the-hub.png
+
   # International
 
   ABC News (Australia):
@@ -1322,6 +1366,43 @@ outlets:
     background: "#1f1e1c"
     text: "#ffffff"
     logo: logos/der-spiegel.png
+
+  Euromaidan Press:
+    domains: [euromaidanpress.com]
+    layout: bar
+    accent: "#ffffff"
+    font: neutral-sans
+    background: "#000000"
+    text: "#ffffff"
+    logo: logos/euromaidan-press.png
+    logo_size: large
+
+  The Jerusalem Post:
+    domains: [jpost.com]
+    layout: open
+    accent: "#cb133e"
+    font: news-serif
+    weight: regular
+    text: "#000000"
+    logo: logos/the-jerusalem-post.png
+    logo_size: large
+
+  Metro:
+    domains: [metro.co.uk]
+    layout: bar
+    accent: "#000000"
+    font: neutral-sans
+    weight: black
+    text: "#000000"
+    logo: logos/metro.png
+
+  Vatican News:
+    domains: [vaticannews.va]
+    layout: bar
+    accent: "#cc0000"
+    font: neutral-sans
+    text: "#373737"
+    logo: logos/vatican-news.png
 
   # Journals and professional
 
@@ -2215,3 +2296,76 @@ outlets:
     text: "#181818"
     logo: logos/polygon.png
     logo_size: large
+
+  PC Gamer:
+    domains: [pcgamer.com]
+    layout: bar
+    accent: "#1b1b1b"
+    background: "#ededed"
+    text: "#333333"
+    logo: logos/pc-gamer.png
+
+  GamesRadar+:
+    domains: [gamesradar.com]
+    layout: bar
+    accent: "#1b1b1b"
+    font: neutral-sans
+    background: "#252934"
+    text: "#ffffff"
+    logo: logos/gamesradar.png
+
+  # Satire
+
+  The Onion:
+    domains: [theonion.com]
+    layout: bar
+    align: center
+    headline_align: left
+    accent: "#ffffff"
+    font: news-serif
+    background: "#000000"
+    text: "#ffffff"
+    logo: logos/the-onion.png
+
+  The Beaverton:
+    domains: [thebeaverton.com]
+    layout: open
+    align: center
+    headline_align: left
+    accent: "#cd2027"
+    font: news-serif
+    weight: regular
+    text: "#222222"
+    logo: logos/the-beaverton.png
+    logo_size: large
+
+  The Babylon Bee:
+    domains: [babylonbee.com]
+    layout: open
+    accent: "#fbb03b"
+    font: reading-serif
+    text: "#18181b"
+    logo: logos/the-babylon-bee.png
+    logo_size: large
+
+  ClickHole:
+    domains: [clickhole.com]
+    layout: frame
+    detail: logo-inside
+    accent: "#ff6701"
+    font: neutral-sans
+    text: "#000000"
+    logo: logos/clickhole.png
+
+  Hard Drive:
+    domains: [hard-drive.net]
+    layout: nameplate
+    detail: full-rule
+    align: center
+    headline_align: left
+    accent: "#5c23a9"
+    font: neutral-sans
+    weight: black
+    background: "#1a1a1a"
+    text: "#ffffff"
+    logo: logos/hard-drive.png

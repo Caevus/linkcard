@@ -31,6 +31,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `chicago-sun-times.png` | <https://cst.brightspotcdn.com/a7/da/9a739da544a698cdb98e1b1c5f27/ctimes-logo.svg> (drawn as PNG) | no free license found | no |
 | `chicago-tribune.png` | <https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Logo.svg> | public domain | no |
 | `citynews.png` | <https://toronto.citynews.ca/wp-content/themes/citynews-2023/src/images/CityNews_Everywhere_White.svg> | no free license found | already white |
+| `clickhole.png` | <https://www.clickhole.com/wp-content/uploads/2026/07/logo.png> | no free license found | no |
 | `cnbc.png` | not recorded | no free license found | not recorded |
 | `cnet.png` | <https://commons.wikimedia.org/wiki/File:CNET_(2022).svg> | public domain | no |
 | `cnn.png` | <https://commons.wikimedia.org/wiki/File:CNN_(White).svg> | public domain | no |
@@ -49,6 +50,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `engadget.png` | <https://commons.wikimedia.org/wiki/File:Engadget-logo.svg> | public domain | no |
 | `entertainment-weekly.png` | <https://commons.wikimedia.org/wiki/File:Entertainment_Weekly_logo.svg> | public domain | no |
 | `espn.png` | <https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg> | public domain | yes |
+| `euromaidan-press.png` | <https://commons.wikimedia.org/wiki/File:Euromaidan_Press.png> | public domain | no |
 | `euronews.png` | <https://commons.wikimedia.org/wiki/File:Euronews_Logo_2025.svg> | public domain | no |
 | `fast-company.png` | <https://commons.wikimedia.org/wiki/File:FC_logo_transparent.png> | CC0 (public domain dedication) | no |
 | `financial-post.png` | <https://commons.wikimedia.org/wiki/File:Financial_Post.png> | public domain | no |
@@ -59,9 +61,11 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `fox-news.png` | <https://commons.wikimedia.org/wiki/File:Fox_News_Media_Logo.svg> (lettering cut out) | public domain | yes |
 | `fox13ut.png` | <https://ewscripps-brightspot.s3.amazonaws.com/24/a4/8e8db4e3481aa736296f1eda4ee7/main-logo.png> | no free license found | no |
 | `france-24.png` | <https://commons.wikimedia.org/wiki/File:France_24_logo_(2013).svg> | public domain | no |
+| `gamesradar.png` | <https://www.gamesradar.com/> (inline SVG) | no free license found | no |
 | `gizmodo.png` | <https://commons.wikimedia.org/wiki/File:Gizmodo_logo.svg> | public domain | no |
 | `global-news.png` | <https://commons.wikimedia.org/wiki/File:Global_News_(2022).svg> | public domain | no |
 | `haaretz.png` | <https://www.haaretz.com/> (inline SVGs of the English header: the blue circle and the wordmark) | no free license found | no |
+| `hard-drive.png` | <https://hard-drive.net/wp-content/uploads/sites/10/2025/11/HD-logo-white.png> | no free license found | no (supplied in white) |
 | `harpers-magazine.png` | <https://commons.wikimedia.org/wiki/File:Harper%27s_Magazine_logo.svg> | public domain | no |
 | `harvard-business-review.png` | <https://en.wikipedia.org/wiki/File:Harvard_Business_Review_logo_2024.png> | public domain (label on English Wikipedia) | no |
 | `houston-chronicle.png` | <https://www.houstonchronicle.com/> (inline SVG, in the white of the site header) | no free license found | already white |
@@ -71,6 +75,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `inside-higher-ed.png` | <https://www.insidehighered.com/themes/custom/ihe/logo.svg> (drawn as PNG) | no free license found | no (supplied for a dark header) |
 | `jacobin.png` | <https://commons.wikimedia.org/wiki/File:Jacobin_Logo.svg> | public domain | yes |
 | `jama.png` | <https://cdn.jamanetwork.com/UI/app/svg/journals/jama-logo-rgb-tight-crop.svg> (link given by the owner; drawn as a PNG) | no free license found | no |
+| `jewish-insider.png` | <https://image.jewishinsider.com/wp-content/uploads/2019/05/18185648/ji-logo-color.png> | no free license found | no |
 | `khou.png` | <https://www.khou.com/assets/shared-images/logos/khou.png> | no free license found | no |
 | `ksl.png` | <https://static.ksl.com/beta/node_modules/ksl-responsive-header/dist/51d664bc63e53f2a4398cf2601a38704.svg> (drawn as PNG) | no free license found | no |
 | `ktla.png` | <https://ktla.com/wp-content/uploads/sites/4/2023/01/KTLA-LOGO_LAS-VERY-OWN-logo.png> | no free license found | no |
@@ -89,6 +94,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `los-angeles-times.png` | <https://commons.wikimedia.org/wiki/File:Los_Angeles_Times_logo.svg> | public domain | no |
 | `macleans.png` | <https://commons.wikimedia.org/wiki/File:Maclean%27s_logo.svg> | public domain | yes |
 | `marketwatch.png` | <https://www.marketwatch.com/> (header SVG supplied by the owner; `currentColor` set to the header's green, #33ff00) | no free license found | no |
+| `metro.png` | <https://metro.co.uk/> (inline SVG) | no free license found | yes |
 | `miami-herald.png` | <https://commons.wikimedia.org/wiki/File:Miami_Herald_logo.svg> | public domain | no |
 | `mit-technology-review.png` | <https://www.technologyreview.com/> (inline SVG) | no free license found | yes |
 | `montreal-gazette.png` | <https://commons.wikimedia.org/wiki/File:Montreal_gazette_logo.svg> | public domain | no |
@@ -104,12 +110,14 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `new-york-magazine.png` | <https://commons.wikimedia.org/wiki/File:New_York_Magazine_Logo.svg> | public domain | no |
 | `new-york-post.png` | <https://commons.wikimedia.org/wiki/File:New_York_Post_logo.png> | public domain | no |
 | `newsday.png` | <https://www.newsday.com/img/newsdayLogo.svg> (drawn as PNG) | no free license found | no (supplied in white) |
+| `newsnation.png` | <https://commons.wikimedia.org/wiki/File:NewsNation_logo.svg> | public domain | yes |
 | `newsweek.png` | <https://commons.wikimedia.org/wiki/File:Newsweek_Logo.svg> | public domain | no |
 | `nikkei-asia.png` | <https://asia.nikkei.com/> (inline SVG of the header) | no free license found | no (supplied in white) |
 | `npr.png` | <https://commons.wikimedia.org/wiki/File:NPR_new_logo.svg> | public domain | no |
 | `orlando-sentinel.png` | <https://www.orlandosentinel.com/wp-content/uploads/2023/03/cropped-Screen_Shot_2023-03-29_at_3.22.03_PM-removebg-preview-1.png> | no free license found | no |
 | `ottawa-citizen.png` | <https://ottawacitizen.com/wp-content/uploads/sites/3/2026/11/OttawaCitizen-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | no |
 | `pbs.png` | not recorded | no free license found | not recorded |
+| `pc-gamer.png` | <https://www.pcgamer.com/> (inline SVG) | no free license found | no |
 | `pcmag.png` | <https://www.pcmag.com/images/pcmag.svg> (drawn as PNG) | no free license found | no |
 | `pitchfork.png` | <https://commons.wikimedia.org/wiki/File:Pitchfork_logo.svg> | public domain | yes |
 | `pix11.png` | <https://pix11.com/wp-content/uploads/sites/25/2021/02/PIX11_White_600x248.png> | no free license found | no |
@@ -138,6 +146,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `south-florida-sun-sentinel.png` | <https://commons.wikimedia.org/wiki/File:South_Florida_Sun-Sentinel_(2020-01-12).svg> | public domain | no |
 | `sports-illustrated.png` | <https://commons.wikimedia.org/wiki/File:Sports_Illustrated_-_official_initial_logo.svg> | public domain | yes |
 | `standardexaminer.png` | not recorded | no free license found | not recorded |
+| `stars-and-stripes.png` | <https://www.stripes.com/theme/images/stripes-logo-black.svg> (drawn as PNG) | no free license found | no |
 | `stat.png` | <https://commons.wikimedia.org/wiki/File:Stat_News_logo.svg> | public domain | no |
 | `tampa-bay-times.png` | <https://www.tampabay.com/> (inline SVG) | no free license found | no |
 | `tc.png` | not recorded | no free license found | not recorded |
@@ -145,8 +154,10 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-arizona-republic.png` | <https://www.azcentral.com/> (inline SVG, the joint azcentral lockup of the site header) | no free license found | no |
 | `the-atlanta-journal-constitution.png` | <https://commons.wikimedia.org/wiki/File:The_Atlanta_Journal-Constitution_Logo.svg> | public domain | no |
 | `the-atlantic.png` | <https://commons.wikimedia.org/wiki/File:The_Atlantic_Logo_11.2019.svg> | public domain | no |
+| `the-babylon-bee.png` | <https://babylonbee.com/bee/img/logo.png> | no free license found | no |
 | `the-baltimore-banner.png` | <https://www.thebanner.com/> (inline SVGs: the square and the wordmark, set as in the header) | no free license found | no |
 | `the-baltimore-sun.png` | <https://commons.wikimedia.org/wiki/File:BaltimoreSun.svg> | public domain | no |
+| `the-beaverton.png` | <https://www.thebeaverton.com/wp-content/uploads/2016/08/new_head.png> | no free license found | no |
 | `the-bmj.png` | <https://www.bmj.com/_next/image?url=%2Fnext-resources%2Fthebmj-logo-large.png&w=110&q=75> (link given by the owner; 110x40, white in its own blue box) | no free license found | no (supplied in white) |
 | `the-boston-globe.png` | <https://commons.wikimedia.org/wiki/File:The_Boston_Globe.svg> | public domain | no |
 | `the-bulwark.png` | <https://www.thebulwark.com/img/design_templates/thebulwark/thebulwark-logo.svg> (drawn as PNG) | no free license found | no |
@@ -166,11 +177,13 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-hill.png` | <https://commons.wikimedia.org/wiki/File:The_Hill_logo_(blue_horizontal).svg> | public domain | no |
 | `the-hindu.png` | <https://www.thehindu.com/theme/images/th-online/thehindu-logo.svg> (drawn as PNG) | no free license found | no |
 | `the-hollywood-reporter.png` | <https://www.hollywoodreporter.com/> (inline SVG) | no free license found | no |
+| `the-hub.png` | <https://thehub.ca/wp-content/themes/the-hub-2024/images/logo.svg> (the blue one of its three flags, drawn as PNG) | no free license found | no |
 | `the-independent.png` | <https://en.wikipedia.org/wiki/File:The_Independent_news_logo.svg> | no free license found | no |
 | `the-information.png` | <https://www.theinformation.com/> (the article page footer's inline SVG: red mark and stacked white name) | no free license found | no |
 | `the-intercept.png` | <https://commons.wikimedia.org/wiki/File:The_Intercept_logo.svg> (wordmark turned white on a solid #111111 box, as the site's article header sets it) | public domain | yes |
 | `the-irish-times.png` | <https://commons.wikimedia.org/wiki/File:The_Irish_Times_logo.svg> | public domain | yes |
 | `the-japan-times.png` | <https://commons.wikimedia.org/wiki/File:The-japan-times-logo.svg> | public domain | no |
+| `the-jerusalem-post.png` | <https://www.jpost.com/assets/jp-logo.png> | no free license found | no |
 | `the-kyiv-independent.png` | <https://kyivindependent.com/assets/images/logo.svg> (drawn as PNG) | no free license found | no |
 | `the-lancet.png` | <https://commons.wikimedia.org/wiki/File:The_Lancet_logo.svg> | public domain | no |
 | `the-mercury-news.png` | <https://commons.wikimedia.org/wiki/File:The_Mercury_News_(2018-01-24).svg> | public domain | no |
@@ -183,6 +196,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-new-york-times.png` | <https://commons.wikimedia.org/wiki/File:The_New_York_Times_logo.png> | public domain | no |
 | `the-new-yorker.png` | <https://commons.wikimedia.org/wiki/File:The_New_Yorker_Logo.svg> | public domain | no |
 | `the-new-zealand-herald.png` | <https://www.nzherald.co.nz/pf/resources/logos/default.svg> (drawn as PNG) | no free license found | no (supplied in white) |
+| `the-onion.png` | <https://theonion.com/wp-content/uploads/2024/07/site-logo.svg> (drawn as PNG) | no free license found | no |
 | `the-oregonian.png` | <https://commons.wikimedia.org/wiki/File:The_Oregonian_logo.svg> | public domain | no |
 | `the-philadelphia-inquirer.png` | <https://commons.wikimedia.org/wiki/File:Inquirer_Nameplate_Black.svg> | public domain | no |
 | `the-province.png` | <https://commons.wikimedia.org/wiki/File:The_Province_(2019-10-31).svg> | public domain | no |
@@ -215,6 +229,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `vancouver-sun.png` | <https://vancouversun.com/wp-content/uploads/sites/2/2026/11/VancouverSun-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | no |
 | `vanity-fair.png` | <https://commons.wikimedia.org/wiki/File:Vanity_Fair_logo_(2025,_black).svg> | public domain | yes |
 | `variety.png` | <https://commons.wikimedia.org/wiki/File:Variety_logo.svg> | public domain | no |
+| `vatican-news.png` | <https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/vatican-news-header-white.png> | no free license found | no (supplied in white) |
 | `vox.png` | <https://www.vox.com/> (inline SVG) | no free license found | no |
 | `washington-examiner.png` | <https://www.washingtonexaminer.com/wp-content/uploads/2026/10/cropped-2023-examinar-logo-comp-1.webp> (saved as PNG) | no free license found | no |
 | `wesh.png` | <https://commons.wikimedia.org/wiki/File:WESH_2_logo_2021.png> | public domain | no |

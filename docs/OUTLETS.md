@@ -1,6 +1,6 @@
 # Outlets with their own Card design
 
-LinkCard has a Card design for each of these 227 outlets, based on the outlet's own colors and logo.
+LinkCard has a Card design for each of these 242 outlets, based on the outlet's own colors and logo.
 
 **Is your outlet missing?** LinkCard still works with it. The Card uses a general design with the outlet's name, and the site's icon when there is one. To ask for a design, [open an issue](https://github.com/Caevus/linkcard/issues).
 
@@ -25,10 +25,12 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Atlantic | theatlantic.com |
 | Austin American-Statesman | statesman.com, austin360.com |
 | Axios | axios.com |
+| The Babylon Bee | babylonbee.com |
 | The Baltimore Banner | thebanner.com, thebaltimorebanner.com |
 | The Baltimore Sun | baltimoresun.com |
 | Barron's | barrons.com |
 | BBC News | bbc.com, bbc.co.uk |
+| The Beaverton | thebeaverton.com |
 | Billboard | billboard.com |
 | Bloomberg | bloomberg.com, bloomberg.co.jp |
 | The BMJ | bmj.com |
@@ -46,6 +48,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Christian Science Monitor | csmonitor.com, christiansciencemonitor.com |
 | The Chronicle of Higher Education | chronicle.com |
 | CityNews | citynews.ca, 680news.com, news1130.com, 660news.com |
+| ClickHole | clickhole.com |
 | CNBC | cnbc.com |
 | CNET | cnet.com |
 | CNN | cnn.com |
@@ -73,6 +76,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Engadget | engadget.com |
 | Entertainment Weekly | ew.com |
 | ESPN | espn.com, espn.go.com, espn.co.uk, espn.in, espn.com.au |
+| Euromaidan Press | euromaidanpress.com |
 | Euronews | euronews.com |
 | Fast Company | fastcompany.com |
 | Financial Post | financialpost.com |
@@ -85,11 +89,13 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Fox News | foxnews.com |
 | France 24 | france24.com |
 | The Free Press | thefp.com, commonsense.news |
+| GamesRadar+ | gamesradar.com |
 | Gizmodo | gizmodo.com |
 | Global News | globalnews.ca |
 | The Globe and Mail | theglobeandmail.com, globeandmail.com, theglobeandmail.ca |
 | The Guardian | theguardian.com, guardian.co.uk |
 | Haaretz | haaretz.com |
+| Hard Drive | hard-drive.net |
 | Harper's Magazine | harpers.org |
 | Harvard Business Review | hbr.org |
 | The Hill | thehill.com |
@@ -97,6 +103,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Hindu | thehindu.com |
 | The Hollywood Reporter | hollywoodreporter.com |
 | Houston Chronicle | houstonchronicle.com |
+| The Hub | thehub.ca |
 | HuffPost | huffpost.com, huffingtonpost.com, huffingtonpost.co.uk |
 | IEEE Spectrum | spectrum.ieee.org |
 | IGN | ign.com |
@@ -109,6 +116,8 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Jacobin | jacobin.com, jacobinmag.com |
 | JAMA | jamanetwork.com |
 | The Japan Times | japantimes.co.jp |
+| The Jerusalem Post | jpost.com |
+| Jewish Insider | jewishinsider.com |
 | KHOU | khou.com |
 | KSL | ksl.com, ksltv.com, kslnewsradio.com |
 | KTLA | ktla.com |
@@ -130,6 +139,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Maclean's | macleans.ca |
 | MarketWatch | marketwatch.com |
 | The Mercury News | mercurynews.com, siliconvalley.com |
+| Metro | metro.co.uk |
 | Miami Herald | miamiherald.com |
 | The Minnesota Star Tribune | startribune.com |
 | MIT Technology Review | technologyreview.com |
@@ -156,13 +166,16 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The New Yorker | newyorker.com |
 | The New Zealand Herald | nzherald.co.nz |
 | Newsday | newsday.com |
+| NewsNation | newsnationnow.com |
 | Newsweek | newsweek.com |
 | Nikkei Asia | asia.nikkei.com |
 | NPR | npr.org |
+| The Onion | theonion.com |
 | The Oregonian | oregonlive.com |
 | Orlando Sentinel | orlandosentinel.com |
 | Ottawa Citizen | ottawacitizen.com |
 | PBS News | pbs.org |
+| PC Gamer | pcgamer.com |
 | PCMag | pcmag.com |
 | The Philadelphia Inquirer | inquirer.com, philly.com |
 | Pitchfork | pitchfork.com |
@@ -199,6 +212,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Sports Illustrated | si.com |
 | The Standard | standard.co.uk |
 | Standard-Examiner | standard.net |
+| Stars and Stripes | stripes.com |
 | STAT | statnews.com |
 | The Straits Times | straitstimes.com |
 | The Sun | thesun.co.uk |
@@ -221,6 +235,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Vancouver Sun | vancouversun.com |
 | Vanity Fair | vanityfair.com |
 | Variety | variety.com |
+| Vatican News | vaticannews.va |
 | The Verge | theverge.com |
 | Vox | vox.com |
 | The Wall Street Journal | wsj.com |
