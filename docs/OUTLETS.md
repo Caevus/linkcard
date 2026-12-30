@@ -1,6 +1,6 @@
 # Outlets with their own Card design
 
-LinkCard has a Card design for each of these 245 outlets, based on the outlet's own colors and logo.
+LinkCard has a Card design for each of these 249 outlets, based on the outlet's own colors and logo.
 
 **Is your outlet missing?** LinkCard still works with it. The Card uses a general design with the outlet's name, and the site's icon when there is one. To ask for a design, [open an issue](https://github.com/Caevus/linkcard/issues).
 
@@ -73,6 +73,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Edmonton Journal | edmontonjournal.com |
 | Education Week | edweek.org |
 | El País | elpais.com, elpais.es |
+| Encyclopedia Britannica | britannica.com |
 | Engadget | engadget.com |
 | Entertainment Weekly | ew.com |
 | ESPN | espn.com, espn.go.com, espn.co.uk, espn.in, espn.com.au |
@@ -102,8 +103,10 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | The Hill | thehill.com |
 | The Hill Times | hilltimes.com |
 | The Hindu | thehindu.com |
+| Historica Wiki | historica.fandom.com |
 | The Hollywood Reporter | hollywoodreporter.com |
 | Houston Chronicle | houstonchronicle.com |
+| HowStuffWorks | howstuffworks.com |
 | The Hub | thehub.ca |
 | HuffPost | huffpost.com, huffingtonpost.com, huffingtonpost.co.uk |
 | IEEE Spectrum | spectrum.ieee.org |
@@ -252,6 +255,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | Wikipedia | wikipedia.org |
 | Winnipeg Free Press | winnipegfreepress.com, winnipegfreepress.ca |
 | Wired | wired.com, wired.co.uk |
+| Wookieepedia | starwars.fandom.com |
 | ZDNET | zdnet.com, zdnet.co.uk |
 
 Logos belong to their owners, and a listing here doesn't imply any affiliation or endorsement. See the [logo notice](../logos/README.md).
