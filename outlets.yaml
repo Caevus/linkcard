@@ -2366,7 +2366,7 @@ outlets:
     text: "#ffffff"
     logo: logos/hard-drive.png
 
-# Reference
+  # Reference
 
   Encyclopedia Britannica:
     domains: [britannica.com]
