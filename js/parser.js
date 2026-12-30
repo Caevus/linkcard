@@ -14,6 +14,8 @@ export function upgradeSnapshot(s) {
 
 const DATE_META = ["article:published_time", "og:article:published_time", "og:published_time", "datePublished",
   "parsely-pub-date", "pubdate", "publishdate", "date", "sailthru.date", "DC.date.issued"];
+const MODIFIED_META = ["article:modified_time", "og:article:modified_time", "og:modified_time", "og:updated_time",
+  "dateModified", "last-modified", "DC.date.modified"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
   "September", "October", "November", "December"];
 
@@ -25,19 +27,19 @@ const metaVal = (snap, ...keys) => {
   return "";
 };
 
-function ldDate(node) {
+function ldDate(node, key) {
   if (Array.isArray(node)) {
-    for (const n of node) { const d = ldDate(n); if (d) return d; }
+    for (const n of node) { const d = ldDate(n, key); if (d) return d; }
     return null;
   }
   if (node && typeof node === "object") {
-    return node.datePublished || ldDate(node["@graph"]) || ldDate(node.mainEntity) || null;
+    return node[key] || ldDate(node["@graph"], key) || ldDate(node.mainEntity, key) || null;
   }
   return null;
 }
 
 export function findDate(snap) {
-  const ld = ldDate(snap.jsonld || []);
+  const ld = ldDate(snap.jsonld || [], "datePublished");
   return metaVal(snap, ...DATE_META) || (ld ? String(ld) : "") || (snap.time || "").trim();
 }
 
@@ -91,6 +93,16 @@ export function prettyDate(raw) {
   return "";
 }
 
+/**
+ * "Revised November 9, 2026", from the modification date of an info page, or "" without a readable one.
+ * A time of exactly 00:00:00 means the site gave only a date, so it is dropped and the date is shown as written.
+ */
+function revisedDate(snap) {
+  const raw = String(ldDate(snap.jsonld || [], "dateModified") || metaVal(snap, ...MODIFIED_META));
+  const date = prettyDate(raw.replace(/[T ]00:00(?::00(?:[.,]0+)?)?(?![\d:.,]).*$/i, ""));
+  return date && `Revised ${date}`;
+}
+
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
 
 /** True when `tail` equals `name` ignoring punctuation, or starts with `name` as a whole word (case-insensitive). */
@@ -125,7 +137,13 @@ export function parseArticle(input, registry) {
   const domain = hostOf(link);
   const siteName = metaVal(snap, "og:site_name");
   const outlet = registry.resolveOutlet(domain, siteName);
-  const raw = metaVal(snap, "og:title", "twitter:title") || (snap.h1 || "").trim() || (snap.title || "").trim();
-  const headline = stripSuffix(raw.replace(/\s+/g, " "), [siteName, outlet, domain, domain.split(".").slice(-2, -1)[0]]);
-  return { headline, outlet, date: prettyDate(findDate(snap)), link, domain, icon: snap.icon || null };
+  const info = registry.typeFor(domain) === "info";
+  const oneLine = (s) => (s || "").trim().replace(/\s+/g, " ");
+  const heading = oneLine(snap.h1);
+  const social = oneLine(metaVal(snap, "og:title", "twitter:title"));
+  // an info page's own heading is taken as shown; every other title may end in the site's name
+  const headline = (info && heading) ||
+    stripSuffix(social || heading || oneLine(snap.title), [siteName, outlet, domain, domain.split(".").slice(-2, -1)[0]]);
+  const date = info ? revisedDate(snap) : prettyDate(findDate(snap));
+  return { headline, outlet, date, link, domain, icon: snap.icon || null };
 }

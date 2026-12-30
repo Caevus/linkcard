@@ -90,6 +90,7 @@ Write only what differs from the default.
 | Setting | Values | Default | What it does |
 | --- | --- | --- | --- |
 | `domains` | Site domains, such as `[example.com]` | None | Sites that map to this Outlet, and give its Theme. List every one it publishes on. Subdomains match automatically. |
+| `type` | `news`, `info` | `news` | The kind of pages the Outlet publishes, set for its domains. An `info` page, such as an encyclopedia article, is dated by its last revision ("Revised November 9, 2026", or no date) and takes its headline from the page's own heading. |
 | `layout` | `nameplate`, `open`, `bar`, `frame`, `printed` | `printed` | The arrangement of the Card. See below. |
 | `detail` | An option of the Layout | The Layout's first | See below. |
 | `align` | `left`, `center`, `right` | `center` for Printed, `left` for the others | Where the logo sits. |

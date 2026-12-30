@@ -22,13 +22,14 @@ const DETAILS = {
 const ALIGNS = ["left", "center", "right"];
 const HEADLINE_ALIGNS = ["left", "center"];
 const HEADLINE_CASES = ["normal", "upper"];
+const TYPES = ["news", "info"];
 const FONTS = Object.keys(TYPEFACES);
 const WEIGHTS = Object.keys(TYPEFACES["american-sans"].weights); // every typeface has the same ones
 const LOGO_SIZES = ["normal", "large"];
 const NAVY = "#2e4a6b";
 
 /** The setting names an entry may hold. */
-const NAMES = ["domains", "layout", "detail", "align", "headline_align", "headline_case", "accent", "font", "weight", "background", "text", "logo", "logo_size", "site_icon"];
+const NAMES = ["domains", "type", "layout", "detail", "align", "headline_align", "headline_case", "accent", "font", "weight", "background", "text", "logo", "logo_size", "site_icon"];
 
 /** An entry's domains: a list of them, or one without brackets. Whatever is not text is reported and left out. */
 function domainsOf(name, value, warn) {
@@ -65,6 +66,7 @@ function toSpec(name, entry, listed, warn) {
   const align = oneOf("align", ALIGNS, layout === "printed" ? "center" : "left");
   return {
     listed,
+    type: oneOf("type", TYPES, "news"),
     layout,
     detail: oneOf("detail", DETAILS[layout], DETAILS[layout][0]),
     align,
@@ -83,9 +85,9 @@ function toSpec(name, entry, listed, warn) {
 
 /**
  * Registry for the outlets.yaml text.
- * Interface: outletForDomain(host), resolveOutlet(host, given), specFor(typedName, host); `outlets`, the listed
- * Outlets as { name, domains } in list order; and `warnings`, the mistyped settings and shared domains as
- * { outlet, setting, message }, which are also logged.
+ * Interface: outletForDomain(host), resolveOutlet(host, given), specFor(typedName, host), typeFor(host); `outlets`,
+ * the listed Outlets as { name, domains } in list order; and `warnings`, the mistyped settings and shared domains
+ * as { outlet, setting, message }, which are also logged.
  */
 export function createRegistry(yamlText) {
   const data = load(yamlText) || {};
@@ -139,7 +141,12 @@ export function createRegistry(yamlText) {
     return specs.get(typedName) || specs.get(outletForDomain(host) || "") || defaultSpec;
   }
 
-  return { outletForDomain, resolveOutlet, specFor, outlets, warnings };
+  /** The Outlet's Type, "news" or "info", by the article's domain alone. An unlisted Outlet is "news". */
+  function typeFor(host) {
+    return specs.get(outletForDomain(host) || "")?.type ?? "news";
+  }
+
+  return { outletForDomain, resolveOutlet, specFor, typeFor, outlets, warnings };
 }
 
 export async function loadRegistry(url = "outlets.yaml") {

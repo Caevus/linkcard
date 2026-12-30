@@ -1,6 +1,6 @@
 # LinkCard
 
-Turns a news article into a shareable image and a ready-to-paste Message, for articles whose sites block social media link previews.
+Turns an article into a shareable image and a ready-to-paste Message, for articles whose sites block social media link previews.
 
 ## Output
 
@@ -23,8 +23,11 @@ _Avoid_: Using it to mean the Card
 ## Outlets
 
 **Outlet**:
-The publication an article comes from, identified by its domains and shown by name on the Card.
+The publication or reference site an article comes from, identified by its domains and shown by name on the Card.
 _Avoid_: Source, site, publisher
+
+**Type**:
+The kind of pages an Outlet publishes, which decides how its date and headline are read: news or info.
 
 **Listed Outlet**:
 An Outlet with its own Theme in LinkCard. Every other Outlet is unlisted and shares the default Theme.

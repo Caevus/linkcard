@@ -199,6 +199,8 @@ function show(a, source, snap = null) {
   $("saveSnapshot").hidden = !showSnapshot;
   $("snapshotDot").hidden = !showSnapshot;
   fillFields(recallEdits(a.link) || a);
+  const example = "November 9, 2026";
+  $("date").placeholder = registry.typeFor(a.domain) === "info" ? `Revised ${example}` : example;
   const { text, cls } = STATUS[source];
   $("readStatus").textContent = text;
   $("readStatus").className = cls;
