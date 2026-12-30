@@ -55,7 +55,7 @@ node scripts/sync-extension.mjs
 
 To compare without copying, add `--check`.
 
-Run `git config core.hooksPath .githooks` once after cloning to enable the pre-commit sync check.
+Run `git config core.hooksPath .githooks` once after cloning to enable the pre-commit hook, which runs the sync check and the [Outlet check](#customizing-outlets).
 
 ### Tests
 
@@ -67,7 +67,7 @@ node --test
 
 The tests check that LinkCard parses saved snapshots of real articles correctly. To add a fixture, see `test/fixtures/README.md`. They also check the finished Message in every Format.
 
-CI runs the syntax, sync, and test checks on every push.
+CI runs the syntax, extension sync, Outlet, extension lint, and test checks on every push.
 
 ## Customizing outlets
 
@@ -115,6 +115,14 @@ A color is `#` and six hex digits, in quotes.
 | `printed` | Small logo with a fine rule, grouped with the headline | `line-beside`, `line-below` |
 
 Any Outlet that is not listed uses the `default` entry. After a change, check the Card on the dev page, http://localhost:8000/dev/outlets.html (see [Run locally](#run-locally)). It lists mistyped settings, and any domain that two Outlets claim; both also appear as warnings in the browser console. Its **Outlets** switch shows all Outlets, or only those that are new or changed compared with the live `outlets.yaml`. A logo file that changed while its entry did not is not detected. If the live file cannot be loaded, the page shows all Outlets and says why.
+
+A new Outlet also needs a row in the table of [docs/OUTLETS.md](docs/OUTLETS.md), and the count in that page's opening sentence goes up by one. Then run:
+
+```sh
+node scripts/check-outlets.mjs
+```
+
+It checks for mistyped settings and shared domains, that `logos/` and `logo:` agree (letter case included), that every logo has one row in [logos/SOURCES.md](logos/SOURCES.md), and that the table and count in docs/OUTLETS.md match `outlets.yaml`. CI and the pre-commit hook run it.
 
 ### Logos
 

@@ -23,6 +23,9 @@ jobs:
       - name: Extension sync check
         run: node scripts/sync-extension.mjs --check
 
+      - name: Outlet check
+        run: node scripts/check-outlets.mjs
+
       - name: Extension lint
         run: npx --yes web-ext lint --source-dir extension
 

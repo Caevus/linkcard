@@ -44,6 +44,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `der-spiegel.png` | <https://www.spiegel.de/> (inline SVG of the header) | no free license found | no (supplied in white) |
 | `deseret-news.png` | <https://www.deseret.com/pf/resources/deseretnews/assets/images/pb/primaryLogo.svg?d=415> (drawn as PNG) | no free license found | no |
 | `detroit-free-press.png` | <https://www.freep.com/> (inline SVG) | no free license found | no |
+| `dw.png` | not recorded | no free license found | not recorded |
 | `edmonton-journal.png` | <https://edmontonjournal.com/wp-content/uploads/sites/3/2026/11/EdmontonJournal-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | no |
 | `education-week.png` | <https://www.edweek.org/> (inline SVG, drawn as PNG) | no free license found | no |
 | `el-pais.png` | <https://commons.wikimedia.org/wiki/File:El_Pa%C3%ADs_logo.svg> | public domain | no |
@@ -55,6 +56,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `fast-company.png` | <https://commons.wikimedia.org/wiki/File:FC_logo_transparent.png> | CC0 (public domain dedication) | no |
 | `financial-post.png` | <https://commons.wikimedia.org/wiki/File:Financial_Post.png> | public domain | no |
 | `financial-times.png` | <https://commons.wikimedia.org/wiki/File:Financial_Times_masthead.svg> | public domain | no |
+| `forbes.png` | not recorded | no free license found | not recorded |
 | `foreign-affairs.png` | <https://www.foreignaffairs.com/> (inline SVG) | no free license found | yes |
 | `foreign-policy.png` | <https://foreignpolicy.com/> (inline SVG) | no free license found | yes |
 | `fortune.png` | <https://commons.wikimedia.org/wiki/File:Fortune_magazine_logo_2016.svg> | public domain | no |
@@ -69,6 +71,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `harpers-magazine.png` | <https://commons.wikimedia.org/wiki/File:Harper%27s_Magazine_logo.svg> | public domain | no |
 | `harvard-business-review.png` | <https://en.wikipedia.org/wiki/File:Harvard_Business_Review_logo_2024.png> | public domain (label on English Wikipedia) | no |
 | `houston-chronicle.png` | <https://www.houstonchronicle.com/> (inline SVG, in the white of the site header) | no free license found | already white |
+| `huffpost.png` | not recorded | no free license found | not recorded |
 | `ieee-spectrum.png` | <https://commons.wikimedia.org/wiki/File:IEEE-Spectrum.svg> | public domain | no |
 | `ign.png` | <https://www.ign.com/> (inline SVG of the header) | no free license found | no |
 | `inc.png` | <https://commons.wikimedia.org/wiki/File:Inc._(business_magazine)_logo.svg> | public domain | no |
@@ -99,12 +102,14 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `mit-technology-review.png` | <https://www.technologyreview.com/> (inline SVG) | no free license found | yes |
 | `montreal-gazette.png` | <https://commons.wikimedia.org/wiki/File:Montreal_gazette_logo.svg> | public domain | no |
 | `mother-jones.png` | <https://commons.wikimedia.org/wiki/File:Mother_Jones_Logo_2019.svg> | public domain | no |
+| `msnow.png` | not recorded | no free license found | not recorded |
 | `national-geographic.png` | <https://commons.wikimedia.org/wiki/File:Natgeologo.svg> | public domain | no |
 | `national-post.png` | <https://en.wikipedia.org/wiki/File:NatPost_Logo.svg> | no free license found | no |
 | `national-review.png` | <https://commons.wikimedia.org/wiki/File:National_Review_logo.svg> (recolored from black to the blue #0165b2 the site's header shows) | public domain | no |
 | `nature.png` | <https://commons.wikimedia.org/wiki/File:Nature_journal_logo.svg> | public domain | no |
 | `nbc-chicago.png` | <https://media.nbcchicago.com/2024/08/WMAQ_station_logo_dark.png> | no free license found | no (supplied in white) |
 | `nbc-new-york.png` | <https://media.nbcnewyork.com/2024/08/WNBC_station_logo_dark.png> | no free license found | no (supplied in white) |
+| `nbc-news.png` | not recorded | no free license found | not recorded |
 | `new-scientist.png` | <https://commons.wikimedia.org/wiki/File:New_Scientist_logo.svg> | public domain | yes |
 | `new-york-daily-news.png` | <https://www.nydailynews.com/wp-content/uploads/2023/08/New_York_Daily_News_nydredblack-1.svg> (drawn as PNG) | no free license found | no |
 | `new-york-magazine.png` | <https://commons.wikimedia.org/wiki/File:New_York_Magazine_Logo.svg> | public domain | no |
@@ -220,6 +225,8 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `the-walrus.png` | <https://s3.amazonaws.com/walrus-assets/img/Walrus_Logos_03_Wordmark.png> | no free license found | no (supplied in white) |
 | `the-washington-post.png` | <https://commons.wikimedia.org/wiki/File:The_Washington_Post_logo.svg> | public domain | no |
 | `the-washington-times.png` | <https://www.washingtontimes.com/static/img/twt-logo.svg> (drawn as PNG) | no free license found | no |
+| `theguardian.png` | not recorded | no free license found | not recorded |
+| `time.png` | not recorded | no free license found | not recorded |
 | `toms-hardware.png` | <https://commons.wikimedia.org/wiki/File:Tom's_Hardware_logo.svg> | public domain | no |
 | `toronto-star.png` | <https://commons.wikimedia.org/wiki/File:Toronto-Star-Logo.svg> | public domain | no |
 | `toronto-sun.png` | <https://torontosun.com/wp-content/uploads/sites/2/2026/12/torontosun.svg> (drawn as PNG) | no free license found | no |

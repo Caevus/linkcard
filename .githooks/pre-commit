@@ -1,6 +1,11 @@
 #!/bin/sh
-# Blocks a commit when extension/lib/ differs from js/. Fix with: node scripts/sync-extension.mjs
+# Blocks a commit when extension/lib/ differs from js/ (fix with: node scripts/sync-extension.mjs), or when
+# the Outlet files disagree (list the problems with: node scripts/check-outlets.mjs).
 if ! node scripts/sync-extension.mjs --check >/dev/null; then
   echo "pre-commit: extension/lib is out of sync with js/. Run: node scripts/sync-extension.mjs" >&2
+  exit 1
+fi
+if ! node scripts/check-outlets.mjs >/dev/null; then
+  echo "pre-commit: the Outlet check failed. To see why, run: node scripts/check-outlets.mjs" >&2
   exit 1
 fi
