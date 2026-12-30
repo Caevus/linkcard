@@ -2365,3 +2365,43 @@ outlets:
     background: "#1a1a1a"
     text: "#ffffff"
     logo: logos/hard-drive.png
+
+# Reference
+
+  Encyclopedia Britannica:
+    domains: [britannica.com]
+    type: info
+    layout: bar
+    accent: "#071c2e"
+    font: news-serif
+    text: "#1a1a1a"
+    logo: logos/britannica.png
+
+  HowStuffWorks:
+    domains: [howstuffworks.com]
+    type: info
+    layout: bar
+    accent: "#2b2b5c"
+    font: neutral-sans
+    weight: regular
+    text: "#2b2b5c"
+    logo: logos/howstuffworks.png
+
+  Wookieepedia:
+    domains: [starwars.fandom.com]
+    type: info
+    layout: nameplate
+    detail: full-rule
+    accent: "#2f4a5b"
+    background: "#cdddef"
+    text: "#3a3a3a"
+
+  Historica Wiki:
+    domains: [historica.fandom.com]
+    type: info
+    layout: nameplate
+    accent: "#ffca18"
+    weight: regular
+    background: "#100802"
+    text: "#e6e6e6"
+    logo: logos/historica.png

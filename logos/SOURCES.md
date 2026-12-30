@@ -22,6 +22,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `billboard.png` | <https://commons.wikimedia.org/wiki/File:Billboard_logo_(2026).svg> | public domain | no |
 | `bloomberg.png` | not recorded | no free license found | not recorded |
 | `breitbart.png` | <https://www.breitbart.com/> (the header's B image and name text, captured as one PNG) | no free license found | no |
+| `britannica.png` | <https://cdn.britannica.com/mendel/eb-logo/MendelNewThistleLogo.png> | no free license found | no (supplied in white) |
 | `business-insider.png` | <https://commons.wikimedia.org/wiki/File:Business_Insider_2023_logo.svg> | public domain | no |
 | `calgary-herald.png` | <https://calgaryherald.com/wp-content/uploads/sites/2/2026/11/CalgaryHerald-Masthead-Black-NoSpace.svg> (drawn as PNG) | no free license found | yes |
 | `canadas-national-observer.png` | <https://commons.wikimedia.org/wiki/File:Canada%27s_National_Observer_logo.svg> | public domain | no |
@@ -70,7 +71,9 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `hard-drive.png` | <https://hard-drive.net/wp-content/uploads/sites/10/2025/11/HD-logo-white.png> | no free license found | no (supplied in white) |
 | `harpers-magazine.png` | <https://commons.wikimedia.org/wiki/File:Harper%27s_Magazine_logo.svg> | public domain | no |
 | `harvard-business-review.png` | <https://en.wikipedia.org/wiki/File:Harvard_Business_Review_logo_2024.png> | public domain (label on English Wikipedia) | no |
+| `historica.png` | <https://static.wikia.nocookie.net/totalwar-ar/images/e/e6/Site-logo.png/revision/latest?cb=20251220205306> (tagline cut off) | no free license found | no |
 | `houston-chronicle.png` | <https://www.houstonchronicle.com/> (inline SVG, in the white of the site header) | no free license found | already white |
+| `howstuffworks.png` | <https://www.howstuffworks.com/> (inline SVG of the header, drawn as PNG) | no free license found | no (supplied in white) |
 | `huffpost.png` | not recorded | no free license found | not recorded |
 | `ieee-spectrum.png` | <https://commons.wikimedia.org/wiki/File:IEEE-Spectrum.svg> | public domain | no |
 | `ign.png` | <https://www.ign.com/> (inline SVG of the header) | no free license found | no |
