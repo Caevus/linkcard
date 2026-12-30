@@ -54,6 +54,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `espn.png` | <https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg> | public domain | yes |
 | `euromaidan-press.png` | <https://euromaidanpress.com/wp-content/uploads/2023/07/logo_broadcast_long.png> (link given by the owner) | no free license found | no |
 | `euronews.png` | <https://commons.wikimedia.org/wiki/File:Euronews_Logo_2025.svg> | public domain | no |
+| `fandom.png` | <https://commons.wikimedia.org/wiki/File:Fandom_logo_-_light_version.svg> | public domain | no |
 | `fast-company.png` | <https://commons.wikimedia.org/wiki/File:FC_logo_transparent.png> | CC0 (public domain dedication) | no |
 | `financial-post.png` | <https://commons.wikimedia.org/wiki/File:Financial_Post.png> | public domain | no |
 | `financial-times.png` | <https://commons.wikimedia.org/wiki/File:Financial_Times_masthead.svg> | public domain | no |

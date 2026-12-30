@@ -1,6 +1,6 @@
 # Outlets with their own Card design
 
-LinkCard has a Card design for each of these 249 outlets, based on the outlet's own colors and logo.
+LinkCard has a Card design for each of these 250 outlets, based on the outlet's own colors and logo.
 
 **Is your outlet missing?** LinkCard still works with it. The Card uses a general design with the outlet's name, and the site's icon when there is one. To ask for a design, [open an issue](https://github.com/Caevus/linkcard/issues).
 
@@ -79,7 +79,8 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | ESPN | espn.com, espn.go.com, espn.co.uk, espn.in, espn.com.au |
 | Euromaidan Press | euromaidanpress.com |
 | Euronews | euronews.com |
-| Fandom | fandom.com |
+| Fandom | fandom.com, community.fandom.com, about.fandom.com, support.fandom.com |
+| Fandom Wiki | *.fandom.com |
 | Fast Company | fastcompany.com |
 | Financial Post | financialpost.com |
 | Financial Times | ft.com |

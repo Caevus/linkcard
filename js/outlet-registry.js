@@ -112,11 +112,12 @@ export function createRegistry(yamlText) {
   }
   const defaultSpec = toSpec("default", data.default === undefined ? {} : data.default, false, warn);
 
-  /** Curated Outlet name for a hostname (subdomains match), or null. */
+  /** Curated Outlet name for a hostname (subdomains match; "*.example.com" matches only them), or null. */
   function outletForDomain(host) {
     const parts = host.toLowerCase().replace(/^www\./, "").split(".");
     for (let i = 0; i < parts.length - 1; i++) {
-      const hit = byDomain.get(parts.slice(i).join("."));
+      const domain = parts.slice(i).join(".");
+      const hit = (i > 0 && byDomain.get(`*.${domain}`)) || byDomain.get(domain);
       if (hit) return hit;
     }
     return null;

@@ -449,7 +449,7 @@ try {
     ));
   });
   registry.outlets.forEach(({ name, domains }) => {
-    const domain = domains[0] ?? "";
+    const domain = (domains[0] ?? "").replace(/^\*\./, "example.");
     addCard("listed", name, registry.specFor(name, domain), (n) => ({ outlet: name, headline: headline(name, n), date: DATE, domain }));
   });
   await offerSwitch();

@@ -3,7 +3,8 @@
 # Each Outlet is keyed by the name shown on the Card. Write only what differs from the default.
 #
 # Setting          Values and default
-#   domains        Site domains, such as [example.com]. Subdomains match automatically. Default: none.
+#   domains        Site domains, such as [example.com]. Subdomains match automatically. "*.example.com", in quotes,
+#                  matches only the subdomains, not example.com itself. The most specific domain wins. Default: none.
 #   type           news or info: the kind of pages the Outlet publishes. Default: news. An info page, such as an
 #                  encyclopedia's, is dated by its last revision ("Revised ...") and takes the headline it shows.
 #   layout         nameplate, open, bar, frame, or printed. Default: printed.
@@ -2425,9 +2426,20 @@ outlets:
     text: "#222222"
     logo: logos/wikihow.png
 
-  # Fandom's homepage, not any one wiki. No logo: the Card names the wiki, with its site icon.
+  # Fandom's own pages. They are ordinary articles with a publish date, so no type.
   Fandom:
-    domains: [fandom.com]
+    domains: [fandom.com, community.fandom.com, about.fandom.com, support.fandom.com]
+    layout: nameplate
+    detail: full-rule
+    accent: "#fa005a"
+    font: neutral-sans
+    background: "#280033"
+    text: "#ffffff"
+    logo: logos/fandom.png
+
+  # Any wiki on Fandom without its own entry. No logo: the Card names the wiki, with its site icon.
+  Fandom Wiki:
+    domains: ["*.fandom.com"]
     type: info
     layout: nameplate
     detail: full-rule
