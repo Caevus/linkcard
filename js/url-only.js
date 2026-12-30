@@ -27,8 +27,8 @@ export function guessHeadline(url) {
   try { last = decodeURIComponent(last); } catch { /* keep raw */ }
   let text;
   if (last.includes("_")) {
-    // Underscores mark spaces (Wikipedia style); hyphens and periods are kept.
-    text = last.replace(/_/g, " ").trim();
+    // Underscores mark spaces (Wikipedia style). Hyphens and periods belong to the title, except in a page's file ending.
+    text = last.replace(/\.(html?|php|aspx?)$/i, "").replace(/_/g, " ").trim();
   } else {
     const words = last.replace(/\.\w+$/, "").split("-");
     while (words.length && /^(?=.*\d)[0-9a-f]{8,}$/.test(words[words.length - 1])) words.pop();
