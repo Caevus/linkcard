@@ -111,8 +111,19 @@ const TAILS = [
   ", Despite Strong Objections From a Paper Crown and Two Extremely Opinionated Mittens",
 ];
 
-/** A made-up headline of about `length` characters. Each `seed` reads differently. */
-function headline(seed, length) {
+/** A small stable hash of a string (32-bit FNV-1a). */
+function hash(text) {
+  let h = 0x811c9dc5;
+  for (const char of text) h = Math.imul(h ^ char.codePointAt(0), 0x01000193) >>> 0;
+  return h;
+}
+
+/**
+ * A made-up headline of about `length` characters. It depends only on `name` and `length`, so that adding an
+ * Outlet leaves the other Cards' headlines as they were.
+ */
+function headline(name, length) {
+  const seed = hash(name);
   const subject = SUBJECTS[seed % SUBJECTS.length];
   if (length <= 30) return `${subject} ${SHORT[seed % SHORT.length]}`;
   let text = `${subject} ${MEDIUM[seed % MEDIUM.length]}`;
@@ -430,16 +441,16 @@ for (const value of LENGTHS) {
 
 try {
   registry = await loadRegistry();
-  SAMPLES.forEach((sample, i) => {
+  SAMPLES.forEach((sample) => {
     const domain = sample.domain ?? "sample.example";
-    const write = sample.headline ?? ((n) => headline(i + 7, n));
+    const write = sample.headline ?? ((n) => headline(sample.title, n));
     addCard("samples", sample.title, registry.specFor("", domain), (n) => (
       { outlet: sample.outlet, headline: write(n), date: sample.date ?? DATE, domain, icon: sample.icon }
     ));
   });
-  registry.outlets.forEach(({ name, domains }, i) => {
+  registry.outlets.forEach(({ name, domains }) => {
     const domain = domains[0] ?? "";
-    addCard("listed", name, registry.specFor(name, domain), (n) => ({ outlet: name, headline: headline(i, n), date: DATE, domain }));
+    addCard("listed", name, registry.specFor(name, domain), (n) => ({ outlet: name, headline: headline(name, n), date: DATE, domain }));
   });
   await offerSwitch();
   onLate(drawAll);
