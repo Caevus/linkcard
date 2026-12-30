@@ -21,13 +21,14 @@ const DETAILS = {
 };
 const ALIGNS = ["left", "center", "right"];
 const HEADLINE_ALIGNS = ["left", "center"];
+const HEADLINE_CASES = ["normal", "upper"];
 const FONTS = Object.keys(TYPEFACES);
 const WEIGHTS = Object.keys(TYPEFACES["american-sans"].weights); // every typeface has the same ones
 const LOGO_SIZES = ["normal", "large"];
 const NAVY = "#2e4a6b";
 
 /** The setting names an entry may hold. */
-const NAMES = ["domains", "layout", "detail", "align", "headline_align", "accent", "font", "weight", "background", "text", "logo", "logo_size", "site_icon"];
+const NAMES = ["domains", "layout", "detail", "align", "headline_align", "headline_case", "accent", "font", "weight", "background", "text", "logo", "logo_size", "site_icon"];
 
 /** An entry's domains: a list of them, or one without brackets. Whatever is not text is reported and left out. */
 function domainsOf(name, value, warn) {
@@ -68,6 +69,7 @@ function toSpec(name, entry, listed, warn) {
     detail: oneOf("detail", DETAILS[layout], DETAILS[layout][0]),
     align,
     headlineAlign: oneOf("headline_align", HEADLINE_ALIGNS, align === "center" ? "center" : "left"),
+    headlineCase: oneOf("headline_case", HEADLINE_CASES, "normal"),
     accent: color("accent", NAVY),
     font: oneOf("font", FONTS, "american-sans"),
     weight: oneOf("weight", WEIGHTS, "bold"),

@@ -225,7 +225,7 @@ function el(tag, text = "", className = "") {
 
 /** The settings as the registry resolved them: words, then colors, then the logo. */
 function settingsLine(spec) {
-  const words = [`${spec.layout}/${spec.detail}`, spec.align, spec.headlineAlign === spec.align ? "" : `headline ${spec.headlineAlign}`, spec.font, spec.weight, spec.logoSize === "large" ? "large logo" : "", spec.siteIcon ? "site icon" : ""];
+  const words = [`${spec.layout}/${spec.detail}`, spec.align, spec.headlineAlign === spec.align ? "" : `headline ${spec.headlineAlign}`, spec.headlineCase === "upper" ? "capitals" : "", spec.font, spec.weight, spec.logoSize === "large" ? "large logo" : "", spec.siteIcon ? "site icon" : ""];
   const line = el("div", words.filter(Boolean).join(" · "));
   for (const [setting, value] of [["background", spec.background], ["text", spec.text], ["accent", spec.accent]]) {
     const swatch = el("span", "", "swatch");

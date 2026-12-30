@@ -9,6 +9,8 @@ export const WIDTH = W - MARGIN * 2;
 export const HEADLINE_BOTTOM = 522; // no headline goes below this, so none touches the footer
 
 const HEAD_MAX = 96, HEAD_MIN = 52;
+// capitals look larger than small letters of the same size and run wider, so they may go smaller before a cut
+const CAPITALS_MIN = 46;
 const FOOT_BASE = H - 50;
 const ICON = 48; // the LinkCard icon
 const ICON_LEFT = W - MARGIN - ICON;
@@ -92,7 +94,7 @@ export function fitHeadline(ctx, theme, text, { maxWidth = WIDTH, maxHeight, few
   ctx.save();
   const fit = breakLines(text, {
     measure, maxWidth, maxHeight, fewerLines,
-    maxSize: HEAD_MAX, minSize: HEAD_MIN,
+    maxSize: HEAD_MAX, minSize: theme.headlineCase === "upper" ? CAPITALS_MIN : HEAD_MIN,
     centered: theme.headlineAlign === "center",
   });
   ctx.restore();

@@ -15,18 +15,21 @@ import { writingOf } from "./writing.js";
 export async function renderCard(canvas, article, theme, logo = null) {
   // composed letters, as the stored fonts hold them: an accent typed apart from its letter is joined to it
   const [headline, outlet, date] = [article.headline, article.outlet, article.date].map((s) => (s ?? "").normalize());
-  article = { ...article, headline, outlet, date };
+  // capitals are only drawn: the caller's headline keeps its case. Done here, so that the fonts loaded and the
+  // lines measured are those of the capitals
+  const drawn = theme.headlineCase === "upper" ? headline.toUpperCase() : headline;
+  article = { ...article, headline: drawn, outlet, date };
   // Everything is asked for at once, so that the waits run together. The name's font is waited for only if there
   // is no logo to show in its place.
   const name = loadFaces([[theme.type, outlet]]);
   await Promise.all([
-    loadFaces([[theme.type, headline], [FOOTER_FACE, `${date}${article.domain ?? ""}`]]),
+    loadFaces([[theme.type, drawn], [FOOTER_FACE, `${date}${article.domain ?? ""}`]]),
     loadLogo(logo).then((image) => image || name),
   ]);
   canvas.width = W;
   canvas.height = H;
   // picks the letterforms of the device's fonts, where the context has no `lang` of its own
-  const { lang } = writingOf(headline);
+  const { lang } = writingOf(drawn);
   if (lang) canvas.lang = lang;
   const ctx = canvas.getContext("2d");
   ctx.fillStyle = theme.background;

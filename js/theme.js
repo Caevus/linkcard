@@ -44,6 +44,7 @@ export function resolveTheme(spec) {
     detail: spec.detail,
     align: spec.align, // of the logo, the rules, and the Outlet name
     headlineAlign: spec.headlineAlign,
+    headlineCase: spec.headlineCase,
     logoSize: spec.logoSize,
     siteIcon: spec.siteIcon,
     type,

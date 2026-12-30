@@ -94,6 +94,7 @@ Write only what differs from the default.
 | `detail` | An option of the Layout | The Layout's first | See below. |
 | `align` | `left`, `center`, `right` | `center` for Printed, `left` for the others | Where the logo sits. |
 | `headline_align` | `left`, `center` | `center` when the logo is centered, `left` otherwise | How the headline is set. |
+| `headline_case` | `normal`, `upper` | `normal` | `upper` draws the headline in capitals. The Message keeps the headline as written. |
 | `accent` | A color | `"#2e4a6b"` (navy) | The color of the rules, the Bar, and the Frame. |
 | `font` | `news-serif`, `reading-serif`, `neutral-sans`, `geometric-sans`, `american-sans`, `display-serif` | `american-sans` | Typeface of the headline, and of a name set in type. |
 | `weight` | `regular`, `bold`, `black` | `bold` | Headline weight. |
