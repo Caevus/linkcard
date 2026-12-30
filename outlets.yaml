@@ -2365,3 +2365,36 @@ outlets:
     background: "#1a1a1a"
     text: "#ffffff"
     logo: logos/hard-drive.png
+
+  # Reference
+
+  Wikipedia:
+    domains: [wikipedia.org]
+    type: info
+    layout: nameplate
+    accent: "#3366cc"
+    font: reading-serif
+    weight: regular
+    text: "#101418"
+    logo: logos/wikipedia.png
+
+  wikiHow:
+    domains: [wikihow.com]
+    type: info
+    layout: bar
+    accent: "#93b874"
+    font: neutral-sans
+    text: "#222222"
+    logo: logos/wikihow.png
+
+  # Fandom's homepage, not any one wiki. No logo: the Card names the wiki, with its site icon.
+  Fandom:
+    domains: [fandom.com]
+    type: info
+    layout: nameplate
+    detail: full-rule
+    accent: "#fa005a"
+    font: neutral-sans
+    background: "#280033"
+    text: "#ffffff"
+    site_icon: true

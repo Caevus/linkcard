@@ -1,0 +1,579 @@
+{
+  "version": 1,
+  "url": "https://www.wikihow.com/Tie-a-Tie",
+  "canonical": "https://www.wikihow.com/Tie-a-Tie",
+  "meta": [
+    {
+      "key": "ResourceLoaderDynamicStyles",
+      "content": ""
+    },
+    {
+      "key": "generator",
+      "content": "MediaWiki 1.33.0-alpha"
+    },
+    {
+      "key": "robots",
+      "content": "index,follow"
+    },
+    {
+      "key": "robots",
+      "content": "max-image-preview:large"
+    },
+    {
+      "key": "description",
+      "content": "Have you graduated beyond the clip-on tie? Beginning with these helpful instructions, a sharp-looking tie, a mirror, and some patience, you can become an expert in tying your own fashionable knot. You have several options available, from..."
+    },
+    {
+      "key": "viewport",
+      "content": "initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0, width=device-width"
+    },
+    {
+      "key": "theme-color",
+      "content": "#eaecf0"
+    },
+    {
+      "key": "viewport",
+      "content": "width=device-width"
+    },
+    {
+      "key": "og:title",
+      "content": "4 Ways to Tie a Tie - wikiHow"
+    },
+    {
+      "key": "og:type",
+      "content": "article"
+    },
+    {
+      "key": "og:url",
+      "content": "https://www.wikihow.com/Tie-a-Tie"
+    },
+    {
+      "key": "og:site_name",
+      "content": "wikiHow"
+    },
+    {
+      "key": "og:description",
+      "content": "Have you graduated beyond the clip-on tie? Beginning with these helpful instructions, a sharp-looking tie, a mirror, and some patience, you can become an expert in tying your own fashionable knot. You have several options available, from..."
+    },
+    {
+      "key": "og:image",
+      "content": "https://www.wikihow.com/images/thumb/f/fa/Tie-a-Tie-Summary.jpg/aid4831-v4-1200px-Tie-a-Tie-Summary.jpg"
+    },
+    {
+      "key": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "key": "og:image:height",
+      "content": "900"
+    },
+    {
+      "key": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "key": "twitter:image:src",
+      "content": "https://www.wikihow.com/images/f/fa/Tie-a-Tie-Summary.jpg"
+    },
+    {
+      "key": "twitter:site",
+      "content": "@wikihow"
+    },
+    {
+      "key": "twitter:description",
+      "content": "Have you graduated beyond the clip-on tie? Beginning with these helpful instructions, a sharp-looking tie, a mirror, and some patience, you can become an expert in tying your own fashionable knot. You have several options available, from..."
+    },
+    {
+      "key": "twitter:title",
+      "content": "4 Ways to Tie a Tie - wikiHow"
+    },
+    {
+      "key": "twitter:url",
+      "content": "https://www.wikihow.com/Tie-a-Tie"
+    },
+    {
+      "key": "twitter:app:name:iphone",
+      "content": "wikiHow"
+    },
+    {
+      "key": "twitter:app:id:iphone",
+      "content": "309209200"
+    },
+    {
+      "key": "twitter:app:url:iphone",
+      "content": "wikihow://article?id=4831"
+    }
+  ],
+  "jsonld": [
+    {
+      "@context": "http://schema.org",
+      "@type": "VideoObject",
+      "publisher": {
+        "@context": "http://schema.org",
+        "@type": "Organization",
+        "name": "wikiHow",
+        "description": "wikiHow is an instructional “how to” and quiz website, where experts, staff writers, and real users collaborate to help others learn more about themselves and how to do anything.",
+        "url": "https://www.wikihow.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.wikihow.com/skins/owl/images/wikihow_logo_nobg_60.png",
+          "width": 326,
+          "height": 60
+        },
+        "sameAs": [
+          "https://www.facebook.com/wikiHow/",
+          "https://twitter.com/wikiHow",
+          "https://www.instagram.com/wikihow/",
+          "https://www.linkedin.com/company/wikihow/",
+          "https://www.youtube.com/user/WikiHow"
+        ]
+      },
+      "name": "How to Tie a Tie | 4 Hand Knot in 2 minutes",
+      "description": "Learn How to Tie a Tie with this guide from wikiHow: https://www.wikihow.com/Tie-a-Tie",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/ipqN8ldi7qU/default.jpg",
+        "https://i.ytimg.com/vi/ipqN8ldi7qU/hqdefault.jpg"
+      ],
+      "contentUrl": "https://www.youtube.com/watch?v=ipqN8ldi7qU",
+      "embedUrl": "https://www.youtube.com/embed/ipqN8ldi7qU",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": {
+          "@type": "http://schema.org/WatchAction"
+        },
+        "userInteractionCount": "15040"
+      },
+      "uploadDate": "2020-04-18T16:24:46Z"
+    },
+    {
+      "@context": "http://schema.org",
+      "@type": "Article",
+      "headline": "4 Ways to Tie a Tie - wikiHow",
+      "name": "4 Ways to Tie a Tie - wikiHow",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "id": "https://www.wikihow.com/Tie-a-Tie"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.wikihow.com/images/thumb/f/fa/Tie-a-Tie-Summary.jpg/aid4831-v4-1200px-Tie-a-Tie-Summary.jpg",
+        "width": 1200,
+        "height": 900
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Chloée Ohayon-Crosby",
+        "sameAs": [
+          "https://www.styledbychloee.com/",
+          "https://www.facebook.com/chloeestyle/"
+        ]
+      },
+      "datePublished": "2005-06-13",
+      "dateModified": "2026-05-01",
+      "publisher": {
+        "@context": "http://schema.org",
+        "@type": "Organization",
+        "name": "wikiHow",
+        "description": "wikiHow is an instructional “how to” and quiz website, where experts, staff writers, and real users collaborate to help others learn more about themselves and how to do anything.",
+        "url": "https://www.wikihow.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.wikihow.com/skins/owl/images/wikihow_logo_nobg_60.png",
+          "width": 326,
+          "height": 60
+        },
+        "sameAs": [
+          "https://www.facebook.com/wikiHow/",
+          "https://twitter.com/wikiHow",
+          "https://www.instagram.com/wikihow/",
+          "https://www.linkedin.com/company/wikihow/",
+          "https://www.youtube.com/user/WikiHow"
+        ]
+      },
+      "description": "Have you graduated beyond the clip-on tie? Beginning with these helpful instructions, a sharp-looking tie, a mirror, and some patience, you can become an expert in tying your own fashionable knot. You have several options available, from..."
+    },
+    {
+      "@context": "http://schema.org",
+      "@type": "HowTo",
+      "headline": "4 Ways to Tie a Tie - wikiHow",
+      "name": "4 Ways to Tie a Tie - wikiHow",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.wikihow.com/images/thumb/f/fa/Tie-a-Tie-Summary.jpg/aid4831-v4-1200px-Tie-a-Tie-Summary.jpg",
+        "width": 1200,
+        "height": 900
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Chloée Ohayon-Crosby",
+        "sameAs": [
+          "https://www.styledbychloee.com/",
+          "https://www.facebook.com/chloeestyle/"
+        ]
+      },
+      "datePublished": "2005-06-13",
+      "dateModified": "2026-05-01",
+      "publisher": {
+        "@context": "http://schema.org",
+        "@type": "Organization",
+        "name": "wikiHow",
+        "description": "wikiHow is an instructional “how to” and quiz website, where experts, staff writers, and real users collaborate to help others learn more about themselves and how to do anything.",
+        "url": "https://www.wikihow.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.wikihow.com/skins/owl/images/wikihow_logo_nobg_60.png",
+          "width": 326,
+          "height": 60
+        },
+        "sameAs": [
+          "https://www.facebook.com/wikiHow/",
+          "https://twitter.com/wikiHow",
+          "https://www.instagram.com/wikihow/",
+          "https://www.linkedin.com/company/wikihow/",
+          "https://www.youtube.com/user/WikiHow"
+        ]
+      },
+      "step": [
+        {
+          "@type": "HowToSection",
+          "name": "Using the Tupac Method (Four-in-Hand Knot)",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Drape the tie around your neck. With your collar up and your shirt fully buttoned, place the tie around your shoulders. Hang the wider end of the tie on your right side, with the narrow end about 12 inches (30 cm) higher on the left.\nTip: Avoid spread collars with this small, asymmetric knot.",
+              "image": "https://www.wikihow.com/images/thumb/c/cf/Tie-a-Tie-Step-1-Version-16.jpg/v4-460px-Tie-a-Tie-Step-1-Version-16.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-00"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cross the wide end over the narrow end. Bring the wide end to the left side of your body, over the narrow end. Hold the two pieces of cloth together with your left hand, near your neck.",
+              "image": "https://www.wikihow.com/images/thumb/f/f8/Tie-a-Tie-Step-2-Version-16.jpg/550px-nowatermark-Tie-a-Tie-Step-2-Version-16.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-01"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Loop the wide end under the narrow end. Let go with your right hand. Tuck it underneath the narrow end, grab the wide end, and pull it back through to your right side.",
+              "image": "https://www.wikihow.com/images/thumb/d/d4/Tie-a-Tie-Step-3-Version-16.jpg/550px-nowatermark-Tie-a-Tie-Step-3-Version-16.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-02"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Loop the wide end back over again. Cross it over the narrow end one more time, at the same point where your left hand is holding the knot together. Note: The front of the tie should be facing forward again (so the seam is hidden).",
+              "image": "https://www.wikihow.com/images/thumb/9/98/Tie-a-Tie-Step-4-Version-16.jpg/550px-nowatermark-Tie-a-Tie-Step-4-Version-16.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-03"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pull the wide end up through the neck loop. Fold the tip of the wide end under itself and pull up through the neck loop.",
+              "image": "https://www.wikihow.com/images/thumb/1/18/Tie-a-Tie-Step-5-Version-16.jpg/550px-nowatermark-Tie-a-Tie-Step-5-Version-16.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-04"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Insert the wide end down through the front knot. You should have a horizontal knot across the front of your tie. Hold this knot open with your finger and carefully insert the wide end.",
+              "image": "https://www.wikihow.com/images/thumb/f/f5/Tie-a-Tie-Step-6-Version-16.jpg/550px-nowatermark-Tie-a-Tie-Step-6-Version-16.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-05"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Tighten the knot. Hold the narrow end and slide the front knot up to tighten the tie. Make sure your tie is straight and the length is appropriate, ideally ending at the top of your belt buckle.\nTip: The four-in-hand knot is a little asymmetrical at the neck. Don't worry about this; it is normal.\nSqueeze the sides of the knot gently to create a dimple just below it.",
+              "image": "https://www.wikihow.com/images/thumb/a/a7/Tie-a-Tie-Step-7-Version-16.jpg/v4-460px-Tie-a-Tie-Step-7-Version-16.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-06"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Tuck the narrow end of the tie into the loop on the back side of the wide end.",
+              "image": "https://www.wikihow.com/images/thumb/7/70/Tie-a-Tie-Step-8-Version-13.jpg/550px-nowatermark-Tie-a-Tie-Step-8-Version-13.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-07"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Fold your collar down, and make sure that the tie is covered by the collar all the way around your neck.",
+              "image": "https://www.wikihow.com/images/thumb/4/45/Tie-a-Tie-Step-9-Version-13.jpg/550px-nowatermark-Tie-a-Tie-Step-9-Version-13.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-08"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Tying the Traditional Windsor Knot (Extra Formal)",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Put the tie around your neck. Make sure the wider end is on the right, and about 14 inches (36 cm) lower than the thinner side on the left. The Windsor knot uses a lot of cloth, so the lower end should start a bit lower than you would usually position a tie.\nTip: Many consider the large, symmetric Windsor knot the most elegant and formal option. Wear it with a spread or wide spread collar.",
+              "image": "https://www.wikihow.com/images/thumb/7/72/Tie-a-Tie-Step-10-Version-12.jpg/v4-460px-Tie-a-Tie-Step-10-Version-12.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-19"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cross the wide end over the narrow end. Hold one end in each hand, then pass each of them to the opposite hand. The wide end should now be on your left side.",
+              "image": "https://www.wikihow.com/images/thumb/1/1c/Tie-a-Tie-Step-11-Version-12.jpg/550px-nowatermark-Tie-a-Tie-Step-11-Version-12.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-110"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bring the wide end up through the neck loop. Using your right hand, hold the two ends where they cross near your collar. With your left hand, pull the wide end up through the neck loop from below.",
+              "image": "https://www.wikihow.com/images/thumb/6/65/Tie-a-Tie-Step-12-Version-12.jpg/550px-nowatermark-Tie-a-Tie-Step-12-Version-12.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-111"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bring your tie back down. Rest the wide end back on your chest, to the left of the narrow end.",
+              "image": "https://www.wikihow.com/images/thumb/1/17/Tie-a-Tie-Step-13-Version-12.jpg/550px-nowatermark-Tie-a-Tie-Step-13-Version-12.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-112"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Fold the wide end behind the narrow end. Grab the wide end with your right hand and pull it back to the right side of your body, under the narrow end. Hold the knot near your collar in place with your left hand.",
+              "image": "https://www.wikihow.com/images/thumb/e/ea/Tie-a-Tie-Step-14-Version-12.jpg/550px-nowatermark-Tie-a-Tie-Step-14-Version-12.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-113"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Fold the wide end over the narrow end. Fold it back over from right to left, so the front side is visible again.",
+              "image": "https://www.wikihow.com/images/thumb/3/3f/Tie-a-Tie-Step-17-Version-12.jpg/550px-nowatermark-Tie-a-Tie-Step-17-Version-12.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-114"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pull the wide end through the neck loop from below. Bring the wide end back up through the neck loop one last time.",
+              "image": "https://www.wikihow.com/images/thumb/d/dc/Tie-a-Tie-Step-18-Version-12.jpg/550px-nowatermark-Tie-a-Tie-Step-18-Version-12.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-115"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Insert the wide end through the front knot. Place the wide end through the horizontal knot at the front of the tie. Pull it through.",
+              "image": "https://www.wikihow.com/images/thumb/5/5b/Tie-a-Tie-Step-19-Version-12.jpg/v4-460px-Tie-a-Tie-Step-19-Version-12.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-116"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Tighten the knot. Hold the base of the front knot and squeeze gently from the sides. Slowly pull the wide end of the tie to bring the knot closer to the neck.",
+              "image": "https://www.wikihow.com/images/thumb/0/0f/Tie-a-Tie-Step-20-Version-12.jpg/550px-nowatermark-Tie-a-Tie-Step-20-Version-12.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-117"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Tying the Pratt Knot (Basic Formal Knot)",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Place the tie upside down around your collar. Unlike most knots, the Pratt knot begins with the tie upside down, so the seam of the tie is facing forward. Hang the wide end of the tie over your right side, and the narrow end over your left side.\nThis medium size knot suits most collars and builds.",
+              "image": "https://www.wikihow.com/images/thumb/a/ac/Tie-a-Tie-Step-8-Version-11.jpg/v4-460px-Tie-a-Tie-Step-8-Version-11.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-218"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Check the position of the wide end. In a knotted tie, the wide end should just graze the top of your belt buckle. At the start, however, raise or lower the wide end until it hangs 1–2 inches (2.5–5 cm) below this point. As a rule of thumb, the Pratt knot will lift the wide end by this distance as you tie the knot.\nThe narrow end of the tie should be higher than the wide end. It will usually be around belly button level, but this is less important than the wide end's placement.",
+              "image": "https://www.wikihow.com/images/thumb/2/2a/Tie-a-Tie-Step-9-Version-11.jpg/v4-460px-Tie-a-Tie-Step-9-Version-11.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-219"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cross the wide end under the narrow end. Move the wide end across your body to the left side, placing it underneath the narrow end.\nDo not move the narrow end of the tie for any part of this knot. Just hold it steady while you use the wide end.",
+              "image": "https://www.wikihow.com/images/thumb/6/6e/Tie-a-Tie-Step-10-Version-10.jpg/v4-460px-Tie-a-Tie-Step-10-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-220"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Bring the wide end up to the loop around the neck. Place the tip on top of the loop, still on your left side.",
+              "image": "https://www.wikihow.com/images/thumb/5/52/Tie-a-Tie-Step-11-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-11-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-221"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pull the wide end through the neck loop. Insert the wide end down into the loop from above. Pull it through in the same direction it lay before, on the left.",
+              "image": "https://www.wikihow.com/images/thumb/0/0b/Tie-a-Tie-Step-12-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-12-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-222"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Fold the wide end over the narrow end, from left to right. This flips the wide end so the seam is no longer visible. The wide end will extend at an angle off to your right.",
+              "image": "https://www.wikihow.com/images/thumb/d/d4/Tie-a-Tie-Step-13-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-13-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-223"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pull the wide end up through the neck loop. Bring the wide end up to your neck loop again, but this time from below. Pull it through.",
+              "image": "https://www.wikihow.com/images/thumb/9/9e/Tie-a-Tie-Step-14-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-14-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-224"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Tuck the wide end down through the new loop at the front. Your last fold created a horizontal loop at the front of your tie. Tuck the wide end through this loop, and pull straight down to tighten. The wide end should now rest in front of the narrow end.",
+              "image": "https://www.wikihow.com/images/thumb/8/8f/Tie-a-Tie-Step-15-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-15-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-225"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Slide the knot to adjust. Pull down on the wide end to tighten. Slide the front knot up to the base of your collar to fasten the tie.\nTo create a dimple just below the front knot, squeeze the sides of the knot gently as you tighten.",
+              "image": "https://www.wikihow.com/images/thumb/7/75/Tie-a-Tie-Step-16-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-16-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-226"
+            }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Tying a Half Windsor Knot (Formal)",
+          "itemListElement": [
+            {
+              "@type": "HowToStep",
+              "text": "Position the wide end on the right side. Place the tie around your neck and let the sides hang in front of you. The wide end should be on the right side of your body, and hang roughly 12 inches (30 cm) lower than the narrow end on the left. \nThe Half Windsor is a triangular, symmetrical knot suitable for formal occasions. Larger than the Four-in-hand but less bulky than the Windsor, this can work with most neckties and collar types. Neckties made from thicker fabric will likely require a spread or wide spread collar with this knot.",
+              "image": "https://www.wikihow.com/images/thumb/9/99/Tie-a-Tie-Step-17-Version-10.jpg/v4-460px-Tie-a-Tie-Step-17-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-327"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Cross the wide end over the narrow end. Bring the wide end of the tie over to your left side, crossing over the narrow end.",
+              "image": "https://www.wikihow.com/images/thumb/6/68/Tie-a-Tie-Step-18-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-18-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-328"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Fold the wide end back under the narrow end. Complete a loop around the narrow end and pull the wide end back to the right side.\nThe underside of the wide end should be visible at this point.",
+              "image": "https://www.wikihow.com/images/thumb/c/cc/Tie-a-Tie-Step-19-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-19-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-329"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Take the wide end up to the neck loop. Raise the wide end up to the loop of necktie at your collar. Keep it on the right side.",
+              "image": "https://www.wikihow.com/images/thumb/0/02/Tie-a-Tie-Step-20-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-20-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-330"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pull the wide end through the loop and to the left. Insert the wide tip down through the loop and pull it through from the left side, so it crosses under the narrow end.",
+              "image": "https://www.wikihow.com/images/thumb/0/08/Tie-a-Tie-Step-21-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-21-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-331"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Fold the wide end over the front of the narrow end. Bring the wide end back across the front and onto your right side.",
+              "image": "https://www.wikihow.com/images/thumb/b/b4/Tie-a-Tie-Step-22-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-22-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-332"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Slide the wide end up through the neck loop. Fold the wide end up through the neck loop a second time.",
+              "image": "https://www.wikihow.com/images/thumb/f/f2/Tie-a-Tie-Step-23-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-23-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-333"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Insert the wide end down through the front knot. Loosen the front knot with your finger and insert the wide end. Pull it through to rest over the narrow end.",
+              "image": "https://www.wikihow.com/images/thumb/a/ae/Tie-a-Tie-Step-24-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-24-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-334"
+            },
+            {
+              "@type": "HowToStep",
+              "text": "Pull on the wide end to tighten. Gently squeeze the front knot as you pull to slide the knot up and create a dimple at the front of your tie.",
+              "image": "https://www.wikihow.com/images/thumb/f/f6/Tie-a-Tie-Step-25-Version-10.jpg/550px-nowatermark-Tie-a-Tie-Step-25-Version-10.jpg",
+              "url": "https://www.wikihow.com/Tie-a-Tie#step-id-335"
+            }
+          ]
+        }
+      ],
+      "description": "Have you graduated beyond the clip-on tie? Beginning with these helpful instructions, a sharp-looking tie, a mirror, and some patience, you can become an expert in tying your own fashionable knot. You have several options available, from..."
+    },
+    [
+      {
+        "@context": "http://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@id": "https://www.wikihow.com",
+              "name": "wikiHow"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@id": "https://www.wikihow.com/Category:Hobbies-and-Crafts",
+              "name": "Hobbies and Crafts"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@id": "https://www.wikihow.com/Category:Knot-Tying",
+              "name": "Knot Tying"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@id": "https://www.wikihow.com/Tie-a-Tie",
+              "name": "4 Ways to Tie a Tie - wikiHow"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@id": "https://www.wikihow.com",
+              "name": "wikiHow"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@id": "https://www.wikihow.com/Category:Personal-Care-and-Style",
+              "name": "Personal Care and Style"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@id": "https://www.wikihow.com/Category:Fashion",
+              "name": "Fashion"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@id": "https://www.wikihow.com/Category:Fashion-Accessories",
+              "name": "Fashion Accessories"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@id": "https://www.wikihow.com/Category:Ties",
+              "name": "Ties"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@id": "https://www.wikihow.com/Tie-a-Tie",
+              "name": "4 Ways to Tie a Tie - wikiHow"
+            }
+          }
+        ]
+      }
+    ]
+  ],
+  "time": null,
+  "h1": "How to Tie a Tie",
+  "title": "4 Ways to Tie a Tie - wikiHow",
+  "icon": "data:image/x-icon;base64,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"
+}

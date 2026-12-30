@@ -243,6 +243,8 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `wfaa.png` | <https://commons.wikimedia.org/wiki/File:WFAA_(2021).svg> | public domain | yes |
 | `wfla.png` | <https://www.wfla.com/wp-content/uploads/sites/71/2019/05/wfla_digitalbrand-min.png> | no free license found | no |
 | `wgn.png` | <https://wgntv.com/wp-content/uploads/sites/5/2020/02/cropped-WGN_Logo_Jumbo-3.png> | no free license found | no |
+| `wikihow.png` | <https://www.wikihow.com/skins/WikiHow/images/WH_logo.svg> (drawn as PNG) | no free license found | no (supplied in two colors) |
+| `wikipedia.png` | <https://commons.wikimedia.org/wiki/File:Wikipedia_wordmark.svg> | public domain | no |
 | `winnipeg-free-press.png` | <https://commons.wikimedia.org/wiki/File:The_Free_Press,_Winnipeg_(2025-07-30).svg> | public domain | no |
 | `wired.png` | <https://commons.wikimedia.org/wiki/File:Wired_logo.svg> | public domain | no |
 | `zdnet.png` | <https://www.zdnet.com/> (inline SVG) | no free license found | no |

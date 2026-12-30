@@ -1,6 +1,6 @@
 # Outlets with their own Card design
 
-LinkCard has a Card design for each of these 242 outlets, based on the outlet's own colors and logo.
+LinkCard has a Card design for each of these 245 outlets, based on the outlet's own colors and logo.
 
 **Is your outlet missing?** LinkCard still works with it. The Card uses a general design with the outlet's name, and the site's icon when there is one. To ask for a design, [open an issue](https://github.com/Caevus/linkcard/issues).
 
@@ -78,6 +78,7 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | ESPN | espn.com, espn.go.com, espn.co.uk, espn.in, espn.com.au |
 | Euromaidan Press | euromaidanpress.com |
 | Euronews | euronews.com |
+| Fandom | fandom.com |
 | Fast Company | fastcompany.com |
 | Financial Post | financialpost.com |
 | Financial Times | ft.com |
@@ -247,6 +248,8 @@ The list is alphabetical and ignores "The". LinkCard recognizes an outlet by the
 | WFAA | wfaa.com |
 | WFLA | wfla.com |
 | WGN | wgntv.com |
+| wikiHow | wikihow.com |
+| Wikipedia | wikipedia.org |
 | Winnipeg Free Press | winnipegfreepress.com, winnipegfreepress.ca |
 | Wired | wired.com, wired.co.uk |
 | ZDNET | zdnet.com, zdnet.co.uk |
