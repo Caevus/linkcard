@@ -71,7 +71,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `inside-higher-ed.png` | <https://www.insidehighered.com/themes/custom/ihe/logo.svg> (drawn as PNG) | no free license found | no (supplied for a dark header) |
 | `jacobin.png` | <https://commons.wikimedia.org/wiki/File:Jacobin_Logo.svg> | public domain | yes |
 | `jama.png` | <https://cdn.jamanetwork.com/UI/app/svg/journals/jama-logo-rgb-tight-crop.svg> (link given by the owner; drawn as a PNG) | no free license found | no |
-| `khou.png` | <https://commons.wikimedia.org/wiki/File:KHOU_logo.svg> (the CBS eye cut off, as in the station's header) | public domain | no |
+| `khou.png` | <https://www.khou.com/assets/shared-images/logos/khou.png> | no free license found | no |
 | `ksl.png` | <https://static.ksl.com/beta/node_modules/ksl-responsive-header/dist/51d664bc63e53f2a4398cf2601a38704.svg> (drawn as PNG) | no free license found | no |
 | `ktla.png` | <https://ktla.com/wp-content/uploads/sites/4/2023/01/KTLA-LOGO_LAS-VERY-OWN-logo.png> | no free license found | no |
 | `ktvu.png` | <https://commons.wikimedia.org/wiki/File:KTVU_2020_blue_logo.svg> | public domain | yes |
@@ -112,7 +112,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `pbs.png` | not recorded | no free license found | not recorded |
 | `pcmag.png` | <https://www.pcmag.com/images/pcmag.svg> (drawn as PNG) | no free license found | no |
 | `pitchfork.png` | <https://commons.wikimedia.org/wiki/File:Pitchfork_logo.svg> | public domain | yes |
-| `pix11.png` | <https://commons.wikimedia.org/wiki/File:PIX11_2017.svg> | public domain | no |
+| `pix11.png` | <https://pix11.com/wp-content/uploads/sites/25/2021/02/PIX11_White_600x248.png> | no free license found | no |
 | `plos.png` | <https://commons.wikimedia.org/wiki/File:Logo_Plos.svg> | CC BY-SA 4.0 | no |
 | `pnas.png` | <https://commons.wikimedia.org/wiki/File:PNAS_logo_new.svg> | public domain | no |
 | `politico.png` | <https://commons.wikimedia.org/wiki/File:Politico-logo_2024_red.svg> | public domain | no |
@@ -219,8 +219,8 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `washington-examiner.png` | <https://www.washingtonexaminer.com/wp-content/uploads/2026/10/cropped-2023-examinar-logo-comp-1.webp> (saved as PNG) | no free license found | no |
 | `wesh.png` | <https://commons.wikimedia.org/wiki/File:WESH_2_logo_2021.png> | public domain | no |
 | `wfaa.png` | <https://commons.wikimedia.org/wiki/File:WFAA_(2021).svg> | public domain | yes |
-| `wfla.png` | <https://commons.wikimedia.org/wiki/File:WFLA-TV_NBC_8_Tampa,_Florida_logo.svg> | public domain | no |
-| `wgn.png` | <https://commons.wikimedia.org/wiki/File:WGN_9_logo.svg> | public domain | yes (its white numeral left clear) |
+| `wfla.png` | <https://www.wfla.com/wp-content/uploads/sites/71/2019/05/wfla_digitalbrand-min.png> | no free license found | no |
+| `wgn.png` | <https://wgntv.com/wp-content/uploads/sites/5/2020/02/cropped-WGN_Logo_Jumbo-3.png> | no free license found | no |
 | `winnipeg-free-press.png` | <https://commons.wikimedia.org/wiki/File:The_Free_Press,_Winnipeg_(2025-07-30).svg> | public domain | no |
 | `wired.png` | <https://commons.wikimedia.org/wiki/File:Wired_logo.svg> | public domain | no |
 | `zdnet.png` | <https://www.zdnet.com/> (inline SVG) | no free license found | no |

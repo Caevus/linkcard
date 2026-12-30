@@ -2012,8 +2012,7 @@ outlets:
 
   KHOU:
     domains: [khou.com]
-    layout: nameplate
-    detail: full-rule
+    layout: bar
     accent: "#045ea8"
     font: geometric-sans
     text: "#111b23"
@@ -2048,7 +2047,7 @@ outlets:
   PIX11:
     domains: [pix11.com]
     layout: bar
-    accent: "#ffffff"
+    accent: "#0831d9"
     font: news-serif
     background: "#1c1c1c"
     text: "#ffffff"
@@ -2067,7 +2066,7 @@ outlets:
   WFLA:
     domains: [wfla.com]
     layout: bar
-    accent: "#ffffff"
+    accent: "#1975be"
     font: news-serif
     background: "#1c1c1c"
     text: "#ffffff"
@@ -2104,7 +2103,7 @@ outlets:
   WGN:
     domains: [wgntv.com]
     layout: bar
-    accent: "#020d6e"
+    accent: "#05006d"
     font: news-serif
     background: "#1c1c1c"
     text: "#ffffff"
@@ -2126,6 +2125,7 @@ outlets:
     layout: nameplate
     detail: double-rule
     align: center
+    headline_case: upper
     accent: "#d71920"
     font: news-serif
     weight: black
@@ -2159,6 +2159,7 @@ outlets:
   Billboard:
     domains: [billboard.com]
     layout: bar
+    headline_case: upper
     accent: "#00ff9a"
     weight: black
     text: "#000000"
@@ -2185,10 +2186,9 @@ outlets:
   Sports Illustrated:
     domains: [si.com]
     layout: bar
-    accent: "#000000"
+    accent: "#b0231c"
     font: neutral-sans
-    weight: black
-    text: "#000000"
+    text: "#111111"
     logo: logos/sports-illustrated.png
 
   IGN:
