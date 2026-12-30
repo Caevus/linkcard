@@ -50,7 +50,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `engadget.png` | <https://commons.wikimedia.org/wiki/File:Engadget-logo.svg> | public domain | no |
 | `entertainment-weekly.png` | <https://commons.wikimedia.org/wiki/File:Entertainment_Weekly_logo.svg> | public domain | no |
 | `espn.png` | <https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg> | public domain | yes |
-| `euromaidan-press.png` | <https://commons.wikimedia.org/wiki/File:Euromaidan_Press.png> | public domain | no |
+| `euromaidan-press.png` | <https://euromaidanpress.com/wp-content/uploads/2023/07/logo_broadcast_long.png> (link given by the owner) | no free license found | no |
 | `euronews.png` | <https://commons.wikimedia.org/wiki/File:Euronews_Logo_2025.svg> | public domain | no |
 | `fast-company.png` | <https://commons.wikimedia.org/wiki/File:FC_logo_transparent.png> | CC0 (public domain dedication) | no |
 | `financial-post.png` | <https://commons.wikimedia.org/wiki/File:Financial_Post.png> | public domain | no |
@@ -110,7 +110,7 @@ Where each logo came from. The notice about ownership and removal is in [README.
 | `new-york-magazine.png` | <https://commons.wikimedia.org/wiki/File:New_York_Magazine_Logo.svg> | public domain | no |
 | `new-york-post.png` | <https://commons.wikimedia.org/wiki/File:New_York_Post_logo.png> | public domain | no |
 | `newsday.png` | <https://www.newsday.com/img/newsdayLogo.svg> (drawn as PNG) | no free license found | no (supplied in white) |
-| `newsnation.png` | <https://commons.wikimedia.org/wiki/File:NewsNation_logo.svg> | public domain | yes |
+| `newsnation.png` | <https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/03/NewsNation-logo.png> (link given by the owner) | no free license found | no (supplied in white) |
 | `newsweek.png` | <https://commons.wikimedia.org/wiki/File:Newsweek_Logo.svg> | public domain | no |
 | `nikkei-asia.png` | <https://asia.nikkei.com/> (inline SVG of the header) | no free license found | no (supplied in white) |
 | `npr.png` | <https://commons.wikimedia.org/wiki/File:NPR_new_logo.svg> | public domain | no |

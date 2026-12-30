@@ -528,11 +528,9 @@ outlets:
   NewsNation:
     domains: [newsnationnow.com]
     layout: bar
-    detail: light-edge
-    accent: "#000000"
-    font: news-serif
-    background: "#1c1c1c"
-    text: "#ffffff"
+    accent: "#0256ec"
+    font: neutral-sans
+    text: "#10293f"
     logo: logos/newsnation.png
 
   Jewish Insider:
@@ -546,14 +544,11 @@ outlets:
 
   Stars and Stripes:
     domains: [stripes.com]
-    layout: open
-    align: center
-    headline_align: left
+    layout: printed
     accent: "#0472e3"
     font: news-serif
     text: "#111111"
     logo: logos/stars-and-stripes.png
-    logo_size: large
 
   # US metro and regional
 
@@ -1369,8 +1364,9 @@ outlets:
 
   Euromaidan Press:
     domains: [euromaidanpress.com]
-    layout: bar
-    accent: "#ffffff"
+    layout: nameplate
+    detail: full-rule
+    accent: "#04a6e1"
     font: neutral-sans
     background: "#000000"
     text: "#ffffff"
